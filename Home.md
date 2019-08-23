@@ -8,7 +8,7 @@ System for measuring and displaying various values in caravans and motor homes, 
 ## Motivation
 In a caravan or motorhome there are a number of measuring points. In many cases the measured values are even displayed. Normally the different systems are independent from each other and supply separate displays. With this project the different measuring points are to be evaluated via one system (Raspberry Pi) and displayed elegantly and configurably.
 
-![CaravanPi](images/CaravanPi.jpg)
+![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/images/CaravanPi.jpg)
 
 ## Measuring points
 
