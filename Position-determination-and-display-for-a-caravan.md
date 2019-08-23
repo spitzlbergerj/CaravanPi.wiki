@@ -6,7 +6,7 @@ Due to the construction with a GPIO Extender, only the 8 mixed colors from the b
 
 I have provided a total of 7 RGB LEDs on the caravan:
 
-![LED states](https://github.com/spitzlbergerj/CaravanPi/blob/master/images/LED-Matrix.jpg)
+![LED states](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/LED-Matrix.jpg)
 
 In this illustration I have replaced the "white LED" with a "red LED" so that it can be perceived better. Red here means horizontal.
 
