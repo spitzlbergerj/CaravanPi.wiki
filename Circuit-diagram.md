@@ -1,1 +1,1 @@
-nn
+![CaravanPi - circuit diagram](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi_Steckplatine.png)
