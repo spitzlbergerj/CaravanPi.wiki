@@ -12,6 +12,7 @@
         * [**DS18B20 cable temperature sensor**](DS18B20)
         * [**RCWL-0516 microwave motion sensor**](RCWL-0516)
         * [**MCP23017 I2C Expander**](MCP23017)
+        * [**P82B715 I2C Extender**](P82B715)
         * [**KY-012 Piezo Buzzer**](Buzzer)
 * [**Software**](Software)
     * [**Magic Mirror**](Magic-Mirror)
