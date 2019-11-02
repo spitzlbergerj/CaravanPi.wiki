@@ -1,6 +1,6 @@
 * [**Home**](home)
 * [**Hardware**](Hardware)
-    * [**Raspberry Pi**](Raspberry Pi)
+    * [**Raspberry-Pi**](Raspberry Pi)
     * [**Power Supply**](Power Supply)
     * [**Monitor**](Monitor)
     * [**Circuit Diagram**](Circuit Diagram)
