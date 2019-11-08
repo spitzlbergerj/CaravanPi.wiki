@@ -25,5 +25,5 @@ The assembly of the many components and sensors is not trivial, thanks to the GP
 Some of the housings for the sensors were created on the 3D printer.
 
 ### Housing BME280
-[Housing BME280](https://www.thingiverse.com/thing:3340471)
+[Thingiverse Housing BME280](https://www.thingiverse.com/thing:3340471)
 ![Housinf BME280](https://thingiverse-production-new.s3.amazonaws.com/assets/d5/18/ed/69/2f/Voet.jpg)
