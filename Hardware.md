@@ -18,7 +18,7 @@ I used the following components for my setup ([Amazon list](https://www.amazon.d
 - RGB LED to indicate the tilt angle 
 - various buttons, resistors, diodes
 
-##Cabling
+## Cabling
 
 The use of Cat6 network cables is intended for cabling in caravans. As a rule, the routing of 2 Cat6 cables to the rear and to the other side of the caravan and 3 cables from the Raspberry to the front of the caravan or motorhome should be sufficient.
 
