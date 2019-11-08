@@ -1,7 +1,7 @@
 * [**Home**](home)
 * Use of CaravanPi
     * [**Determination of Position**](Position-determination-and-display-for-a-caravan)
-* Hardware
+* [**Hardware**](Hardware)
     * [**Raspberry Pi**](Raspberry-Pi)
     * [**Power Supply**](Power-Supply)
     * [**Monitor**](Monitor)
