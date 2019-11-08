@@ -5,3 +5,9 @@ A 3-axis acceleration sensor is used to determine and display the position of th
 ![ADXL345 - Triple-Axis Accelerometer (+-2g/4g/8g/16g) w/ I2C/SPI](https://cdn-shop.adafruit.com/970x728/1231-00.jpg)
 
 The sensor measures the acceleration due to gravity in three axes. Only two of the three axes are used to determine the position. The deviation angle is determined from the different acceleration values via a sinusoidal function. The actual deviation at the corners in cm can then be calculated from this, as long as the dimensions of the caravan and the distances of the sensor to the outer walls and to the axis are known. 
+
+The difficulty in evaluating the sensor data lies precisely in the sensitivity of the sensor. This senses even the smallest vibrations. Even an activated freezer in the neighbouring room influences the sensor and can be measured. Since accuracy is required, however, the evaluation software must be able to ignore outliers and average them over a number of measurements. This is how the script is structured in CaravanPi.
+
+There must also be a way to calibrate the sensor. With CaravanPi this is solved by a tactile switch. As soon as the caravan is horizontal, press the switch. The current sensor values are then stored as the values for "horizontal" and used in the future.
+
+With the software in CaravanPi it is also possible to mark a current position in the transverse direction of the caravan as "temporarily horizontal". This makes it easier to use the LEDS for further alignment. This function can be used, for example, if the caravan cannot or should not be aligned horizontally to the last millimetre for one night. 
