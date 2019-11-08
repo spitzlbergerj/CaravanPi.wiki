@@ -1,0 +1,1 @@
+![ADXL345 - Triple-Axis Accelerometer (+-2g/4g/8g/16g) w/ I2C/SPI](https://cdn-shop.adafruit.com/970x728/1231-00.jpg)
