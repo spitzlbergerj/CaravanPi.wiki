@@ -17,3 +17,6 @@ I used the following components for my setup ([Amazon list](https://www.amazon.d
 ### further components
 - RGB LED to indicate the tilt angle 
 - various buttons, resistors, diodes
+
+## Assembly
+The assembly of the many components and sensors is not trivial, thanks to the GPIO bar of the Raspberry Pi with two extensions of GPIO to perform well. Details can be found in the circuit diagram and the board design.
