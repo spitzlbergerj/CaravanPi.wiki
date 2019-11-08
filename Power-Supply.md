@@ -8,7 +8,7 @@ Since a whole series of sensors and LEDs are to be operated on the Raspberry, th
 
 ## Wide Range power supply 6 - 61 Volt to 5 Volt, 3 A
 
-To run the Raspberry on the vehicle battery I use the StromPi hat from Joy-IT together with the battery hat available there.
+To run the Raspberry on the vehicle battery I use the StromPi HAT (Hardware Attached on Top) from Joy-IT together with the battery hat available there.
 
 ![Joy-IT StromPi](https://www.joy-it.net/files/files/Produkte/RB-StromPI3/RB-Strompi3-03.png)
 
