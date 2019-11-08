@@ -18,6 +18,11 @@ I used the following components for my setup ([Amazon list](https://www.amazon.d
 - RGB LED to indicate the tilt angle 
 - various buttons, resistors, diodes
 
+##Cabling
+
+The use of Cat6 network cables is intended for cabling in caravans. As a rule, the routing of 2 Cat6 cables to the rear and to the other side of the caravan and 3 cables from the Raspberry to the front of the caravan or motorhome should be sufficient.
+
+Cat6 cables are suitable because they are already twisted in pairs, which is absolutely necessary, for example, to extend the I2C bus.
 ## Assembly
 The assembly of the many components and sensors is not trivial, thanks to the GPIO bar of the Raspberry Pi with two extensions of GPIO to perform well. Details can be found in the circuit diagram and the board design.
 
