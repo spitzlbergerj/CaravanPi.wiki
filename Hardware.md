@@ -20,3 +20,6 @@ I used the following components for my setup ([Amazon list](https://www.amazon.d
 
 ## Assembly
 The assembly of the many components and sensors is not trivial, thanks to the GPIO bar of the Raspberry Pi with two extensions of GPIO to perform well. Details can be found in the circuit diagram and the board design.
+
+## 3D prints
+Some of the housings for the sensors were created on the 3D printer.
