@@ -11,3 +11,5 @@ The difficulty in evaluating the sensor data lies precisely in the sensitivity o
 There must also be a way to calibrate the sensor. With CaravanPi this is solved by a tactile switch. As soon as the caravan is horizontal, press the switch. The current sensor values are then stored as the values for "horizontal" and used in the future.
 
 With the software in CaravanPi it is also possible to mark a current position in the transverse direction of the caravan as "temporarily horizontal". This makes it easier to use the LEDS for further alignment. This function can be used, for example, if the caravan cannot or should not be aligned horizontally to the last millimetre for one night. 
+
+![](https://raw.githubusercontent.com/spitzlbergerj/CaravanPi/master/images/WindschiefeFlaeche-WinkelBerechnung.jpg)
