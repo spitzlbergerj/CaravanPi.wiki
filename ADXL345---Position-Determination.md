@@ -13,3 +13,18 @@ There must also be a way to calibrate the sensor. With CaravanPi this is solved 
 With the software in CaravanPi it is also possible to mark a current position in the transverse direction of the caravan as "temporarily horizontal". This makes it easier to use the LEDS for further alignment. This function can be used, for example, if the caravan cannot or should not be aligned horizontally to the last millimetre for one night. 
 
 ![](https://raw.githubusercontent.com/spitzlbergerj/CaravanPi/master/images/WindschiefeFlaeche-WinkelBerechnung.jpg)
+
+The calculation of the current situation then follows the following approach:
+If one goes the inclined plane abs_b steps in direction of the angle α, the height difference to the horizontal plane results so:
+
+sin(α) = h_α / abs_b <=> h_α = abs_b * sin(α)
+
+If you then go in the other direction, this difference in altitude is added:
+
+h_β = abs_l * sin(β)
+
+Then the result
+
+sin(γ)= (h_α + h_β) / (√(abs_b2+ abs_l2))
+
+This calculation makes the assumption that the area is the roof on a room with exactly rectangular base area and exactly vertical walls. The roof itself is then no longer a rectangle, but a parallelogram. This leads in the case of the caravan of course to an inaccuracy, which is negligible however.
