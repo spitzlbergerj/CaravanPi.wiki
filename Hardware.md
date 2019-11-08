@@ -1,11 +1,11 @@
-The entire project is based on a **Raspberry Pi 3 Model B+** with various sensors and corresponding software. Of course you can also use other components than the ones listed here. The brand names are only examples.
+The entire project is based on a **Raspberry Pi 3 Model B+** with various sensors and corresponding software. Of course you can also use other components than the ones listed here. The brand names are only examples. For details, please refer to the submenu on the right.
 
 I used the following components for my setup ([Amazon list](https://www.amazon.de/hz/wishlist/ls/8X4523DQKQ95?ref_=wl_share)):
 
 ### Computer
 - Raspberry Pi 3 Modell B+
 
-### power Supply
+### Power Supply
 
 ### Sensor
 - Single point load cell for weighing the gas cylinder ([Bosche H10A for 20 kg](https://www.bosche.eu/en/scale-components/load-cells/single-point-load-cell/single-point-load-cell-h10a)) 
