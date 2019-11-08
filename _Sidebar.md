@@ -6,7 +6,7 @@
     * [**Circuit Diagram**](Circuit-Diagram)
     * [**Circuit Board**](Circuit-Board)
     * [**Sensors**](Sensors)
-        * [**ADXL345 3-axis-accelerometer**](ADXL345)
+        * [**ADXL345 3-axis-accelerometer**](ADXL345---Position-Determination)
         * [**HX711 scale sensor**](HX711)
         * [**BME280 climate sensor**](BME280)
         * [**DS18B20 cable temperature sensor**](DS18B20)
