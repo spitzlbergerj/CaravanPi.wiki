@@ -1,7 +1,7 @@
 # CaravanPi
 System for measuring and displaying various values in caravans and motor homes, including climate values, filling levels and levelling data. Magic Mirror is used for presentation.
 
-([go directly to the installation guide](https://github.com/spitzlbergerj/CaravanPi/blob/master/README.md))
+([go directly to the installation guide](https://github.com/spitzlbergerj/CaravanPi/wiki/Installation))
 
 ***This project is currently under development!***
 
