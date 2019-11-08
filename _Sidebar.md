@@ -7,7 +7,7 @@
     * [**Circuit Board**](Circuit-Board)
     * [**Sensors**](Sensors)
         * [**ADXL345 3-axis-accelerometer**](ADXL345---Position-Determination)
-        * [**HX711 scale sensor**](HX711)
+        * [**HX711 scale sensor**](HX711---determine-the-gas-cylinder-content)
         * [**BME280 climate sensor**](BME280)
         * [**DS18B20 cable temperature sensor**](DS18B20)
         * [**RCWL-0516 microwave motion sensor**](RCWL-0516)
