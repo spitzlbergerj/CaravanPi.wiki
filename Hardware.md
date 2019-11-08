@@ -26,4 +26,9 @@ Some of the housings for the sensors were created on the 3D printer.
 
 ### Housing BME280
 [Thingiverse Housing BME280](https://www.thingiverse.com/thing:3340471)
-![Housinf BME280](https://thingiverse-production-new.s3.amazonaws.com/assets/d5/18/ed/69/2f/Voet.jpg)
+![Housing BME280](https://thingiverse-production-new.s3.amazonaws.com/assets/d5/18/ed/69/2f/Voet.jpg)
+
+### Housing AXDL345
+[Thingiverse Housing AXDL345](https://www.thingiverse.com/thing:2767960)
+![Housing AXDL345](https://cdn.thingiverse.com/renders/ac/35/44/e2/78/778226e7d61548057a49c066793141bc_preview_featured.jpg)
+
