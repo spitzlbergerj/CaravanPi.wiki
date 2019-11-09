@@ -219,3 +219,26 @@ In the following the schematic on breadboards is shown. Unfortunately it has bec
 </tr>
 </tbody>
 </table>
+
+<table>
+<tbody>
+<tr>
+<td>SDA</td>
+<td>Widerstand<br />gegen GND</td>
+<td>BME280-1</td>
+<td>BME280-2</td>
+<td>ADXL345</td>
+<td>MCP23017-1</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>SCL</td>
+<td>Widerstand<br />gegen GND</td>
+<td>BME280-2</td>
+<td>BME280-2</td>
+<td>ADXL345</td>
+<td>MCP23017-2</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
