@@ -1,7 +1,5 @@
 ## Installation Guide
-The individual installation steps are described below in a recommended order. Professional Raspberry Pi and Linux users can also use other installation paths.
-
-Please test after each installation step whether the installed function is also given and runs error-free. Only then will you be able to take the next step.
+The individual installation steps are described below in a recommended order. Please test after each installation step whether the installed function is also given and runs error-free. Only then will you be able to take the next step.
 
 The individual installation steps usually contain possible test scenarios with which the functionality can be tested.
 
