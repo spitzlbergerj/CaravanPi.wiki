@@ -11,7 +11,7 @@ As a rule, the installation procedure includes these points:
 within the initial configuration make the following settings:
 - Set the country, language and location to e.g.
    - Germany
-   - English
+   - German
    - Berlin
 - Setting a [secure password](https://de.wikipedia.org/wiki/Passwort#Wahl_sicherer_Passw%C3%B6rter)
 - Set screen to
