@@ -2,6 +2,8 @@ For the operation of Magic Mirror as a display unit for CaravanPi, at least the 
 
 # recommended 3rd-party modules for Magic Mirror
 ## MMM Remote Control
+This module for the Magic Mirror² allows you to quickly shutdown your mirror through a web browser. The website should work fine on any device (desktop, smart phone, tablet, ...). In addition, a whole range of configurations are possible via these modules.
+![](https://github.com/Jopyth/MMM-Remote-Control/blob/master/.github/main.png) ![](https://github.com/Jopyth/MMM-Remote-Control/blob/master/.github/power.png)
 
 ## MMM-SystemStats
 
