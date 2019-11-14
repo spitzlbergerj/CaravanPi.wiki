@@ -1,0 +1,3 @@
+The values from the sensors are read out regularly and stored in special files in the values directory. The Python scripts required to read the sensors are triggered every minute by so-called cron jobs. The cron jobs are scheduled in the crontabs of user root and user pi. 
+
+Usually the python scripts are started every minute. The python script to determine the position is started once during the boot process and then runs permanently.
