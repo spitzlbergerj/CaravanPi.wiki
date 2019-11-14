@@ -28,7 +28,7 @@
     * [**Caravan Pi**](Installing-CaravanPi)
     * [**tactile switch to (re)start, stop and boot the Pi**](Tactile-Switch-as-on-off-switch)
     * [**libraries for sensors**](Installing-the-libraries-for-the-Sensors)
-    * [**regular program starts**](Installing-Crontabs)
+    * [**periodical program starts**](Installing-Crontabs)
     * [**motion detection**](Installing-the-Motion-Detection)
     * [**Magic Mirror modules**](Installing-modules-for-MagicMirror)
     * [**Backup into the cloud**](Installing-Backup-into-the-Cloud)
