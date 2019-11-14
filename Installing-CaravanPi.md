@@ -10,3 +10,4 @@ Then clone this repository:
 git clone https://github.com/spitzlbergerj/CaravanPi
 ````
 
+The cloning should create the CaravanPi Directory structure and make all the software available. 
