@@ -1,5 +1,6 @@
 When installing the Raspberry Pi, please refer to the current manual at [raspberrypi.org](https://www.raspberrypi.org/documentation/installation/) for further information. 
 
+# Steps
 As a rule, the installation procedure includes these points:
 - Download the current Raspbian version
 - Flashing a suitable SD card
@@ -8,7 +9,8 @@ As a rule, the installation procedure includes these points:
 - Initial configuration (language, country, password, Wifi networks, software update, ...)
 - Restart the Raspberry Pi
 
-within the initial configuration make the following settings:
+# initial configuration
+Within the initial configuration make the following settings:
 - Set the country, language and location to e.g.
    - Germany
    - German
