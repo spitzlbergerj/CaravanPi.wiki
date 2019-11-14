@@ -1,5 +1,7 @@
 For the operation of Magic Mirror as a display unit for CaravanPi, at least the following Magic Mirror modules are recommended. Additional modules can of course also be installed if required. An overview of existing Magic Mirror modules can be found in this [overview](https://github.com/MichMich/MagicMirror/wiki/3rd-party-modules)
 
+The installation instructions for the modules can be found in the respective (linked) github Repository
+
 # recommended 3rd-party modules for Magic Mirror
 ## [MMM Remote Control](https://github.com/Jopyth/MMM-Remote-Control)
 This module for the Magic Mirror² allows you to quickly shutdown your mirror through a web browser. The website should work fine on any device (desktop, smart phone, tablet, ...). In addition, a whole range of configurations are possible via these modules.
@@ -7,8 +9,9 @@ This module for the Magic Mirror² allows you to quickly shutdown your mirror th
 ![](https://github.com/Jopyth/MMM-Remote-Control/blob/master/.github/main.png) ![](https://github.com/Jopyth/MMM-Remote-Control/blob/master/.github/power.png)
 
 ## [MMM-SystemStats](spitzlbergerj/MMM-SystemStats)
+This MagicMirror modules, shows the processor temperature, system load, available RAM, uptime and free disk space.
 
-## MMM Network Scanner
+![](https://raw.githubusercontent.com/spitzlbergerj/MMM-SystemStats/master/img/MMM-SystemStats-line.jpg)
 
 # necessary CaravanPi modules for Magic Mirror
 
