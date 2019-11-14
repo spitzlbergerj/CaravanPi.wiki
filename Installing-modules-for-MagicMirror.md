@@ -1,0 +1,38 @@
+For the operation of Magic Mirror as a display unit for CaravanPi, at least the following Magic Mirror modules are recommended. Additional modules can of course also be installed if required. An overview of existing Magic Mirror modules can be found in this [overview](https://github.com/MichMich/MagicMirror/wiki/3rd-party-modules)
+
+# recommended 3rd-party modules for Magic Mirror
+## MMM Remote Control
+
+## MMM-SystemStats
+
+## MMM Network Scanner
+
+# necessary CaravanPi modules for Magic Mirror
+
+The following modules were created:
+
+- [MMM-CaravanPiClimate](https://github.com/spitzlbergerj/MMM-CaravanPiTemperature)
+- [MMM-CaravanPiGasWeight](https://github.com/spitzlbergerj/MMM-CaravanPiGasWeight)
+- [MMM-CaravanPiPosition](https://github.com/spitzlbergerj/MMM-CaravanPiPosition)
+- [MMM-CaravanPiTemperature](https://github.com/spitzlbergerj/MMM-CaravanPiTemperature)
+
+### MMM-CaravanPiClimate
+The MMM-CaravanPiClimate module displays climate values from the BME280 sensors. The corresponding Python scripts in CaravanPi can be found in the CaravanPi/climate/ directory.
+
+<img src="https://raw.githubusercontent.com/spitzlbergerj/MMM-CaravanPiTemperature/master/img/MMM-CaravanPiTemperature-Screendump-Boxlines.jpg">
+
+### MMM-CaravanPiGasWeight
+The MMM-CaravanPiGasWeight module displays measured values from the gas cylinder scale. The corresponding Python scripts in CaravanPi can be found in the CaravanPi/gas-weight/ directory.
+
+<img src="https://raw.githubusercontent.com/spitzlbergerj/MMM-CaravanPiGasWeight/master/img/MMM-CaravanPiGasWeight-Screendump-Boxlines.jpg">
+
+### MMM-CaravanPiPosition
+The MMM-CaravanPiPosition module displays measured values and calculation results based on them from the ADXL345 position sensor. The corresponding Python scripts in CaravanPi are located in the CaravanPi/position/ directory.
+
+<img src="https://raw.githubusercontent.com/spitzlbergerj/MMM-CaravanPiPosition/master/img/MMM-CaravanPiPosition-Screendump.jpg">
+
+
+### MMM-CaravanPiTemperature
+The MMM-CaravanPiTemperature module displays measured values from the DS18B20 wired thermal sensors. The corresponding Python scripts in CaravanPi can be found in the CaravanPi/temperature/ directory.
+
+<img src="https://raw.githubusercontent.com/spitzlbergerj/MMM-CaravanPiTemperature/master/img/MMM-CaravanPiTemperature-Screendump-Boxlines.jpg">
