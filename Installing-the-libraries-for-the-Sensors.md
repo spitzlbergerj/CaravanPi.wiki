@@ -48,7 +48,11 @@ In order to address the I2C bus via python, the corresponding library must be lo
 sudo apt-get install python-smbus i2c tools
 ````
 
-Please note:
+Loading the modules is also done by /boot/config.txt. This must now also be extended
+````
+sudo nano /boot/config.txt
+````
+Insert the following lines at the end
 ````
 dtparam=i2c1=on
 dtparam=i2c_arm=on
