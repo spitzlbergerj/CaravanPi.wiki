@@ -25,6 +25,7 @@
 * [**Installation**](Installation)
     * [**Raspberry Pi**](Installing-the-Raspberry-Pi)
     * [**Magic Mirror**](Installing-the-MagicMirror)
+    * [**Bottle Framework for webservices**](Installing-the-BottleFramework)
     * [**Caravan Pi**](Installing-CaravanPi)
     * [**tactile switch to (re)start, stop and boot the Pi**](Tactile-Switch-as-on-off-switch)
     * [**libraries for sensors**](Installing-the-libraries-for-the-Sensors)
