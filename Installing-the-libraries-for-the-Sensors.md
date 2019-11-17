@@ -60,6 +60,24 @@ dtparam=i2c_arm=on
 
 see also https://www.thomaschristlieb.de/mit-dem-bme280-sensor-luftdruck-temperatur-und-feuchtigkeit-ins-internet-bringen/
 
+At the end control it with
+
+````
+i2cdetect -y 1
+````
+the result should be
+````
+     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+00:          -- -- -- -- -- -- -- -- -- -- -- -- --
+10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+20: 20 21 -- -- -- -- -- -- -- -- -- -- -- -- -- --
+30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+50: -- -- -- 53 -- -- -- -- -- -- -- -- -- -- -- --
+60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+70: -- -- -- -- -- -- 76 77
+````
+
 # Install Adafruit Python Library Bundle for ADXL345 3-Axis Sensor
 
 The Adafruit Library at https://github.com/adafruit/Adafruit_CircuitPython_Bundle is used to control the ADXL345. 
