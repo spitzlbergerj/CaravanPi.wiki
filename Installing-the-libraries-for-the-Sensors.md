@@ -78,6 +78,13 @@ the result should be
 70: -- -- -- -- -- -- 76 77
 ````
 
+ID 20 = MCP23017 - 1
+ID 21 = MCP23017 - 2
+ID 53 = ADXL345
+ID 76 = BME280 - 1
+ID 77 = BME280 - 2
+
+
 # Install Adafruit Python Library Bundle for ADXL345 3-Axis Sensor
 
 The Adafruit Library at https://github.com/adafruit/Adafruit_CircuitPython_Bundle is used to control the ADXL345. 
