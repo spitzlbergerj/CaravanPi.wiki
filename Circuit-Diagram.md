@@ -279,7 +279,7 @@ I2C-Bus
 </tbody>
 </table>
 
-MCP23017 - 1
+<p>MCP 23017 - I2C-Address 20</p>
 <table style="width: 594px;">
 <tbody>
 <tr>
@@ -308,26 +308,26 @@ MCP23017 - 1
 <tr>
 <td style="width: 170px; text-align: right;">GND&nbsp;</td>
 <td style="text-align: center; width: 47px;">A0</td>
-<td style="width: 144px; text-align: right;">LED-Vo Red</td>
+<td style="width: 144px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 76px;">B0</td>
 <td style="text-align: center; width: 65px;">A0</td>
-<td style="width: 188px; text-align: left;">LED-Vo Red</td>
+<td style="width: 188px; text-align: left;">LED-VR Blue</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 47px;">Reset</td>
-<td style="width: 144px; text-align: right;">LED-Vo Green</td>
+<td style="width: 144px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 76px;">B1</td>
 <td style="text-align: center; width: 65px;">A1</td>
-<td style="width: 188px; text-align: left;">LED-Vo Green</td>
+<td style="width: 188px; text-align: left;">LED-VR Red</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 47px;">NC</td>
-<td style="width: 144px; text-align: right;">LED-Vo Blue</td>
+<td style="width: 144px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 76px;">B2</td>
 <td style="text-align: center; width: 65px;">A2</td>
-<td style="width: 188px; text-align: left;">LED-Vo Blue</td>
+<td style="width: 188px; text-align: left;">LED-VR Green</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;</td>
@@ -335,7 +335,7 @@ MCP23017 - 1
 <td style="width: 144px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 76px;">B3</td>
 <td style="text-align: center; width: 65px;">A3</td>
-<td style="width: 188px; text-align: left;">LED-Vo Red</td>
+<td style="width: 188px; text-align: left;">LED-VL Blue</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;SDA</td>
@@ -343,7 +343,7 @@ MCP23017 - 1
 <td style="width: 144px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 76px;">B4</td>
 <td style="text-align: center; width: 65px;">A4</td>
-<td style="width: 188px; text-align: left;">LED-Vo Green</td>
+<td style="width: 188px; text-align: left;">LED-VL Red</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;SCL</td>
@@ -351,7 +351,7 @@ MCP23017 - 1
 <td style="width: 144px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 76px;">B5</td>
 <td style="text-align: center; width: 65px;">A5</td>
-<td style="width: 188px; text-align: left;">LED-Vo Blue</td>
+<td style="width: 188px; text-align: left;">LED-VL Green</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;GND</td>
@@ -359,20 +359,20 @@ MCP23017 - 1
 <td style="width: 144px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 76px;">B6</td>
 <td style="text-align: center; width: 65px;">A6</td>
-<td style="width: 188px; text-align: left;">LED-Vo Red</td>
+<td style="width: 188px; text-align: left;">LED-Vo Blue</td>
 </tr>
 <tr>
-<td style="width: 170px; text-align: right;">&nbsp;VCC</td>
+<td style="width: 170px; text-align: right;">&nbsp;3.3 V</td>
 <td style="text-align: center; width: 47px;">VCC</td>
-<td style="width: 144px; text-align: right;">LED-Vo Blue</td>
+<td style="width: 144px; text-align: right;">LED-Vo Green</td>
 <td style="text-align: center; width: 76px;">B7</td>
 <td style="text-align: center; width: 65px;">A7</td>
-<td style="width: 188px; text-align: left;">LED-Vo Green</td>
+<td style="width: 188px; text-align: left;">LED-Vo Red</td>
 </tr>
 </tbody>
 </table>
-
-MCP23017 - 2
+<p>&nbsp;</p>
+<p>MCP 23017 - I2C-Address 21</p>
 <table style="width: 594px;">
 <tbody>
 <tr>
@@ -401,26 +401,26 @@ MCP23017 - 2
 <tr>
 <td style="width: 170px; text-align: right;">GND&nbsp;</td>
 <td style="text-align: center; width: 47px;">A0</td>
-<td style="width: 144px; text-align: right;">LED-Vo Red</td>
+<td style="width: 144px; text-align: right;">LED-HR Blue&nbsp;</td>
 <td style="text-align: center; width: 76px;">B0</td>
 <td style="text-align: center; width: 65px;">A0</td>
-<td style="width: 188px; text-align: left;">LED-Vo Red</td>
+<td style="width: 188px; text-align: left;">LED-HL Blue</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 47px;">Reset</td>
-<td style="width: 144px; text-align: right;">LED-Vo Green</td>
+<td style="width: 144px; text-align: right;">LED-HR Red&nbsp;</td>
 <td style="text-align: center; width: 76px;">B1</td>
 <td style="text-align: center; width: 65px;">A1</td>
-<td style="width: 188px; text-align: left;">LED-Vo Green</td>
+<td style="width: 188px; text-align: left;">LED-HL Red</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 47px;">NC</td>
-<td style="width: 144px; text-align: right;">LED-Vo Blue</td>
+<td style="width: 144px; text-align: right;">LED-HR Green&nbsp;</td>
 <td style="text-align: center; width: 76px;">B2</td>
 <td style="text-align: center; width: 65px;">A2</td>
-<td style="width: 188px; text-align: left;">LED-Vo Blue</td>
+<td style="width: 188px; text-align: left;">LED-HL Green</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;</td>
@@ -428,7 +428,7 @@ MCP23017 - 2
 <td style="width: 144px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 76px;">B3</td>
 <td style="text-align: center; width: 65px;">A3</td>
-<td style="width: 188px; text-align: left;">LED-Vo Red</td>
+<td style="width: 188px; text-align: left;">LED-ZR Blue</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;SDA</td>
@@ -436,7 +436,7 @@ MCP23017 - 2
 <td style="width: 144px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 76px;">B4</td>
 <td style="text-align: center; width: 65px;">A4</td>
-<td style="width: 188px; text-align: left;">LED-Vo Green</td>
+<td style="width: 188px; text-align: left;">LED-ZR Red</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;SCL</td>
@@ -444,7 +444,7 @@ MCP23017 - 2
 <td style="width: 144px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 76px;">B5</td>
 <td style="text-align: center; width: 65px;">A5</td>
-<td style="width: 188px; text-align: left;">LED-Vo Blue</td>
+<td style="width: 188px; text-align: left;">LED-ZR Green</td>
 </tr>
 <tr>
 <td style="width: 170px; text-align: right;">&nbsp;GND</td>
@@ -452,15 +452,15 @@ MCP23017 - 2
 <td style="width: 144px; text-align: right;">&nbsp;</td>
 <td style="text-align: center; width: 76px;">B6</td>
 <td style="text-align: center; width: 65px;">A6</td>
-<td style="width: 188px; text-align: left;">LED-Vo Red</td>
+<td style="width: 188px; text-align: left;">LED-ZL Blue</td>
 </tr>
 <tr>
-<td style="width: 170px; text-align: right;">&nbsp;VCC</td>
+<td style="width: 170px; text-align: right;">&nbsp;3.3 V</td>
 <td style="text-align: center; width: 47px;">VCC</td>
-<td style="width: 144px; text-align: right;">LED-Vo Blue</td>
+<td style="width: 144px; text-align: right;">LED-ZL Green</td>
 <td style="text-align: center; width: 76px;">B7</td>
 <td style="text-align: center; width: 65px;">A7</td>
-<td style="width: 188px; text-align: left;">LED-Vo Green</td>
+<td style="width: 188px; text-align: left;">LED-ZL Red</td>
 </tr>
 </tbody>
 </table>
