@@ -399,7 +399,7 @@ I2C-Bus
 <td style="width: 188px; text-align: left;">&nbsp;</td>
 </tr>
 <tr>
-<td style="width: 170px; text-align: right;">GND&nbsp;</td>
+<td style="width: 170px; text-align: right;">3.3&nbsp;V</td>
 <td style="text-align: center; width: 47px;">A0</td>
 <td style="width: 144px; text-align: right;">LED-HR Blue&nbsp;</td>
 <td style="text-align: center; width: 76px;">B0</td>
