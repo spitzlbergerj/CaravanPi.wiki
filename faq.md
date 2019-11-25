@@ -10,7 +10,7 @@ There should now be some directorys (symbolic links) like 28-01144f******
 the values should be in this files
 ````
 ls -al 28*/w1_slave
-cat 28-01144f936caa
+cat 28*/w1_slave
 ````
 The output for DS28S20 should be like
 ````
