@@ -5,7 +5,7 @@
     * [**MagicMirror installieren**](MagicMirror-installieren)
     * [**Bottle Framework installieren**](Bottle-Framework-installieren)
     * [**CaravanPi Skripte installieren**](Caravan-Pi-Skripte-installieren)
-    * [**Ein-/Aus-Schalter installieren**](Hardware-Taster-als-Ein--Aus-Schalter)
+    * [**Ein-/Aus-Schalter installieren**](Hardware-Taster-als-Ein-Aus-Schalter)
 * Use of CaravanPi
     * [**Determination of Position**](Position-determination-and-display-for-a-caravan)
 * [**Hardware**](Hardware)
