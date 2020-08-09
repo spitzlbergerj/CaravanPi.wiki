@@ -4,6 +4,7 @@
     * [**Raspberry Pi OS installieren und initial konfigurieren**](Raspberry-Pi-OS-installieren)
     * [**MagicMirror installieren**](MagicMirror-installieren)
     * [**Bottle Framework installieren**](Bottle-Framework-installieren)
+    * [**CaravanPi Skripte installieren**](Caravan-Pi-Skripte-installieren)
 * Use of CaravanPi
     * [**Determination of Position**](Position-determination-and-display-for-a-caravan)
 * [**Hardware**](Hardware)
