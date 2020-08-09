@@ -15,7 +15,7 @@ sudo modprobe w1-therm
 sudo lsmod
 ```
 
-Die derzeit angeschlossenen 1-Wire Sensoren sollten hierdurch aufgelistet werden.
+Die derzeit aktivierten Module werden hierdurch aufgelistet. wire sollte sich darin wiederfinden.
 
 Desweiteren muss /etc/modules erweitert werden
 
