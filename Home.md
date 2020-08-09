@@ -3,6 +3,8 @@ System for measuring and displaying various values in caravans and motor homes, 
 
 ([go directly to the installation guide](https://github.com/spitzlbergerj/CaravanPi/wiki/Installation))
 
+([direkt zur deutschen Aufbauanleitung (im Aufbau)](https://github.com/spitzlbergerj/CaravanPi/wiki/Installation-(deutsch)))
+
 ***This project is currently under development!***
 
 ## Motivation
