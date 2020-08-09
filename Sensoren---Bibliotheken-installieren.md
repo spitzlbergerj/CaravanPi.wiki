@@ -1,39 +1,56 @@
-Installieren der Bibliotheken für die Sensoren
-Josef Spitzlberger editierte diese Seite am 17. November 2019 - 6 Revisionen
-CaravanPi liest eine ganze Reihe von Sensoren ab. Um das Auslesen zu ermöglichen, müssen eine Reihe von Voraussetzungen erfüllt sein.
+CaravanPi liest eine ganze Reihe von Sensoren aus. Um die Nutzung der Sensoren zu ermöglichen, müssen eine Reihe von Voraussetzungen erfüllt sein.
 
-1-Draht-Sensoren einrichten
+# 1-Wire-Sensoren einrichten
 Aktivieren Sie die 1-Wire-Funktionalität mit den folgenden Befehlen
 
-sudo modprobe draht 
+```
+sudo modprobe wire 
 sudo modprobe w1-gpio 
-sudo modsonde w1-therm
-Der Erfolg dieser Befehle kann mit überprüft werden:
+sudo modprobe w1-therm
+```
 
+Überprüfen Sie den Erfolg dieser Befehle mit
+
+```
 sudo lsmode
-Die derzeit aktivierten Module sollten nun hier aufgelistet werden.
+```
 
-Jetzt muss /etc/modules erweitert werden
+Die derzeit angeschlossenen 1-Wire Sensoren sollten hierdurch aufgelistet werden.
 
-sudo nano /etc/module
-Fügen Sie am Ende die folgenden Zeilen ein
+Desweiteren muss /etc/modules erweitert werden
 
-telegrafieren Sie
+```
+sudo nano /etc/modules
+```
+
+Fügen Sie am Ende der Datei die folgenden Zeilen ein
+
+```
+wire
 w1-gpio
 w1-therm
+```
+
 Das Laden der Module erfolgt über /boot/config.txt. Diese muss nun ebenfalls erweitert werden
 
+```
 sudo nano /boot/config.txt
-Fügen Sie am Ende die folgenden Zeilen ein
+```
 
-# Temperatursensor auf 1-Draht
+Fügen Sie am Ende der Datei die folgenden Zeilen ein
+
+```
+# Temperature sensor on 1-Wire
 dtoverlay=w1-gpio
 gpiopin=4
+```
+
 Dieser Eintrag setzt voraus, dass die Temperatursensoren an GPIO-Pin #4 angeschlossen sind. Es können mehrere Sensoren parallel angeschlossen werden. Ein 4,7-K-Ohm-Widerstand muss zwischen der 3,3-Volt-Leitung und der Datenleitung Pin #4 angeschlossen werden.
 
-Siehe auch http://webnist.de/temperatur-sensor-ds1820-am-raspberry-pi-mit-python/.
+Siehe auch http://webnist.de/temperatur-sensor-ds1820-am-raspberry-pi-mit-python/
 
-Konfigurieren von I2C
+
+# Konfigurieren von I2C
 Um den I2C-Bus über Python ansprechen zu können, muss die entsprechende Bibliothek geladen werden:
 
 sudo apt-get install python-smbus i2c-Werkzeuge
