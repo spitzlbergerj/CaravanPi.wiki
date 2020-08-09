@@ -12,7 +12,7 @@ sudo modprobe w1-therm
 Überprüfen Sie den Erfolg dieser Befehle mit
 
 ```
-sudo lsmode
+sudo lsmod
 ```
 
 Die derzeit angeschlossenen 1-Wire Sensoren sollten hierdurch aufgelistet werden.
