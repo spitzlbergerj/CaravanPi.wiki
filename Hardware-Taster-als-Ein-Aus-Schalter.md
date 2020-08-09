@@ -1,11 +1,11 @@
 Um die SD Karte eines Raspberry Pi zu schützen, sollte der Raspberry nicht einfach durch Ausstecken gestoppt werden. Daher bauen wir einen Ein-/Aus-Schalter ein.
 
-Das github CaravanPi-Paket enthält hierzu die Dateien **pishutdown.py** und **pishutdown.service** im Verzeichnis **pishutdown**. Da wird den I2C-Bus nutzen wollen, müssen wir einen Trick anwenden, um den Taster anzuschließen. Wir nutzen dazu eine Diode wie unten beschrieben.
+Das github CaravanPi-Paket enthält hierzu die Dateien **pishutdown.py** und **pishutdown.service** im Verzeichnis **pishutdown**. Da wir den I2C-Bus nutzen wollen, müssen wir einen Trick anwenden, um den Taster anzuschließen. Wir nutzen dazu eine Diode wie unten beschrieben.
 
 Um einen Taster als Ein/Aus-Schalter einzurichten, führen wir folgende Schritte und Befehle aus
 
 - Anschließen eines Tasters an GPIO Pin #11 (BCM 17)
-- Einfügen einer Diode zwischen Pin #11 (BCM 17) und Pin #5 (BCM3). Flussrichtung #11 bis #5
+- Einfügen einer Diode zwischen Pin #11 (BCM 17) und Pin #5 (BCM3). Flussrichtung #11 nach #5
 - Installieren von pishutdown.py als Dienst mit den folgenden Befehlen
    ```
    sudo cp /home/pi/CaravanPi/pishutdown/pishutdown.py /usr/local/bin
