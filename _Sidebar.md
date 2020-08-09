@@ -1,6 +1,6 @@
 * [**Home**](home)
 * Deutsche Aufbauanleitung
-    * [**Aufbauanleitung**](Installation)
+    * [**Aufbauanleitung**](Installation-(deutsch))
 * Use of CaravanPi
     * [**Determination of Position**](Position-determination-and-display-for-a-caravan)
 * [**Hardware**](Hardware)
