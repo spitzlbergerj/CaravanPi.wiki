@@ -1,4 +1,4 @@
-Um die SD Karte eines Raspberry Pi zu schützen, sollte der Raspberry nicht einfach durch Ausstecken gestoppt werden. Daher Bauen wir einen Ein-/Aus-Schalter ein.
+Um die SD Karte eines Raspberry Pi zu schützen, sollte der Raspberry nicht einfach durch Ausstecken gestoppt werden. Daher bauen wir einen Ein-/Aus-Schalter ein.
 
 Das github CaravanPi-Paket enthält hierzu die Dateien **pishutdown.py** und **pishutdown.service** im Verzeichnis **pishutdown**. Da wird den I2C-Bus nutzen wollen, müssen wir einen Trick anwenden, um den Taster anzuschließen. Wir nutzen dazu eine Diode wie unten beschrieben.
 
