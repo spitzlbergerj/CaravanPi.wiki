@@ -5,7 +5,7 @@ Das github CaravanPi-Paket enthält hierzu die Dateien **pishutdown.py** und **p
 Um einen Taster als Ein/Aus-Schalter einzurichten, führen wir folgende Schritte und Befehle aus
 
 - Anschließen eines Tasters an GPIO Pin #11 (BCM 17) und an Ground (GND)
-- Einfügen einer Diode zwischen Pin #11 (BCM 17) und Pin #5 (BCM3). Flussrichtung #11 nach #5
+- Einfügen einer Diode zwischen Pin #11 (BCM 17) und Pin #5 (BCM3). Flussrichtung #5 nach #11
 - Installieren von pishutdown.py als Dienst mit den folgenden Befehlen
    ```
    sudo cp /home/pi/CaravanPi/pishutdown/pishutdown.py /usr/local/bin
