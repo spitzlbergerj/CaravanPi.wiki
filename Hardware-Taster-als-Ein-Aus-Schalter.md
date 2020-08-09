@@ -9,8 +9,8 @@ Um einen Taster als Ein/Aus-Schalter einzurichten, führen wir folgende Schritte
 - Installieren von pishutdown.py als Dienst mit den folgenden Befehlen
    ```
    sudo cp /home/pi/CaravanPi/pishutdown/pishutdown.py /usr/local/bin
-   sudo cp /home/pi/CaravanPi/pishutdown/pishutdown.service /etc/system/system
-   sudo systemctl ermöglichen pishutdown
+   sudo cp /home/pi/CaravanPi/pishutdown/pishutdown.service /etc/systemd/system
+   sudo systemctl enable pishutdown
    sudo systemctl start pishutdown
    ´´´
 
