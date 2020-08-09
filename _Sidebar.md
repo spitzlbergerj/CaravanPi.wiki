@@ -1,6 +1,7 @@
 * [**Home**](home)
 * Deutsche Aufbauanleitung
     * [**Aufbauanleitung**](Installation-(deutsch))
+    * [**Raspberry Pi OS installieren und initial konfigurieren**](Raspberry-Pi-OS-installieren)
 * Use of CaravanPi
     * [**Determination of Position**](Position-determination-and-display-for-a-caravan)
 * [**Hardware**](Hardware)
