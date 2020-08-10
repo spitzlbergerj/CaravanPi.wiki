@@ -8,6 +8,8 @@ Installieren Sie zu diesem Zeitpunkt keine weiteren Magic Mirror Module und bela
 # Funktionsprüfung
 - Nach dem Starten fährt Raspberry Pi bis zum Desktop hoch
 - Anschließend erscheint automatisch die Standard MagicMirror Anzeige
+
   ![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/MagicMirror-Standard.jpg)
+
 - Der Cursor verschwindet kurz nach dem Starten von MagicMirror
 - Der Bildschirmschoner aktiviert sich nicht, MagicMirror bleibt also dauerhaft sichtbar (ca. 15 - 20 Minuten warten)
