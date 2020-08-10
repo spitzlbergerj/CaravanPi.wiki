@@ -29,7 +29,7 @@ Anschließend ist die ```config.js``` des Magic Mirror unter ```/home/pi/Caravan
 }
 ````
 
-Schließlich muss der Bewegungsmelder angeschlossen werden. Dazu sind Ground und 3.3V entsprechend zu verbinden. Der Datenausgang ist mit dem GPIO Pin BCM25 zu verbinden.
+Schließlich muss der Bewegungsmelder angeschlossen werden. Dazu sind Ground und 3.3V entsprechend zu verbinden. Der Datenausgang ist mit dem GPIO Pin BCM25 zu verbinden. Ich verwende einen Radar-Sensor (auf dem Bild hochkant am linken Rand - grün) anstatt eines PIR-Sensors. Die Funktionalität und der Anschluss ist dabei identisch
 
 ![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPiBoard-PIR-Sensor.jpg)
 
