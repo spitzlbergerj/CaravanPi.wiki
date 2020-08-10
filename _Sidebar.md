@@ -1,6 +1,6 @@
 * [**Home**](home)
 * Deutsche Aufbauanleitung
-    * [**Aufbauanleitung**](Installation-(deutsch))
+    * [**Testaufbau**](Installation-(deutsch))
     * [**Raspberry Pi OS installieren und initial konfigurieren**](Raspberry-Pi-OS-installieren)
     * [**MagicMirror installieren**](MagicMirror-installieren)
     * [**Bottle Framework installieren**](Bottle-Framework-installieren)
