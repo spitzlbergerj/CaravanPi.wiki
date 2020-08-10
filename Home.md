@@ -1,9 +1,11 @@
 # CaravanPi
+System zur Messung und Anzeige verschiedener Sensorenwerte in Wohnwagen und Wohnmobilen, wie z.B. Klimawerte, Füllstände und Nivellierungsdaten. Zur Darstellung wird die Software Magic Mirror verwendet.
+
 System for measuring and displaying various values in caravans and motor homes, including climate values, filling levels and levelling data. Magic Mirror is used for presentation.
 
-([go directly to the installation guide](https://github.com/spitzlbergerj/CaravanPi/wiki/Installation))
-
 ([direkt zur deutschen Aufbauanleitung (im Aufbau)](https://github.com/spitzlbergerj/CaravanPi/wiki/Installation-(deutsch)))
+
+([go directly to the installation guide](https://github.com/spitzlbergerj/CaravanPi/wiki/Installation))
 
 ***This project is currently under development!***
 
