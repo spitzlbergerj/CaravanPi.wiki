@@ -31,7 +31,7 @@ Anschließend ist die ```config.js``` des Magic Mirror unter ```/home/pi/Caravan
 
 Schließlich muss der Bewegungsmelder angeschlossen werden. Dazu sind Ground und 3.3V entsprechend zu verbinden. Der Datenausgang ist mit dem GPIO Pin BCM25 zu verbinden. Ich verwende einen Radar-Sensor (auf dem Bild hochkant am linken Rand - grün) anstatt eines PIR-Sensors. Die Funktionalität und der Anschluss ist dabei identisch
 
-![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPiBoard-PIR-Sensor.jpg)
+![CaravanPi - Anschluss des Bewegungsmelders](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPiBoard-PIR-Sensor.jpg)
 
 **Achtung:**
 Diese Funktionalität geht davon aus, dass Sie einen Monitor verwenden, der schwarz wird, falls am HDMI Port kein Signal mehr anliegt. Dies ist nicht bei allen Monitoren der Fall. Der von mir verwendete Monitor funktioniert genau so.
