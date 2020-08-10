@@ -1,5 +1,13 @@
+# Vorgehen nach Anleitung MagicMirror
 Um Magic Mirror zu installieren, folgen Sie bitte den Schritten im [aktuellen Handbuch unter MagicMirror.builders](https://docs.magicmirror.builders/getting-started/installation.html). Bitte installieren Sie Magic Mirror mit automatischem Start von Magic Mirror.
 
 Nach der Installation von Magic Mirror und dem Neustart sollte eine Basisinstallation von Magic Mirror auf dem angeschlossenen Bildschirm erscheinen und sich automatisch aktualisieren. Überprüfen Sie, ob die Sekunden der Zeitanzeige wirklich fließend gezählt werden. Warten Sie einige Zeit, um zu überprüfen, ob die angezeigten Nachrichten aktualisiert werden.
 
 Installieren Sie zu diesem Zeitpunkt keine weiteren Magic Mirror Module und belassen Sie die Konfiguration in der Standardkonfiguration.
+
+# Funktionsprüfung
+- Nach dem Starten fährt Raspberry Pi bis zum Desktop hoch
+- Anschließend erscheint automatisch die Standard MagicMirror Anzeige
+  ![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/MagicMirror-Standard.jpg)
+- Der Cursor verschwindet kurz nach dem Starten von MagicMirror
+- Der Bildschirmschoner aktiviert sich nicht, MagicMirror bleibt also dauerhaft sichtbar (ca. 15 - 20 Minuten warten)
