@@ -9,7 +9,8 @@ Deutsche Aufbauanleitung
     * [**Bewegungsmelder installieren**](Bewegungsmelder-installieren)
     * [**Hupe/Buzzer installieren**](Hupe-Buzzer-installieren)
 * Sensoren installieren
-    * [**Sensoren Bibliotheken installieren**](Sensoren-Bibliotheken-installieren)
+    * [**Temperatur Sensoren installieren**](Temperatur-Sensoren-installieren)
+    * [**weitere Sensoren installieren**](weitere-Sensoren-installieren)
 
 English Instructions
 * [**Home**](home)
