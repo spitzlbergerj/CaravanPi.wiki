@@ -1,6 +1,6 @@
 Zum Installieren des Betriebssystems **Raspberry Pi OS** auf einer SD Karte, lesen Sie bitte [das aktuelle Handbuch auf raspberrypi.org](https://projects.raspberrypi.org/de-DE/projects/raspberry-pi-setting-up) und gehen Sie danach vor.
 
-# Schritt für Schritt
+# Raspberry Pi OS installieren
 Das Installationsverfahren umfasst in der Regel diese Schritte:
 
 - Download der aktuellen Raspberry Pi OS Version
@@ -35,7 +35,7 @@ network={
 }
 ```
 
-# initiale Konfiguration
+# initiale Konfiguration des Raspberry Pi
 Nehmen Sie im Rahmen der initialen Konfiguration folgende Einstellungen vor:
 
 - Stellen Sie das Land, die Sprache und den Standort z.B. auf
@@ -53,3 +53,6 @@ Nehmen Sie im Rahmen der initialen Konfiguration folgende Einstellungen vor:
   - SSH (falls nicht bereits oben erledigt)
   - I2C
   - 1-Wire
+
+# Funktionsprüfung
+- Der Raspberry startet und am Bildschirm wird der Desktop angezeigt
