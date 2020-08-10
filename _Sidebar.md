@@ -6,7 +6,7 @@ Deutsche Aufbauanleitung
     * [**CaravanPi Skripte installieren**](Caravan-Pi-Skripte-installieren)
     * [**Bottle Framework installieren**](Bottle-Framework-installieren)
     * [**Ein-/Aus-Schalter installieren**](Hardware-Taster-als-Ein-Aus-Schalter)
-    * [**Bewegungsmelder inkl. LED installieren**](Bewegungsmelder-installieren)
+    * [**Bewegungsmelder installieren**](Bewegungsmelder-installieren)
     * [**Hupe/Buzzer installieren**](Hupe-Buzzer-installieren)
 * Sensoren installieren
     * [**Sensoren Bibliotheken installieren**](Sensoren-Bibliotheken-installieren)
