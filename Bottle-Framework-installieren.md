@@ -18,7 +18,7 @@ Das Bottle Framework selbst wird über die crontab des Benutzers pi gestartet.
 Mit nachfolgendem Kommando wird die crontab des Users pi so gesetzt, dass beim Starten des Raspberry Pi das Bottle Framework automatisch gestartet wird. Das zweite Kommando bootet den Raspberry Pi neu.
 
 ```
-crontab -e ~/CaravanPi/.crontabs/crontab-pi-initial
+crontab ~/CaravanPi/.crontabs/crontab-pi-initial
 sudo reboot
 ```
 
