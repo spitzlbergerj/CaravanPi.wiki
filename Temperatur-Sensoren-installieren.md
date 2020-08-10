@@ -1,5 +1,3 @@
-CaravanPi liest eine ganze Reihe von Sensoren aus. Um die Nutzung der Sensoren zu ermöglichen, müssen eine Reihe von Voraussetzungen erfüllt sein.
-
 # 1-Wire-Sensoren einrichten
 Aktivieren Sie die 1-Wire-Funktionalität mit den folgenden Befehlen
 
