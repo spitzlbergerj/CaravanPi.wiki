@@ -33,3 +33,10 @@ Schließlich muss der Bewegungsmelder angeschlossen werden. Dazu sind Ground und
 
 ![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPiBoard-PIR-Sensor.jpg)
 
+**Achtung:**
+Diese Funktionalität geht davon aus, dass Sie einen Monitor verwenden, der schwarz wird, falls am HDMI Port kein Signal mehr anliegt. Dies ist nicht bei allen Monitoren der Fall. Der von mir verwendete Monitor funktioniert genau so.
+
+# Funktionsprüfung
+- nach dem Starten des Magic Mirror wird der Bildschirm schwarz nach ca. 30 Sekunden (ohne Bewegung)
+- bei einer Bewegung aktiviert sich der Bildschirm wieder
+- ohne Bewegung schaltet sich der Bildschirm nach 30 Sekunden ohne Bewegung wieder aus
