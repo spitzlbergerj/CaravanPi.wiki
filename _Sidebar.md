@@ -1,12 +1,18 @@
-* [**Home**](home)
-* Deutsche Aufbauanleitung
+Deutsche Aufbauanleitung
+* Grundaufbau
     * [**Testaufbau**](Installation-(deutsch))
     * [**Raspberry Pi OS installieren und initial konfigurieren**](Raspberry-Pi-OS-installieren)
     * [**MagicMirror installieren**](MagicMirror-installieren)
-    * [**Bottle Framework installieren**](Bottle-Framework-installieren)
     * [**CaravanPi Skripte installieren**](Caravan-Pi-Skripte-installieren)
+    * [**Bottle Framework installieren**](Bottle-Framework-installieren)
     * [**Ein-/Aus-Schalter installieren**](Hardware-Taster-als-Ein-Aus-Schalter)
+    * [**Bewegungsmelder inkl. LED installieren**](Bewegungsmelder-inkl-LED-installieren)
+    * [**Hupe/Buzzer installieren**](Hupe-Buzzer-installieren)
+* Sensoren installieren
     * [**Sensoren Bibliotheken installieren**](Sensoren-Bibliotheken-installieren)
+
+English Instructions
+* [**Home**](home)
 * Use of CaravanPi
     * [**Determination of Position**](Position-determination-and-display-for-a-caravan)
 * [**Hardware**](Hardware)
