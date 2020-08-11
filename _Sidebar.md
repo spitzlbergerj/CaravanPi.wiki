@@ -10,6 +10,7 @@ Deutsche Aufbauanleitung
     * [**Hupe/Buzzer installieren**](Hupe-Buzzer-installieren)
 * Sensoren installieren
     * [**Temperatur Sensoren installieren**](Temperatur-Sensoren-installieren)
+    * [**Temperatur Sensoren installieren**](Temperatursensoren-anzeigen)
     * [**weitere Sensoren installieren**](weitere-Sensoren)
 
 English Instructions
