@@ -48,3 +48,16 @@ Dieser Eintrag setzt voraus, dass die Temperatursensoren an GPIO-Pin #4 angeschl
 ![CaravanPi - Temperatursensor](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-DS18B20.jpg)
 
 Siehe auch http://webnist.de/temperatur-sensor-ds1820-am-raspberry-pi-mit-python/
+
+# Funktionstest
+- Führen Sie nach dem Anschließen und am besten einen Reboot folgendes Kommando aus
+  ```
+  ls -al /sys/bus/w1/devices/28*/w1_slave
+  ```
+   Sie sollten für jeden angeschlossenen Temperatursensor eine Datei angezeigt bekommen
+- Führen Sie nachfolgendes Kommando aus
+   ```
+   cat /sys/bus/w1/devices/28*/w1_slave
+   ```
+   Sie sollten für jeden angeschlossenen Temperatursensor zwei Zeilen erhalten. Die Zahl t in der zweiten Zeile /1000 sollte die aktuelle Temperatur darstellen.
+
