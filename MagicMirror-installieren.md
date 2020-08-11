@@ -5,6 +5,9 @@ Nach der Installation von Magic Mirror und dem Neustart sollte eine Basisinstall
 
 Installieren Sie zu diesem Zeitpunkt keine weiteren Magic Mirror Module und belassen Sie die Konfiguration in der Standardkonfiguration.
 
+# Konfigurationsarbeiten
+Bitte beachten Sie, dass Sie für den Betrieb der Wetter Module einen entsprechenden API Key in die config.js des Magic Mirror eintragen müssen. Informationen hierzu finden Sie [hier](https://docs.magicmirror.builders/modules/currentweather.html#current-weather). 
+
 # Funktionsprüfung
 - Nach dem Starten fährt Raspberry Pi bis zum Desktop hoch
 - Anschließend erscheint automatisch die Standard MagicMirror Anzeige
