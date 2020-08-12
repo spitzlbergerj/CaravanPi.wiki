@@ -56,7 +56,40 @@ Allen Fehlern, die Sie hier angezeigt bekommen sollten Sie nun nachgehen und die
 
 ## Fehler über die Logdateien von MagicMirror bzw. PM2 finden
 
+Neben den Fehlern, die über die Website-Console sichtbar sind, gibt es noch die Fehler, die im sog. node-helper auftreten. Diese können nur über Logdateien auf dem Raspberry eingesehen werden.
+
+Führen Sie dazu folgende Kommandos aus:
+```
+cd ~/.pm2/logs
+ls -al *
+```
+
+Sie werden hier vermutlich 2 Dateien angezeigt bekommen:
+```
+mm-error.log
+mm-out.log
+```
+In mm-out.log finden Sie Ausgaben (Print-Befehle) der node-helper. In der Datei mm-error.log werden eventuelle Fehler in den node-helpern gelistet. Um aktuellen fehlern auf die Spur zhu kommen, empfiehlt es sich die beiden Dateie zhunächst zu löschen und dann den MagicMirror neu zu starten:
+
+´´´
+rm *.log
+pm2 restart mm
+´´´
+
+Die Error-Log-Datei lassen Sie sich dann mit 
+´´´
+more mm-error.log
+´´´
+anzeigen. Um fortlaufende Updates dieser Datei zu sehen, führen Sie folgendes Kommando aus
+´´´
+tail -f mm-error.log
+´´´
+Im besten Fall ist diese Datei leer. Dann funktioniert der MagicMirror aus Sicht der node-helper fehlerfrei.
+
 
 ## zusätzliches npm Modul installieren
 
+Um die Sensorwerte im MagicMirror anzuzeigen wird ein spezielles npm-Modul benötigt. Dieses muss zwingend installiert werden. Dazu führen Sie folgendes Kommando aus:
+```
 npm install async
+```
