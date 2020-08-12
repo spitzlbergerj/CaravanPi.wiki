@@ -39,7 +39,7 @@ python3 /home/pi/CaravanPi/temperature/temp2file.py
 
 ## MagicMirror Modul installieren
 Hier für müssen wir dem magicMirror ein weiteres Modul hinzufügen. Es handelt sich um das Modul [MMM-CaravanPiTemperature](https://github.com/spitzlbergerj/MMM-CaravanPiTemperature). Installieren Sie dieses, wie in der unter dem Link enthaltenen Installationsanweisung. Es sollten in etwa folgende Kommandos auszuführen sein:
-´´´
+```
 cd ~/MagicMirror/modules
 git clone https://github.com/spitzlbergerj/MMM-CaravanPiTemperature
 cd MMM-CaravanPiTemperature
@@ -81,7 +81,17 @@ Nach der letzten vorhandenen Modul-Definition fügen wir nachfolgendes ein:
 		},
 ```
 Eine Erklärung der einzelnen Optionen finden Sie bei der Modulbeschreibung auf github. Bitte beachten Sie, dass die Werte bei ```file```an Ihre Installation angepasst  werden muss. Die korrekten Werte ermitteln Sie durch folgendes Kommando:
-´´´
+```
 ls -al ~/CaravanPi/values/28*
-´´´
+```
 
+Um das Modul anzuzeigen, starten Sie den MagicMirror neu:
+```
+pm2 restart mm
+```
+
+
+# Funktionstest Teil 2
+Nach dem Neustart des MagicMirror sollte das Temperaturmodul angezeigt werden:
+
+![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MagicMirror-Temperature.jpg)
