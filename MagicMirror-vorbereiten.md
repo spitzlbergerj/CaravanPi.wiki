@@ -26,7 +26,7 @@ Um die Website des Moduls MMM-RemoteControl erreichen zu können, müssen wir di
 address: "0.0.0.0",
 ipWhitelist: ["127.0.0.1", "::ffff:127.0.0.1", "::1","192.168.178.xx","192.168.178.xy","192.168.178.xz"], 
 ```
-Die Platzhalter xx, xy, xz, usw. ersetzen Sie durch IP Adresse aus Ihrem LAN/WLAN mit denen Sie auf den MagicMirror zugreifen wollen (Ihr PC, Ihr SmartPhone, ...)
+Die Platzhalter xx, xy, xz, usw. ersetzen Sie durch IP Adressen aus Ihrem LAN/WLAN, mit denen Sie auf den MagicMirror zugreifen wollen (Ihr PC, Ihr SmartPhone, ...)
 
 Nun muss MagicMirror neu gestartet werden. Dies erfolgt am einfachsten mit diesem Kommado
 ```
@@ -42,7 +42,7 @@ http://<IP-Adresse des CaravanPi>:8080/remote.html#main-menu
 Sie sollten folgende Anzeige erhalten:
 ![CaravanPi - MagicMirror Remote Control](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MagicMirror-RemoteControl.jpg)
 
-Klicken Sie nun auf den letzten Eintrag "MagicMirror²". Sie sollten dann den MagicMirror im Browser Ihres PCs angezeigt bekommen. klicken Sie nun mit der rechten Mousetaste in diese Anzeige. Sie bekommen ein Menü angezeigt mit einem Eintrag "Untersuchen", den Sie nun klicken.
+Klicken Sie nun auf den letzten Eintrag "MagicMirror²". Sie sollten dann den MagicMirror im Browser Ihres PCs angezeigt bekommen. Klicken Sie nun mit der rechten Mousetaste in diese Anzeige. Sie bekommen ein Menü angezeigt mit einem Eintrag "Untersuchen", den Sie nun klicken.
 
 ![CaravanPi - Website Menü](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MagicMirror-Untersuchen.jpg)
 
@@ -50,9 +50,9 @@ Danach sollte die Anzeige in etwa so aussehen:
 
 ![CaravanPi - Website Console](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MagicMirror-Console.jpg)
 
-In dieser Anzeige finden Sie im mittleren Menü den Eintrag "Console", auf den Sie nun wechslen. Nun sollte im unteren rechten Menü der Bereich "error" auswählbar sein.
+In dieser Anzeige finden Sie im mittleren Menü den Eintrag "Console", auf den Sie nun wechslen. Nun sollte im unteren linken Menü der Bereich "error" auswählbar sein.
 
-Allen Fehlern, die Sie hier angezeigt bekommen sollten Sie nun nachgehen und diese möglichst entfernen/beheben. Hier tauchen am Anfang insbesondere noch nicht gesetzte API Keys für die Wettermodule auf. Wie Sie diese korrekt setzen, erfahren Sie [hier](https://docs.magicmirror.builders/modules/currentweather.html) 
+Allen Fehlern, die Sie hier angezeigt bekommen, sollten Sie nun nachgehen und diese möglichst entfernen/beheben. Hier tauchen am Anfang insbesondere noch nicht gesetzte API Keys für die Wettermodule auf. Wie Sie diese korrekt setzen, erfahren Sie [hier](https://docs.magicmirror.builders/modules/currentweather.html) 
 
 ## Fehler über die Logdateien von MagicMirror bzw. PM2 finden
 
@@ -69,7 +69,7 @@ Sie werden hier vermutlich 2 Dateien angezeigt bekommen:
 mm-error.log
 mm-out.log
 ```
-In mm-out.log finden Sie Ausgaben (Print-Befehle) der node-helper. In der Datei mm-error.log werden eventuelle Fehler in den node-helpern gelistet. Um aktuellen fehlern auf die Spur zhu kommen, empfiehlt es sich die beiden Dateie zhunächst zu löschen und dann den MagicMirror neu zu starten:
+In mm-out.log finden Sie Ausgaben (Print-Befehle) der node-helper. In der Datei mm-error.log werden eventuelle Fehler in den node-helpern gelistet. Um aktuellen Fehlern auf die Spur zu kommen, empfiehlt es sich die beiden Dateien zunächst zu löschen und dann den MagicMirror neu zu starten:
 
 ´´´
 rm *.log
