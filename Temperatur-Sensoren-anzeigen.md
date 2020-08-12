@@ -35,3 +35,53 @@ python3 /home/pi/CaravanPi/temperature/temp2file.py
   ```
   Es sollten Ihnen eine Reihe von Zeilen der Form ```<Sensor-Adresse> <Datum Zeit> <Temperatur>``` angezeigt werden
 
+# Temperaturwerte am MagicMirror anzeigen
+
+## MagicMirror Modul installieren
+Hier für müssen wir dem magicMirror ein weiteres Modul hinzufügen. Es handelt sich um das Modul [MMM-CaravanPiTemperature](https://github.com/spitzlbergerj/MMM-CaravanPiTemperature). Installieren Sie dieses, wie in der unter dem Link enthaltenen Installationsanweisung. Es sollten in etwa folgende Kommandos auszuführen sein:
+´´´
+cd ~/MagicMirror/modules
+git clone https://github.com/spitzlbergerj/MMM-CaravanPiTemperature
+cd MMM-CaravanPiTemperature
+npm install
+```
+
+Bitte beachten Sie, dass zum Betrieb dieses Moduls das spezielle npm Modul async notwendig ist. Beachten Sie hierzu [diese Hinweise](https://github.com/spitzlbergerj/CaravanPi/wiki/MagicMirror-vorbereiten).
+
+## MagicMirror Modul einbinden
+Nun fügen wir das Modul dem MagicMirror hinzu, in dem wir die Datei ```config.js```editieren:
+```
+nano ~/MagicMirror/config/config.js
+```
+Nach der letzten vorhandenen Modul-Definition fügen wir nachfolgendes ein:
+```
+		{
+			module: "MMM-CaravanPiTemperature",
+			position: "top_left",
+			header: 'Kühlschrank Temperaturen',
+			config: {
+				updateInterval: 60000,
+				style: "boxes",
+				tempPrecision: 0,
+				sensors: [
+					{
+						name: "Gefrierfach",
+						file: "28-01144f936caa",
+					},
+					{
+						name: "Kühlschrank",
+						file: "28-01144fea82aa",
+					},
+					{
+						name: "Getränkefach",
+						file: "28-01144febdbaa",
+					},
+				]
+			}
+		},
+```
+Eine Erklärung der einzelnen Optionen finden Sie bei der Modulbeschreibung auf github. Bitte beachten Sie, dass die Werte bei ```file```an Ihre Installation angepasst  werden muss. Die korrekten Werte ermitteln Sie durch folgendes Kommando:
+´´´
+ls -al ~/CaravanPi/values/28*
+´´´
+
