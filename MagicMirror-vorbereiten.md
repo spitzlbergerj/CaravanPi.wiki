@@ -9,7 +9,7 @@ Für den magicMirror gibt es ein sehr nützliches Modul, das wir auch für die F
 Bitte folgen Sie einfach der Installtionsanleitung auf github. In die config.js des MagicMirror nehmen wir zudem eine Passage auf. Zunächst rufen wir den Editor für die config.js auf:
 
 ```
-nano ~/MagicMirror/config/config.Josef Spitzlberger 
+nano ~/MagicMirror/config/config.js 
 ```
 Nach der Definition des Moduls "updatenotification" und vor der Definition des Moduls "clock" fügen wir ein:
 ```
