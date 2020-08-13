@@ -14,6 +14,7 @@ Deutsche Aufbauanleitung
     * [**Temperatur Sensoren anzeigen**](Temperatur-Sensoren-anzeigen)
     * [**I2C-Bus einrichten**](I2C-Bus-einrichten)
     * [**Klimasensor installieren**](Klimasensor-installieren)
+    * [**Klimasensor installieren**](Klimasensoren-anzeigen)
 
 English Instructions
 * [**Home**](home)
