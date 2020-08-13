@@ -3,8 +3,10 @@ Nachdem der I2C-Bus grundsätzlich eingerichtet ist und funktioniert, schließen
 # Lagesensor ADXL345 anschließen
 Der Lagesensor ADXL345 wird ebenfalls über 4 Pins versorgt: GND, VIN sowie die I2C-Ports SCL, SCA. Diese Pins werden nun "parallel" an den Bus angeschlossen:
 
-![CaravanPi - BME280](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-BME280.jpg)
-GND und VIN sind hierbei unter der Sensorplatine angeschlossen
+![CaravanPi - ADXL345](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-ADXL345.jpg)
+
+
+
 
 Falls zwei BME280 Sensoren angeschlossen werden sollen, so muss an einem der Sensoren die I2C Adresse geändert werden. Bitte dazu in den technischen Datenblättern nachsehen. Für meinen Sensor ist der Adresstausch [hier](https://lastminuteengineers.com/bme280-arduino-tutorial/) beschrieben.
 
