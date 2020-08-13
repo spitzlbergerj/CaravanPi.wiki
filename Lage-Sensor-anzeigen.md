@@ -14,6 +14,11 @@ pip3 install adafruit-circuitpython-busdevice
 pip3 install adafruit-circuitpython-adxl34x
 ````
 
+siehe hierzu auch 
+- https://learn.adafruit.com/adxl345-digital-accelerometer/python-and-circuitpython
+- https://learn.adafruit.com/adxl345-digital-accelerometer/python-and-circuitpython
+
+
 # Lagewerte regelmäßig auslesen und aufbereiten
 Damit die Lagewerte im Magic Mirror angezeigt werden können, müssen diese aus dem Sensor ausgelesen und aufbereitet werden. Dazu dient das Python Skript ```/home/pi/CaravanPi/position/position2file.py```. Dieses muss nun regelmäßig gestartet werden. Diese Aufgabe erledigt die crontab des Users pi für uns.
 
