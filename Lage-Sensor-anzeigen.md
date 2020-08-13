@@ -10,7 +10,8 @@ Da ich einen Adafruit Sensor nutze, installiere ich deren [Bibliotheken für den
 Die Bibliotheken werden mit nachfolgenden Kommandos installiert:
 ````
 pip3 install adafruit-circuitpython-lis3dh
-pip3 install Adafruit_CircuitPython_ADXL34x
+pip3 install adafruit-circuitpython-busdevice
+pip3 install adafruit-circuitpython-adxl34x
 ````
 
 # Lagewerte regelmäßig auslesen und aufbereiten
