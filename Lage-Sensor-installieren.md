@@ -5,11 +5,6 @@ Der Lagesensor ADXL345 wird ebenfalls über 4 Pins versorgt: GND, VIN sowie die 
 
 ![CaravanPi - ADXL345](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-ADXL345.jpg)
 
-
-
-
-Falls zwei BME280 Sensoren angeschlossen werden sollen, so muss an einem der Sensoren die I2C Adresse geändert werden. Bitte dazu in den technischen Datenblättern nachsehen. Für meinen Sensor ist der Adresstausch [hier](https://lastminuteengineers.com/bme280-arduino-tutorial/) beschrieben.
-
 # Funktionstest
 - Wird der Sensor am Bus erkannt?
    ```
