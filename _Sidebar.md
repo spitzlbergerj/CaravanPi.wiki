@@ -16,6 +16,7 @@ Deutsche Aufbauanleitung
     * [**Klimasensor installieren**](Klimasensor-installieren)
     * [**Klimasensor anzeigen**](Klimasensoren-anzeigen)
     * [**Lage-Sensor installieren**](Lage-Sensor-installieren)
+    * [**Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
 
 English Instructions
 * [**Home**](home)
