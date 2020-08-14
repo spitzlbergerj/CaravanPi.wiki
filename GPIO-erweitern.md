@@ -3,7 +3,7 @@ Nachdem der I2C-Bus grundsätzlich eingerichtet ist und funktioniert, erweitern 
 # GPIO Extender MCP23017 anschließen
 Der GPIO Extender MCP23017 wird ebenfalls über 4 Pins versorgt: GND, VIN sowie die I2C-Ports SCL, SCA. Diese Pins werden nun "parallel" an den Bus angeschlossen. Da wir zwei solche Bausteine benötigen, setzen wir die I2C Bus Adresse über die Pins an den MCP23017 Platinen. 
 
-Dazu legen wir bei einem Baustein die Pins ... auf GND. Am anderen Baustein legen wir die Pins ... auf GND.
+Dazu legen wir bei einem Baustein die Pins A0, A1, A2 auf GND. Am anderen Baustein legen wir die Pins A0 auf VIN und A1, A2 auf GND.
 
 ![CaravanPi - ADXL345](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-MCP23017.jpg)
 
