@@ -15,8 +15,8 @@ Deutsche Aufbauanleitung
     * [**I2C-Bus einrichten**](I2C-Bus-einrichten)
     * [**Klimasensor installieren**](Klimasensor-installieren)
     * [**Klimasensor anzeigen**](Klimasensoren-anzeigen)
-    * [**GPIO Ports erweitern**](GPIO-erweitern)
-    * [**MCP23017-GPIO Pins nutzen**](MCP23017-GPIO-Pins-nutzen)
+    * [**GPIO Ports mit MCP23017erweitern**](GPIO-erweitern)
+    * [**RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
     * [**Lage-Sensor installieren**](Lage-Sensor-installieren)
     * [**Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
 
