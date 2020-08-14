@@ -20,6 +20,6 @@ Der Lagesensor ADXL345 wird ebenfalls über 4 Pins versorgt: GND, VIN sowie die 
    40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
    50: -- -- -- 53 -- -- -- -- -- -- -- -- -- -- -- --
    60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
-   70: -- -- -- -- -- -- -- 77
+   70: -- -- -- -- -- -- -- --
    ```
-
+   Der Beschleunigungssensor meldet sich mit der Adresse 53 am I2C Bus an.
