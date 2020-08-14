@@ -26,6 +26,3 @@ Dazu legen wir bei einem Baustein die Pins ... auf GND. Am anderen Baustein lege
    ```
    Die Bus Adressen 20 und 21 stellen die beiden Bausteine MCP23017 dar. 
    Ggf. werden weitere Bus Adressen angezeigt für die z.B. schon verbauten Klimasensoren Adresse 76 und 77.
-
-# zusätzliche GPIO Pins der MCP23017 Bausteine nutzen
-
