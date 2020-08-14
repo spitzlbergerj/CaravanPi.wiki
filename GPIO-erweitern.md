@@ -7,7 +7,7 @@ Dazu legen wir bei einem Baustein die Pins ... auf GND. Am anderen Baustein lege
 
 ![CaravanPi - ADXL345](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-MCP23017.jpg)
 
-# Funktionstest 1
+# Funktionstest
 - Wird der Sensor am Bus erkannt?
    ```
    i2cdetect -y 1
