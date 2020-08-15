@@ -9,6 +9,7 @@ Deutsche Aufbauanleitung
     * [**Ein-/Aus-Schalter installieren**](Hardware-Taster-als-Ein-Aus-Schalter)
     * [**Bewegungsmelder installieren**](Bewegungsmelder-installieren)
     * [**Hupe/Buzzer installieren**](Hupe-Buzzer-installieren)
+    * [**weitere Taster installieren**](weitere-Taster-installieren)
 * Sensoren installieren
     * [**Temperatur Sensoren installieren**](Temperatur-Sensoren-installieren)
     * [**Temperatur Sensoren anzeigen**](Temperatur-Sensoren-anzeigen)
