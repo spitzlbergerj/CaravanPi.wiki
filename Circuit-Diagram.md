@@ -105,7 +105,7 @@ In the following the schematic on breadboards is shown. Unfortunately it has bec
 <th style="width: 26px;">17</th>
 <th style="width: 26px;">18</th>
 <td style="width: 81px;">GPIO 24</td>
-<td style="width: 130px;">Taster ??</td>
+<td style="width: 130px;">Taster Kalibrierung Gasflaschen Waage</td>
 </tr>
 <tr>
 <td style="width: 117px;" align="right">&nbsp;</td>
@@ -176,7 +176,7 @@ In the following the schematic on breadboards is shown. Unfortunately it has bec
 <th style="width: 26px;">32</th>
 <td style="width: 81px;">GPIO 12</td>
 <td style="width: 130px;">
-<p>Taster Kalibrierung Waage</p>
+<p>Taster Jetzt Waagrecht in Querrichtung</p>
 <p>&nbsp;</p>
 </td>
 </tr>
