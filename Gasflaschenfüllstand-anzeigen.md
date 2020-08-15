@@ -35,6 +35,12 @@ python3 /home/pi/CaravanPi/gas-weight/gasScale2file.py
   ```
   Es sollten Ihnen eine Reihe von Zeilen der Form ```gasScale <Datum Zeit> <Gasgewicht> <Gasanteil in %>``` angezeigt werden
 
+# Gaswaage kalibrieren
+
+Die selbstgebaute Gasflaschenwaage bringt natürlich auch ohne eine Gasflasche Gewicht auf die Wägezelle. Daher muss die Gasflaschenwaage nach dem Einbau ohne eine Gasflascvhe zunächst kalibriert werden. Dazu installieren wir einen Taster, der beim Drücke der Taste die Gasflaschenwaage kalibriert. Später werden wir über eine Weboberfläche noch das Gewicht der Gasflasche selbst als Tara eingeben, so dass die Gasflaschenwaage dann nur noch den Inhalt der Gasflasche als Gewicht ausweist.
+
+
+
 # Gasfüllmenge am MagicMirror anzeigen
 
 ## MagicMirror Modul installieren
