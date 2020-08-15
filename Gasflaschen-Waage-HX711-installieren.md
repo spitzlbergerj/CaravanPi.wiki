@@ -9,7 +9,4 @@ Um die Daten der Wägezelle verarbeiten zu können, ist ein Wägezellen 24-Bit-A
 (siehe auch: https://tutorials-raspberrypi.com/digital-raspberry-pi-scale-weight-sensor-hx711/)
 
 # Funktionstest
-- Wird der Sensor am Bus erkannt?
-   ```
-   i2cdetect -y 1
-   ```
+Die Wägezelle und den Wandlerchip testen wir im nächsten Kapitel
