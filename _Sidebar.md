@@ -20,7 +20,7 @@ Deutsche Aufbauanleitung
     * [**Lage-Sensor installieren**](Lage-Sensor-installieren)
     * [**Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
 * Caravan Einbau
-    * [[**Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
+    * [**Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
 
 English Instructions
 * [**Home**](home)
