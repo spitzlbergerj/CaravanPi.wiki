@@ -19,6 +19,8 @@ Deutsche Aufbauanleitung
     * [**RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
     * [**Lage-Sensor installieren**](Lage-Sensor-installieren)
     * [**Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
+* Caravan Einbau
+    * [[**Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
 
 English Instructions
 * [**Home**](home)
