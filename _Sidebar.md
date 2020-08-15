@@ -12,6 +12,8 @@ Deutsche Aufbauanleitung
 * Sensoren installieren
     * [**Temperatur Sensoren installieren**](Temperatur-Sensoren-installieren)
     * [**Temperatur Sensoren anzeigen**](Temperatur-Sensoren-anzeigen)
+    * [**Gasflaschenwaage HX711 installieren**](Gasflaschen-Waage-HX711-installieren)
+    * [**Gasflaschefüllstand anzeigen**](Gasflaschenfüllstand-anzeigen)
     * [**I2C-Bus einrichten**](I2C-Bus-einrichten)
     * [**Klimasensor installieren**](Klimasensor-installieren)
     * [**Klimasensor anzeigen**](Klimasensoren-anzeigen)
