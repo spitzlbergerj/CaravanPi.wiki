@@ -44,6 +44,14 @@ sudo apt install php php-mbstring
 
 Sieh hierzu auch https://howtoraspberrypi.com/how-to-install-web-server-raspberry-pi-lamp
 
+# Schreibrechte setzen
+Damit der Apache Webserver die Defaultwerte in die entsprechenden Dateien schreiben kann, müssen diese noch die entsprechenden Rechte bekommen. Diese setzen Sie mit folgenden Kommandos:
+```
+cd ~/CaravanPi/defaults
+chmod 666 dimensionsCaravan gasScaleDefaults1 adjustmentPosition
+
+``` 
+
 # Funktionstest
 - Rufen Sie die folgende Website auf
    ```
@@ -52,6 +60,34 @@ Sieh hierzu auch https://howtoraspberrypi.com/how-to-install-web-server-raspberr
    Sie sollten dann etwa diese Website sehen
 
    ![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-config-website.jpg)
-- 
+- Rufen Sie alle Menüoptionen auf und ändern Sie die Werte.
 
 
+# Fehlersuche
+
+Sollte etwas nicht wie vorgesehen funktionieren, sehen Sie bitte in den Log Files des Apache Webservers nach.
+
+## Wo sind die Log-Files?
+Mit folgenden Befehlen können Sie nach den Log-Files suchen. In der Regel sollte Ihnen das erste Kommando schon zeigen, wo die Logfiles sind:
+```
+grep ErrorLog /etc/apache2/apache2.conf
+grep ErrorLog /usr/local/etc/apache22/httpd.conf
+grep ErrorLog /etc/httpd/conf/httpd.conf
+```
+In meiner Installation befinden sich die Error-Logs in ```ErrorLog ${APACHE_LOG_DIR}/error.log```
+
+Um den Wert der Umgebungsvariable ```${APACHE_LOG_DIR}``` zu ermitteln, führe ich bei mir folgenden Befehl aus:
+```
+grep APACHE_LOG_DIR /etc/apache2/envvars
+```
+und erhalte ```export APACHE_LOG_DIR=/var/log/apache2$SUFFIX```. Nun ist es am einfachsten unter /var/log nachzusehen, wie das Verzeichnis, das mit apache2 beginnt, konkret heißt. Bei mir ist es ```/var/log/apache2/```
+
+Darin finden sich u.a. die Log-Files ```access.log```und ```error.log```
+
+
+
+
+
+
+
+Falls in der Antwort von grep Umgebungsvariable vorkommen, so
