@@ -10,6 +10,7 @@ Deutsche Aufbauanleitung
     * [**Bewegungsmelder installieren**](Bewegungsmelder-installieren)
     * [**Hupe/Buzzer installieren**](Hupe-Buzzer-installieren)
     * [**weitere Taster installieren**](weitere-Taster-&-LED-installieren)
+    * [**weitere Taster installieren**](Webpage-zum-Setzen-der-Default-Werte)
 * Sensoren installieren
     * [**Temperatur Sensoren installieren**](Temperatur-Sensoren-installieren)
     * [**Temperatur Sensoren anzeigen**](Temperatur-Sensoren-anzeigen)
