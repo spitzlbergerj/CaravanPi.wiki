@@ -1,6 +1,46 @@
-Zunächst beabsichtigte ich, das im Verzeichnis pir enthaltene Skript zur Steuerung der Bewegungserkennung zu verwenden. Inzwischen sind die für Magic Mirror verfügbaren Bewegungserkennungsmodule jedoch so flexibel geworden, dass ihrem Einsatz nichts mehr im Wege steht. Daher wird hier nur die Einrichtung der Bewegungserkennung über ein Magic Mirror-Modul beschrieben.
+Damit der Monitor nicht dauern läuft und sich das Bild irgendwann einbrennt, sollte er sich abschalten, niemand draufschaut. Am besten kann man das mit einem Bewegungsmelder steuern, der den Monitor einschaltet, wenn jemand davor steht. Der Monitor wird ausgeschaltet, wenn eine Weile keine Bewegung wahrgenommen werden konnte. Alle Lösungen nutzen dabei die Möglichkeit am Raspberry Pi das HDMI Signal abzuschalten.
 
-# Installation des Magic Mirror Modules MMM-PIR-Sensor
+**Achtung:**
+Diese Funktionalität geht davon aus, dass Sie einen Monitor verwenden, der schwarz wird, falls am HDMI Port kein Signal mehr anliegt. Dies ist nicht bei allen Monitoren der Fall. Der von mir verwendete Monitor funktioniert genau so.
+
+Als Bewegungsmelder kommt ein klassischer PIR Melder in Frage oder ein Radarsensor, der mit den gleichen Anschlüssen und Ansteuerungen verbaut werden kann. Ich verwende meist Radarsensoren, weil diese unauffälliger verbaut werden können.
+
+Zur Abfrage des Bewegungsmelders bieten sich zwei Methoden an. Zum einen über ein entsprechendes Python skript, zum anderen über ein Modul im Magic Mirror. Ich erläutere hier beide Methoden. Mit den MagicMirror Modulen habe ich gemischte Erfahrungen gemacht, so dass ich eigentlich immer die Skriptlösung verbaue. 
+
+Doch zunächst wird der Bewegungsmelder angeschlossen:
+
+# Installation eines Bewegungsmelders
+Der Bewegungsmelder wird über Ground und 3.3V versorgt. Der Datenausgang ist mit dem GPIO Pin BCM25 zu verbinden.
+
+![CaravanPi - Anschluss des Bewegungsmelders](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPiBoard-PIR-Sensor.jpg)
+
+Falls die Skriptlösung gewählt wird, kann noch eine LED verbaut werden, die die Bewegungserkennung signalisiert. Dazu wird eine LED an GND angeschlossen und über einen entsprechenden Widerstand mit Pin BCM21 verbunden.
+
+![CaravanPi - BewegungsLED](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPiBoard-PIR-LED.jpg)
+
+# Lösung mit Python Skript
+
+Das PIR Skript muss vom Nutzer root gestartet werden, damit das HDMI Signal abgeschaltet werden kann. Daher starten wir das PIR-Skript über die crontab des Nutzers root. Dazu führen Sie folgenden Befehl aus:
+
+```
+sudo crontab -e
+```
+Falls Sie aufgefordert werden, einen Editor zu bestimmen, wählen Sie am besten ```nano```.
+
+Fügen Sie dann folgende Zeilen ein:
+```
+# beim Neustart Skript fuer Sensor starten
+@reboot python3 /home/pi/CaravanPi/pir/pir.py 120 1
+```
+Die Zahl 120 Steht für die Wartezeit bis zur Abschaltung (120 Sekunden). Die 1 steuert, dass die LED Bewegungen anzeigt.
+
+Speichern Sie die Änderungen (bei nano Strg-X und "J"). Dann erzeugen Sie eine leere Log-Datei und starten anschließend den Raspberry Pi neu:
+```
+touch /home/pi/pir.log
+sudo reboot
+```
+
+# Alternativ - Lösung mit dem MagicMirror Module MMM-PIR-Sensor
 
 Befolgen Sie die Installtionsanweisung des Modules [MMM-PIR-Sensor](https://github.com/paviro/MMM-PIR-Sensor). In der Regel sollten folgende Schritte durchgeführt werden:
 
@@ -29,14 +69,7 @@ Anschließend ist die ```config.js``` des Magic Mirror unter ```/home/pi/Caravan
 }
 ````
 
-Schließlich muss der Bewegungsmelder angeschlossen werden. Dazu sind Ground und 3.3V entsprechend zu verbinden. Der Datenausgang ist mit dem GPIO Pin BCM25 zu verbinden. Ich verwende einen Radar-Sensor (auf dem Bild hochkant am linken Rand - grün) anstatt eines PIR-Sensors. Die Funktionalität und der Anschluss ist dabei identisch
-
-![CaravanPi - Anschluss des Bewegungsmelders](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPiBoard-PIR-Sensor.jpg)
-
-**Achtung:**
-Diese Funktionalität geht davon aus, dass Sie einen Monitor verwenden, der schwarz wird, falls am HDMI Port kein Signal mehr anliegt. Dies ist nicht bei allen Monitoren der Fall. Der von mir verwendete Monitor funktioniert genau so.
-
 # Funktionsprüfung
-- nach dem Starten des Magic Mirror wird der Bildschirm schwarz nach ca. 30 Sekunden (ohne Bewegung)
-- bei einer Bewegung aktiviert sich der Bildschirm wieder
-- ohne Bewegung schaltet sich der Bildschirm nach 30 Sekunden ohne Bewegung wieder aus
+- nach dem Starten des MagicMirror wird der Bildschirm schwarz nach der eingestellten Anzahl von Sekunden (ohne Bewegung)
+- bei einer Bewegung aktiviert sich der Bildschirm wieder (bei der Skriptlösung wird die Bewegung über die LED angezeigt)
+- ohne Bewegung schaltet sich der Bildschirm  wieder nach der vorgegebenen Zeit aus
