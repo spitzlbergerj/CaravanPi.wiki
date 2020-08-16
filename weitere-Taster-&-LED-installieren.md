@@ -22,6 +22,6 @@ Anschließen einer LED über einen entsprechenden Widerstand an GPIO Pin #36 (BC
 ## Taster zum setzen der aktuellen Querlage als Waagrecht  
 Anschließen eines Tasters an GPIO Pin #xx  (BCM xxx) und an 3.3V für das Aktivieren des Live-Modus
 
-  ![Breadboard - Kalibrierungstaster](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-Switches.jpg)
+![Breadboard - Kalibrierungstaster](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Board-div-taster.jpg)
 
 Hilfreich ist auch diese Belegungsübersicht der GPIO-Pins: http://raspberrypi.ws/pin3
