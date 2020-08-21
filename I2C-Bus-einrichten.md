@@ -62,3 +62,7 @@ Da unser I2C Bus recht lang ist und über zwei I2C Extender auch noch extrem ver
 Der I2C Bus ist wirklich eine geniale Sache. Eigentlich ist alles so einfach. Es können theoretisch bis zu 77 Geräte / Sensoren angeschlossen werden, solange nur alle unterschiedliche Adressen verwenden. Bei unseren Sensorten ist das so. Es werden die Adressen 20 und 21 für die GPIO Extender verwendet, die Adresse 53 vom Beschleunigungssensor und die Adressen 76 und 77 für die Klimasensoren.
 
 Der I2C Bus ist aber auch eine ordentliche Diva. Ist irgendwas nicht super angenehm, dann fällt schon mal ein Gerät aus oder der ganze Bus ist nicht mehr ansprechbar. So ging es auch mir. Immer wieder mal war ein Gerät weg. Meist half booten oder Gerät ausstecken und wieder einstecken. Was am Breadboard wunderbar geht, ist bei einer verlöteten Platine nicht mehr möglich.
+
+# Wissenswertes zum I2C Bus und i2c-tools
+
+http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_I2C.html
