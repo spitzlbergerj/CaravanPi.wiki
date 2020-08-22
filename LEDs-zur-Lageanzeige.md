@@ -53,6 +53,7 @@ grün | 3.6 V | 3.3 V | 20 mA | 1 Ω
 
 # verwendete LED
 
+![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Datasheet3.jpg)
 ![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Datasheet1.jpg)
 ![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Datasheet2.jpg)
 
