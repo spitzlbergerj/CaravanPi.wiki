@@ -26,8 +26,11 @@ Deutsche Aufbauanleitung
     * [**LEDs zur Lageanzeige**](LEDs-zur-Lageanzeige)
     * [**RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
 * Einbau im Caravan
+    * [**Verkabeln**](Verkabeln)
     * [**Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
     * [**LEDs am Caravan anbringen**](LEDs-am-Caravan-anbringen)
+    * [**Temperaturfühler im Kühlschrank anbringen**](Temperaturfühler-im-Kühlschrank-anbringen)
+    * [**Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
 
 English Instructions
 * [**Home**](home)
