@@ -1,4 +1,5 @@
 Deutsche Aufbauanleitung
+XX = in Bearbeitung
 * Grundaufbau
     * [**Testaufbau**](Installation-(deutsch))
     * [**Raspberry Pi OS installieren und initial konfigurieren**](Raspberry-Pi-OS-installieren)
@@ -21,16 +22,16 @@ Deutsche Aufbauanleitung
     * [**Klimasensor anzeigen**](Klimasensoren-anzeigen)
     * [**GPIO Ports mit MCP23017erweitern**](GPIO-erweitern)
     * [**Lage-Sensor installieren**](Lage-Sensor-installieren)
-    * [**Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
+    * [**XX Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
 * Anzeigen installieren
-    * [**LEDs zur Lageanzeige**](LEDs-zur-Lageanzeige)
-    * [**RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
+    * [**XX LEDs zur Lageanzeige**](LEDs-zur-Lageanzeige)
+    * [**XX RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
 * Einbau im Caravan
-    * [**Verkabeln**](Verkabeln)
-    * [**Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
-    * [**LEDs am Caravan anbringen**](LEDs-am-Caravan-anbringen)
-    * [**Temperaturfühler im Kühlschrank anbringen**](Temperaturfühler-im-Kühlschrank-anbringen)
-    * [**Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
+    * [**XX Verkabeln**](Verkabeln)
+    * [**XX Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
+    * [**XX LEDs am Caravan anbringen**](LEDs-am-Caravan-anbringen)
+    * [**XX Temperaturfühler im Kühlschrank anbringen**](Temperaturfühler-im-Kühlschrank-anbringen)
+    * [**XX Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
 
 English Instructions
 * [**Home**](home)
