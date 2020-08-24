@@ -44,13 +44,6 @@ rot | 2.05 V | 3.3 V | 20 mA | 68 Ω
 blau | 3.6 V | 3.3 V | 20 mA | 1 Ω
 grün | 3.6 V | 3.3 V | 20 mA | 1 Ω
 
-# Montage am Caravan
-
-
-
-
-
-
 # verwendete LED
 
 ![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Datasheet3.jpg)
