@@ -11,7 +11,7 @@ Deutsche Aufbauanleitung
     * [**Hupe/Buzzer installieren**](Hupe-Buzzer-installieren)
     * [**weitere Taster installieren**](weitere-Taster-&-LED-installieren)
     * [**Konfigurations-Website einrichten**](Webpage-zum-Setzen-der-Default-Werte)
-* Sensoren installieren
+* Sensoren, etc. installieren
     * [**Temperatur Sensoren installieren**](Temperatur-Sensoren-installieren)
     * [**Temperatur Sensoren anzeigen**](Temperatur-Sensoren-anzeigen)
     * [**Gasflaschenwaage HX711 installieren**](Gasflaschen-Waage-HX711-installieren)
