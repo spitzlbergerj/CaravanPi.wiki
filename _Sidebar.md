@@ -20,12 +20,14 @@ Deutsche Aufbauanleitung
     * [**Klimasensor installieren**](Klimasensor-installieren)
     * [**Klimasensor anzeigen**](Klimasensoren-anzeigen)
     * [**GPIO Ports mit MCP23017erweitern**](GPIO-erweitern)
-    * [**RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
     * [**Lage-Sensor installieren**](Lage-Sensor-installieren)
     * [**Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
-* Caravan Einbau
-    * [**Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
+* Anzeigen installieren
     * [**LEDs zur Lageanzeige**](LEDs-zur-Lageanzeige)
+    * [**RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
+* Einbau im Caravan
+    * [**Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
+    * [**LEDs am Caravan anbringen**](LEDs-am-Caravan-anbringen)
 
 English Instructions
 * [**Home**](home)
