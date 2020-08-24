@@ -24,7 +24,7 @@ XX = in Bearbeitung
     * [**Lage-Sensor installieren**](Lage-Sensor-installieren)
     * [**XX Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
 * Anzeigen installieren
-    * [**XX LEDs zur Lageanzeige**](LEDs-zur-Lageanzeige)
+    * [**LEDs zur Lageanzeige**](LEDs-zur-Lageanzeige)
     * [**XX RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
 * Einbau im Caravan
     * [**XX Verkabeln**](Verkabeln)
