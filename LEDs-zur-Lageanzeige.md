@@ -1,4 +1,4 @@
-Zur Lageanzeige während des Ausrichtens des Caravans verwende ich RGB-LEDs, die in einer LED die Farben Rot, blau, grün originär anzeigen können. Theoretisch würden auch noch mischfarben angezeigt werden können, hierzu sind aber komplexe Steuerungen notwendig, damit am Ende tatsächlich die gewünschte Farbe angezeigt werden kann. Details zu meinen LEDs finden Sie unten.
+Zur Lageanzeige während des Ausrichtens des Caravans verwende ich RGB-LEDs, die in einer LED die Farben Rot, blau, grün originär anzeigen können. Theoretisch würden auch noch Mischfarben angezeigt werden können, hierzu sind aber komplexe Steuerungen notwendig, damit am Ende tatsächlich die gewünschte Farbe angezeigt werden kann. Details zu meinen LEDs finden Sie unten.
 
 Natürlich können die RGB LEDs auch durch einzelne LEDs für die Anzeige der drei Stati von "zu hoch", "zu tief", "richtig" verwendet werden. Dann müssen aber an sieben Stellen je drei statt einem Loch in den Caravan gebohrt werden .... 
 
@@ -16,10 +16,10 @@ Ausgehend von dieser Methode des Ausrichtens sind auch die LEDs am Caravan posit
 - eine RGB-LED an der Deichsel des Caravans
 - jeweils eine RGB-LED bei den 4 Kurbelstützen
 
-Insgesamt sind das also sieben RGB-LEDs bzw. 21 Einzelfarb-LEDs an 7 Montageorten.
+Insgesamt sind das also sieben RGB-LEDs bzw. 21 Einzelfarb-LEDs an 7 Montageorten verbaut.
 
 # Farbcodierung der Anzeige
-Ich habe versucht, eine einfache Analogie zu finden, die man isch leicht merken kann:
+Ich habe versucht, eine einfache Analogie zu finden, die man sich leicht merken kann:
 
 Farbe | Merker | Bedeutung
 ----|----|----
@@ -35,14 +35,16 @@ Ob RGB-LED oder Einzelfarb-LEDs, der CaravanPi muss 21 "Farben" ansteuern. Damit
 Da die MCP23017 Chips am gleichen I2C Bus hängen wie z.B. die Klimasensoren BME280 werden die Chips mit einer Spannung von 3.3 V betrieben. Der BME280 kann nur mit 3.3 V betrieben werden.
 
 # Vorwiderstände
-Die Vorwiderstände müssen auf die Betriebsspannung und ei LEDs abgestimmt sein. Am besten nutzt man dazu einen [Vorwiderstandsrechner](https://www.elektronik-kompendium.de/sites/bau/1109111.htm)
+Die Vorwiderstände müssen auf die Betriebsspannung und die LEDs abgestimmt sein. Am besten nutzt man dazu einen [Vorwiderstandsrechner](https://www.elektronik-kompendium.de/sites/bau/1109111.htm)
 
 Für meine LEDs sind folgende Werte einzugeben
-Farbe | LED-Durchlassspannung V(F) typisch| Betriebsspannung | Betriebsstrom | Vorwiderstand
+Farbe | LED-Durchlassspannung V(F) typisch| Betriebsspannung | Betriebsstrom | sich ergebender Vorwiderstand
 ----|----|----|----|----
 rot | 2.05 V | 3.3 V | 20 mA | 68 Ω
 blau | 3.6 V | 3.3 V | 20 mA | 1 Ω
 grün | 3.6 V | 3.3 V | 20 mA | 1 Ω
+
+
 
 # verwendete LED
 
