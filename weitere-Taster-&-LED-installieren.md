@@ -28,7 +28,9 @@ Anschließen eines Tasters an GPIO Pin #xx  (BCM xxx) und an 3.3V für das Aktiv
 
 
 # Pull-Down Widerstände
-an allen Gpio Pins, die als Schaltereingang funktionieren sollen, setzen wir nun njoch 100kOhm Pull-Down Widerstände zum GND ein.
+An allen Gpio Pins, die als Schaltereingang funktionieren sollen, setzen wir nun njoch 100kOhm Pull-Down Widerstände zum GND ein.
+
+siehe dazu auch https://www.elektronik-kompendium.de/sites/raspberry-pi/2110081.htm
 
 # Funktionstest
 Um die Taster testen zu können, starten Sie nachfolgendes Skript:
