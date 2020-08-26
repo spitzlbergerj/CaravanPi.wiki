@@ -1,11 +1,17 @@
 Die MCP23017 Bausteine erweitern die Anzahl der GPIO Port um jeweils 16 Ports. Da wir am Caravan 7 RGB-LEDs nutzen wollen, die jeweils 3 GPIO-Ports zur Ansteuerung der drei Farben benötigen, müssen wir zwei dieser Bausteine einsetzen. Für die LEDs nutzten wir dann 7*3=21 Ports der zusätzlich gewonnenen 32 Ports.
 
-# Header
+# Aufbau
+Nach der Installation der beiden I2C Expander Bausteine werden die LEDs zusammen mit den Vorwiderständen für einen ersten Test verbaut:
 
+![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MCP23017-1.jpg)
+![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MCP23017-2.jpg)
+![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MCP23017-3.jpg)
 
-![CaravanPi - ADXL345](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-MCP23017.jpg)
+Die MCP23017 betreibe ich am I2C Bus wie alle anderen Bus-Teilnehmer auch mit 3.3V
 
 # LED Anschluss
+Dabei habe ich die LEDs wie folgt an den MCP23017 Bausteinen angeschlossen:
+
 **MCP23017 - 1**
 Pin | Farbe| LED
 ---|---|---
@@ -36,45 +42,19 @@ B1 | rot  | RGB-LED 7
 B2 | grün | ―――┘
 
 # Funktionstest
-für einen Funktionstest nutzen wir die i2ctools
-
 Voraussetzungen:
 - I2C Bus ist aktiv
-- MCP23017 ist mit Adresse 0x20 im Bus registriert
+- MCP23017 sind mit den Adressen 0x20 und 0x21 im Bus registriert
 - LEDs sind wie oben dargestellt angeschlossen
+- das Skript position2file.py läuft nicht
+   Das kann mit ```ps -ax | grep position2file```geprüft werden. Ggf. ist das Skript zu stoppen.
 
-initiale Abfrage der Register:
+Um die LEDs zu testen starten Sie das nachfolgende Kommando:
 ```
-i2cdump -y 1 0x20
+cd ~
+python3 CaravanPi/LED/LEDtest.py
 ```
+Nun leuchten zunächst alle Farben der LEDs einzeln nacheinander auf. Anschließend werden die Farben bei allen LEDs gleichzeitig endlos durchgewechselt.
 
-Setzen aller Pins auf Bank A und B auf Output
-```
-i2cset -y 1 0x20 0x00 0x00
-i2cset -y 1 0x20 0x01 0x00
-i2cset -y 1 0x21 0x00 0x00
-i2cset -y 1 0x21 0x01 0x00
-```
-
-Nachsehen, wie die Register gesetzt sind:
-```
-i2cdump -f -y 1 0x20
-i2cdump -f -y 1 0x21
-```
-
-Um am MCP23017-1 (0x20) alle blauen LED leuchten zu lassen, setzen wir wie folgt:
-```
-i2cset -y 1 0x20 0x14 0x49
-```
-
-Um am MCP23017-2 (0x21) alle blauen LED leuchten zu lassen, setzen wir wie folgt:
-```
-i2cset -y 1 0x21 0x14 0x49
-i2cset -y 1 0x21 0x15 0x01
-```
-
-
-```
-i2cset -y 1 0x20 0x14 0xFF
-```
+![CaravanPi - LED Test](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-LEDtest.mp4)
 
