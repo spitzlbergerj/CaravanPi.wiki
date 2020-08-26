@@ -10,10 +10,10 @@ sudo modprobe w1-therm
 Überprüfen Sie den Erfolg dieser Befehle mit
 
 ```
-sudo lsmod
+sudo lsmod | grep wire
 ```
 
-Die derzeit aktivierten Module werden hierdurch aufgelistet. wire sollte sich darin wiederfinden.
+Das Kommando ```sudo lsmod ```listet alle derzeit aktivierten Module auf. ```grep```sucht nach dem Begriff "wire". Es sollten entsprechende Zeilen gelistet werden.
 
 Desweiteren muss /etc/modules erweitert werden
 
