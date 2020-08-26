@@ -26,6 +26,10 @@ Anschließen eines Tasters an GPIO Pin #xx  (BCM xxx) und an 3.3V für das Aktiv
 
 ![Breadboard - Kalibrierungstaster](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Board-div-taster.jpg)
 
+
+# Pull-Down Widerstände
+an allen Gpio Pins, die als Schaltereingang funktionieren sollen, setzen wir nun njoch 100kOhm Pull-Down Widerstände zum GND ein.
+
 # Funktionstest
 Um die Taster testen zu können, starten Sie nachfolgendes Skript:
 ```
