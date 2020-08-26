@@ -57,5 +57,5 @@ python3 CaravanPi/LED/LEDtest.py
 ```
 Nun leuchten zunächst alle Farben der LEDs einzeln nacheinander auf. Anschließend werden die Farben bei allen LEDs gleichzeitig endlos durchgewechselt.
 
-![CaravanPi - LED Test](http://spitzlberger.de/wp-content/uploads/CaravanPi-LEDtest.mp4)
+![CaravanPi - LED Test](https://www.spitzlberger.de/wp-content/uploads/CaravanPi-LEDtest.mp4)
 
