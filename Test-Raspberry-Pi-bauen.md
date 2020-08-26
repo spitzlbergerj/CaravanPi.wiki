@@ -14,6 +14,8 @@ Folgende Testmöglichkeiten sehe ich als sinnvoll an
 Womöglich wäre auch noch das Prüfen der Wägezelle sinnvoll, das wird jedoch aufwändiger, warum ich es zunächst mal weggelassen habe.
 
 # Breakout Board erstellen
+Bitte setzen Sie das Breakout Board vor dem Verlöten unbedingt einmal auf den Raspberry Pi auf, damit Sie sehen, wo es welche Raumbeschränkungen gibt. Ich habe das leider versäumt und eine Komponente zu nahe an die LAN-Buchsen gelötet.
+
 Wir benötigen auf dem Breakout Board also folgende Funktionalitäten:
 - Klemmleiste 4 polig für die RGB-LEDs inkl. Widerstände
 - Klemmleiste 3 Polig  für die 1-Wire Tests inkl. Widerstand zwischen 3.3V und Datenleitung
@@ -28,7 +30,7 @@ Dies erläutere ich nur in Stichworten. Die Einzelheiten stehen ja in den Kapite
 - I2C Bus einrichten (siehe I2C einrichten)[I2C-Bus-einrichten]
 
 # Zusammenbau
-Bitte setzen Sie das Breakout Board vor dem Verlöten einmal auf den Raspberry Pi auf, damit Sie sehen, wo es welche Raumbeschränkungen gibt. Ich habe das leider versäumt und eine Komponente zu nahe an die LAN-Buchsen gelötet.
+Bitte setzen Sie das Breakout Board unbedingt vor dem Verlöten einmal auf den Raspberry Pi auf, damit Sie sehen, wo es welche Raumbeschränkungen gibt. Ich habe das leider versäumt und eine Komponente zu nahe an die LAN-Buchsen gelötet.
 
 
 
