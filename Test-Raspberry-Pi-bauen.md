@@ -28,6 +28,9 @@ Dies erläutere ich nur in Stichworten. Die Einzelheiten stehen ja in den Kapite
 - I2C Bus einrichten (siehe I2C einrichten)[I2C-Bus-einrichten]
 
 # Zusammenbau
+Bitte setzen Sie das Breakout Board vor dem Verlöten einmal auf den Raspberry Pi auf, damit Sie sehen, wo es welche Raumbeschränkungen gibt. Ich habe das leider versäumt und eine Komponente zu nahe an die LAN-Buchsen gelötet.
+
+
 
 # Bedienung über die App RaspController
 Um die Tests durchzuführen eignet sich die [Android App RaspController](https://play.google.com/store/apps/details?id=it.Ettore.raspcontroller&hl=de) hervorragend.
