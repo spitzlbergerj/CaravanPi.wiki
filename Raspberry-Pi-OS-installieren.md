@@ -36,7 +36,7 @@ network={
 ```
 
 # initiale Konfiguration des Raspberry Pi
-Nehmen Sie im Rahmen der initialen Konfiguration folgende Einstellungen vor:
+Nehmen Sie im Rahmen der initialen Konfiguration nachfolgende Einstellungen vor. Starten Sie dazu z.B. ```sudo raspi-config```oder nutzen Sie die Einstellungen via Bildschirm:
 
 - Stellen Sie das Land, die Sprache und den Standort z.B. auf
   - Deutschland
