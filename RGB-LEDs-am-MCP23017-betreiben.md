@@ -6,6 +6,7 @@ Nach der Installation der beiden I2C Expander Bausteine werden die LEDs zusammen
 ![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-MCP23017-1.jpg)
 ![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-MCP23017-2.jpg)
 ![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-MCP23017-3.jpg)
+![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-MCP23017-4.jpg)
 
 Die MCP23017 betreibe ich am I2C Bus wie alle anderen Bus-Teilnehmer auch mit 3.3V
 
