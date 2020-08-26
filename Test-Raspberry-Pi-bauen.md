@@ -25,12 +25,38 @@ Dies erläutere ich nur in Stichworten. Die Einzelheiten stehen ja in den Kapite
 - ssh aktivieren
 - WLAN einrichten
 - 1-Wire-Sensoren einrichten (siehe [Temperatur Sensoren installieren](Temperatur-Sensoren-installieren))
-- I2C Bus einrichten
+- I2C Bus einrichten (siehe I2C einrichten)[I2C-Bus-einrichten]
 
 # Zusammenbau
 
 # Bedienung über die App RaspController
 Um die Tests durchzuführen eignet sich die [Android App RaspController](https://play.google.com/store/apps/details?id=it.Ettore.raspcontroller&hl=de) hervorragend.
+
+## Einrichten Gerät
+Richten Sie ein neues Gerät ein über das "+" Zeichen rechts unten. Dabei sind einzugeben:
+- Gerätename, z.B. ```CaravanPiTester```
+- IP-Adresse
+- Passwort des Users pi
+
+## Einrichten der GPIO Port Bedienung für die LEDs
+- Gehen Sie in die GPIO-Steuerung
+- Wählen Sie die GPIO Ports 24, 25, 26 aus und ändern Sie ggf. die Namen, so dass Sie sie leichter zuordnen können
+- In der dann angezeigten Lister setzen Sie die GPIO Pins auf "OUT"
+  Achtung: dies müssen Sie bei jedem Aufruf neu auswählen
+- mit dem Schalter am Ende der Zeilen können Sie nun die einzelnen Farben einschalten und ausschalten
+
+## Einrichten von eigenen Befehlen
+Eine Reihe von Befehlen werden wir zum Testen immer wieder benötigen, daher richten wir uns diese fix ein. Gehen Sie dazu auf "Benutzerdefinierte Befehle und legen Sie diese an:
+- ```i2cdetect -y 1```
+- ```ls -al /sys/bus/w1/devices/28*/w1_slave```
+- ```cat /sys/bus/w1/devices/28*/w1_slave```
+
+## Werteabfrage über vorhandene Widgets
+Wenn 1-Wire eingerichtet ist, sollte der Temperatursensor auch über das vorhandene Widgetr "DS18B20" abfragbar sein.
+
+
+
+
 
 
 
