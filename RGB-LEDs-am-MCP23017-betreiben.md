@@ -3,9 +3,9 @@ Die MCP23017 Bausteine erweitern die Anzahl der GPIO Port um jeweils 16 Ports. D
 # Aufbau
 Nach der Installation der beiden I2C Expander Bausteine werden die LEDs zusammen mit den Vorwiderständen für einen ersten Test verbaut:
 
-![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MCP23017-1.jpg)
-![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MCP23017-2.jpg)
-![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MCP23017-3.jpg)
+![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-MCP23017-1.jpg)
+![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-MCP23017-2.jpg)
+![CaravanPi - MCP23017](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-MCP23017-3.jpg)
 
 Die MCP23017 betreibe ich am I2C Bus wie alle anderen Bus-Teilnehmer auch mit 3.3V
 
@@ -56,5 +56,5 @@ python3 CaravanPi/LED/LEDtest.py
 ```
 Nun leuchten zunächst alle Farben der LEDs einzeln nacheinander auf. Anschließend werden die Farben bei allen LEDs gleichzeitig endlos durchgewechselt.
 
-![CaravanPi - LED Test](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-LEDtest.mp4)
+![CaravanPi - LED Test](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LEDtest.mp4)
 
