@@ -20,7 +20,7 @@ XX = in Bearbeitung
     * [**I2C-Bus einrichten**](I2C-Bus-einrichten)
     * [**Klimasensor installieren**](Klimasensor-installieren)
     * [**Klimasensor anzeigen**](Klimasensoren-anzeigen)
-    * [**GPIO Ports mit MCP23017erweitern**](GPIO-erweitern)
+    * [**GPIO Ports mit MCP23017 erweitern**](GPIO-erweitern)
     * [**Lage-Sensor installieren**](Lage-Sensor-installieren)
     * [**XX Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
 * Anzeigen installieren
