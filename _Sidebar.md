@@ -33,6 +33,8 @@ XX = in Bearbeitung
     * [**XX LEDs am Caravan anbringen**](LEDs-am-Caravan-anbringen)
     * [**XX Temperaturfühler im Kühlschrank anbringen**](Temperaturfühler-im-Kühlschrank-anbringen)
     * [**XX Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
+* Kalibrieren und Inbetriebnehmen
+    * [**XX Gasflaschenwaage in Betrieb nehmen**](Gasflaschen-Waage-in-Betrieb-nehmen)
 
 English Instructions
 * [**Home**](home)
