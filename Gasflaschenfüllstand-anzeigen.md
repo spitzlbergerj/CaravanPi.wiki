@@ -89,4 +89,4 @@ pm2 restart mm
 # Funktionstest Teil 2
 Nach dem Neustart des MagicMirror sollte das Modul Gasflasche angezeigt werden:
 
-![CaravanPi - the idea](https://github.com/spitzlbergerj/MMM-CaravanPiGasWeight/master/img/MMM-CaravanPiGasWeight-Screendump-Boxlines.jpg)
+![CaravanPi - Magic Mirror Modul Gasflaschenwaage](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/MMM-CaravanPiGasWeight-Screendump-Boxlines.jpg)
