@@ -16,7 +16,7 @@ XX = in Bearbeitung
     * [**Temperatur Sensoren installieren**](Temperatur-Sensoren-installieren)
     * [**Temperatur Sensoren anzeigen**](Temperatur-Sensoren-anzeigen)
     * [**Gasflaschenwaage HX711 installieren**](Gasflaschen-Waage-HX711-installieren)
-    * [**Gasflaschefüllstand anzeigen**](Gasflaschenfüllstand-anzeigen)
+    * [**Gasflaschenfüllstand anzeigen**](Gasflaschenfüllstand-anzeigen)
     * [**I2C-Bus einrichten**](I2C-Bus-einrichten)
     * [**Klimasensor installieren**](Klimasensor-installieren)
     * [**Klimasensor anzeigen**](Klimasensoren-anzeigen)
@@ -35,6 +35,7 @@ XX = in Bearbeitung
     * [**XX Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
 * Kalibrieren und Inbetriebnehmen
     * [**XX Gasflaschenwaage in Betrieb nehmen**](Gasflaschen-Waage-in-Betrieb-nehmen)
+    * [**XX Defaultwerte für Lage, etc eintragen**](Defaultwerte-über-Weboberfläche-eintragen)
 
 English Instructions
 * [**Home**](home)
