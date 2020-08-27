@@ -32,31 +32,37 @@ Fügen Sie dann vor dem Webservice bottleFramework nachfolgende Zeilen ein:
 # Lagesensor auslesen, Zeitsteuerung im Skript inkl. Live Modus
 @reboot python3 -u /home/pi/CaravanPi/position/position2file.py -f  >/home/pi/CaravanPi/.log/position2file.log 2>&1
 ```
-Um die Klimasensoren erstmalig manuell abzufragen, starten Sie folgende Kommandos
+Um zu testen, ob das Skript fehlerfrei starten wird, starten Sie es einmal manuell mit nachfolgendem Kommando. Zum Stoppen des Skripts drücken Sie ```CTRL-C```.
 ```
 python3 /home/pi/CaravanPi/position/position2file.py
 ```
+Das Skript sollte keine Fehlermeldungen anzeigen.
 
 # Funktionstest Teil 1
-- Führen Sie nachfolgendes Kommando aus
+- Führen Sie in einem separaten Terminal nachfolgendes Kommando aus
   ``` 
-  ls -al /home/pi/CaravanPi/values/BME*
+  ls -al /home/pi/CaravanPi/values/position
   ```
   Es sollte Ihnen für jeden Sensor eine Datei angezeigt werden
 - Führen Sie nachfolgendes Kommando aus
   ``` 
-  cat /home/pi/CaravanPi/values/BME*
+  tail -f /home/pi/CaravanPi/values/position
   ```
-  Es sollten Ihnen eine Reihe von Zeilen der Form ```<Sensor-Adresse> <Datum Zeit> <Temperatur> <Luftdruck> <Luftfeuchte>``` angezeigt werden
+  Es sollten Ihnen eine Reihe von Zeilen der Form 
+```20200820150317 adjusted_tolerant -0.235360 -0.078453 original -0.431493 0.392266 9.571290 last_secondlastX -0.431493 -0.431493 differences 0 1 0 0 -7 -6 -7
+```
+   angezeigt werden. 
 
-# Klimawerte am MagicMirror anzeigen
+Die jeweils drei Zahlenwerte geben die Lage als x, y, z Wert an. Zunächst die "umgerechneten fehlertoleranten" Werte, dann die Originalwerte aus dem Sensor, dann die vor- und vorvorletzten Werte für x sowie die Unterschiede von der Horizontallage an den sieben LED-Punkten der Karosserie.
+
+# Lagediagramm am MagicMirror anzeigen
 
 ## MagicMirror Modul installieren
-Hier für müssen wir dem MagicMirror ein weiteres Modul hinzufügen. Es handelt sich um das Modul [MMM-CaravanPiClimate](https://github.com/spitzlbergerj/MMM-CaravanPiClimate). Installieren Sie dieses, wie in der unter dem Link enthaltenen Installationsanweisung. Es sollten in etwa folgende Kommandos auszuführen sein:
+Hier für müssen wir dem MagicMirror ein weiteres Modul hinzufügen. Es handelt sich um das Modul [MMM-CaravanPiPosition](https://github.com/spitzlbergerj/MMM-CaravanPiPosition). Installieren Sie dieses, wie in der unter dem Link enthaltenen Installationsanweisung. Es sollten in etwa folgende Kommandos auszuführen sein:
 ```
 cd ~/MagicMirror/modules
-git clone https://github.com/spitzlbergerj/MMM-CaravanPiClimate
-cd MMM-CaravanPiClimate
+git clone https://github.com/spitzlbergerj/MMM-CaravanPiPosition
+cd MMM-CaravanPiPosition
 npm install
 ```
 
@@ -70,38 +76,21 @@ nano ~/MagicMirror/config/config.js
 Nach der letzten vorhandenen Modul-Definition fügen wir nachfolgendes ein:
 ```
 {
-	module: 'MMM-CaravanPiClimate',
-	header: 'Klimawerte',
-	position: 'top_left', // This can be any of the regions.
+	module: "MMM-CaravanPiPosition",
+	position: "top_left",
+	header: 'Lage Caravan',
 	config: {
-        	valueDir: "/home/pi/CaravanPi/values",
-        	updateInterval: 100000, // milliseconds
-        	tempUnit: " °C",
-        	humUnit: " %",
-        	pressUnit: " hPa",
-        	tempPrecision: 2,
-        	humPrecision: 2,
-        	pressPrecision: 2,
-        	showDate: true,
-        	sensors: [
-            	{
-                	name: "Innenraum",
-                	file: "BME280-96-118",
-            	},
-            	{
-                	name: "Außenbereich",
-                	file: "BME280-96-119",
-            	},
-        	],
-        	localeStr: 'de-DE',
-        	style: "lines",
-    	}
+		updateInterval: 500,
+		sensors: [
+			{
+				name: "Lagesensor",
+				file: "position",
+			},
+		]
+	}
 },
 ```
-Eine Erklärung der einzelnen Optionen finden Sie bei der Modulbeschreibung auf github. Bitte beachten Sie, dass die Werte bei ```file```an Ihre Installation angepasst  werden muss. Die korrekten Werte ermitteln Sie durch folgendes Kommando:
-```
-ls -al ~/CaravanPi/values/BME*
-```
+Eine Erklärung der einzelnen Optionen finden Sie bei der Modulbeschreibung auf github. 
 
 Um das Modul anzuzeigen, starten Sie den MagicMirror neu:
 ```
@@ -110,6 +99,6 @@ pm2 restart mm
 
 
 # Funktionstest Teil 2
-Nach dem Neustart des MagicMirror sollte das Temperaturmodul angezeigt werden:
+Nach dem Neustart des MagicMirror sollte das Lagemodul angezeigt werden:
 
-![CaravanPi - MagicMirror Modul Klima](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/MMM-CaravanPiClimate-Screendump-Boxlines.jpg)
+![CaravanPi - MagicMirror Modul Lage](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/MMM-CaravanPiPosition-Screendump.jpg)
