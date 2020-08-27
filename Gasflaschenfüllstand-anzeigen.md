@@ -37,7 +37,7 @@ python3 /home/pi/CaravanPi/gas-weight/gasScale2file.py
 
 # Gaswaage kalibrieren
 
-Die selbstgebaute Gasflaschenwaage bringt natürlich auch ohne eine Gasflasche Gewicht auf die Wägezelle. Daher muss die Gasflaschenwaage nach dem Einbau ohne eine Gasflasche zunächst einmalig kalibriert werden. Dazu nutzen wir den Taster, den wir im Kapitel [weitere Taster installieren](weitere-Taster-&-LED-installieren) eingebaut haben. 
+Die selbstgebaute Gasflaschenwaage bringt natürlich auch ohne eine Gasflasche Gewicht auf die Wägezelle. Daher muss die Gasflaschenwaage nach dem Einbau ohne eine Gasflasche zunächst einmalig kalibriert werden. Dazu nutzen wir den Taster, den wir im Kapitel [weitere Taster installieren](weitere-Taster-&-LED-installieren) eingebaut haben. Die Kalibrierung nehmen wir im Kapitel [Gasflaschen-Waage in Betrieb nehmen](Gasflaschen-Waage-in-Betrieb-nehmen) vor. Für den Moment belassen wir es der Einfachheit halber bei den angezeigten Werten.
 
 Später werden wir über eine Weboberfläche noch das Gewicht der Gasflasche selbst als Tara eingeben, so dass die Gasflaschenwaage dann nur noch den Inhalt der Gasflasche als Gewicht ausweist.
 
@@ -89,4 +89,4 @@ pm2 restart mm
 # Funktionstest Teil 2
 Nach dem Neustart des MagicMirror sollte das Modul Gasflasche angezeigt werden:
 
-![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MagicMirror-Temperature.jpg)
+![CaravanPi - the idea](https://github.com/spitzlbergerj/MMM-CaravanPiGasWeight/master/img/MMM-CaravanPiGasWeight-Screendump-Boxlines.jpg)
