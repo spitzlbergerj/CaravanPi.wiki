@@ -2,7 +2,7 @@ Um die Werte des Lagesensors am Magic Mirror anzeigen zu können, gehen Sie wie 
 
 # Voraussetzungen
 - der Lagesensor ist angeschlossen
-- der Funktionstest aus dem vorherigen Kapitel zeigt den oder den Sensor am I2C Bus
+- der Funktionstest aus dem vorherigen Kapitel zeigt den Sensor am I2C Bus
 
 # Bibliotheken für den Sensor installieren
 Da ich einen Adafruit Sensor nutze, installiere ich deren [Bibliotheken für den ADXL345 3-Achsen Sensor](https://github.com/adafruit/Adafruit_CircuitPython_Bundle).
