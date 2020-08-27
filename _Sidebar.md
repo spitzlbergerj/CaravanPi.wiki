@@ -22,7 +22,7 @@ XX = in Bearbeitung
     * [**Klimasensor anzeigen**](Klimasensoren-anzeigen)
     * [**GPIO Ports mit MCP23017 erweitern**](GPIO-erweitern)
     * [**Lage-Sensor installieren**](Lage-Sensor-installieren)
-    * [**XX Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
+    * [**Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
 * Anzeigen installieren
     * [**LEDs zur Lageanzeige**](LEDs-zur-Lageanzeige)
     * [**XX RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
