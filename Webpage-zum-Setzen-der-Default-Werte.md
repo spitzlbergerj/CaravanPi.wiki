@@ -49,6 +49,7 @@ Damit der Apache Webserver die Defaultwerte in die entsprechenden Dateien schrei
 ```
 chmod 666 ~/CaravanPi/defaults/dimensionsCaravan ~/CaravanPi/defaults/gasScaleDefaults1 ~/CaravanPi/defaults/adjustmentPosition ~/CaravanPi/temp/testColor
 ``` 
+Achtung: Diese Schreibrechte müssen bei Updates von CaravanPi ggf. neu gesetzt werden.
 
 # Funktionstest
 - Rufen Sie die folgende Website auf
