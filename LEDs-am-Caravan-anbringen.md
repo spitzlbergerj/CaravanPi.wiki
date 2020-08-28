@@ -4,7 +4,6 @@ Das Verbauen der LEDs am Caravan ist einer der aufwändigsten Schritte, da alle 
 Ich nutze dazu sog. Dupont Stecker. Es gibt [Sets zum Selbstbau solcher Stecker](https://smile.amazon.de/s?k=dupont+stecker+set&i=electronics&__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&ref=nb_sb_noss_1). Aus diesen Sets verwende ich die Metallstecker für den LED Anschluss.
 ![CaravanPi - Metallstecker](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker.jpg)
 
-## Kabel vorbereiten
 Das Kabel wird sehr kurz abisoliert
 
 ![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker1.jpg)
@@ -30,3 +29,16 @@ Dann kann darauf sicher eine LED gesteckt werden.
 ![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker5.jpg)
 
 Schließlich werden alle Kabel mit einem Schrupfschlauch versehen. 
+
+# LED Fassungen am Caravan anbringen
+Ich habe Metallfassungen verwendet, die ich an der Karosserie festgeschraubt habe.
+
+## Bug
+![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Bug.jpg)
+
+## Heck
+![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Heck.jpg)
+
+## Deichsel
+![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Deichsel.jpg)
+
