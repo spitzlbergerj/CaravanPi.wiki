@@ -6,16 +6,27 @@ Ich nutze dazu sog. Dupont Stecker. Es gibt [Sets zum Selbstbau solcher Stecker]
 
 ## Kabel vorbereiten
 Das Kabel wird sehr kurz abisoliert
+
 ![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker1.jpg)
+
+Dann wird der Stecker aufgeschoben und am Ende über der Isolierung mit einer Zange festgedrückt
 
 ![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker2.jpg)
 
-![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker3.jpg)
-
-![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker4.jpg)
-
-![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker5.jpg)
+Dann erfolgt das Crimpen nur für das Stück über der Kabelisolierung
 
 ![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker-Crimp1.jpg)
 
 ![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker-Crimp2.jpg)
+
+![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker3.jpg)
+
+Dann wird das abisolierte Stück eingelötet. Vorsicht, das Lötzinn darf nicht in den Steckerbereich laufen.
+
+![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker4.jpg)
+
+Dann kann darauf sicher eine LED gesteckt werden.
+
+![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Stecker5.jpg)
+
+Schließlich werden alle Kabel mit einem Schrupfschlauch versehen. 
