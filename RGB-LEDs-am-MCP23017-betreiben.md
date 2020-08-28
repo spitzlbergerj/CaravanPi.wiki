@@ -14,33 +14,33 @@ Die MCP23017 betreibe ich am I2C Bus wie alle anderen Bus-Teilnehmer auch mit 3.
 Dabei habe ich die LEDs wie folgt an den MCP23017 Bausteinen angeschlossen:
 
 **MCP23017 - 1**
-Pin | Farbe| LED
----|---|---
-A0 | blau | ―――┐
-A1 | rot  | RGB-LED 1
-A2 | grün | ―――┘
-A3 | blau | ―――┐
-A4 | rot  | RGB-LED 2
-A5 | grün | ―――┘
-A6 | blau | ―――┐
-A7 | rot  | RGB-LED 3
+Pin | Farbe| LED | Position am Caravan
+---|---|---|---
+A0 | blau | ―――┐| 
+A1 | rot  | RGB-LED 1 | vorne links
+A2 | grün | ―――┘| 
+A3 | blau | ―――┐| 
+A4 | rot  | RGB-LED 2 | vorne rechts
+A5 | grün | ―――┘|
+A6 | blau | ―――┐|
+A7 | rot  | RGB-LED 3 | Deichsel
 B7 | grün | ―――┘
 
 **MCP23017 - 2**
-Pin | Farbe| LED
----|---|---
-A0 | blau | ―――┐
-A1 | rot  | RGB-LED 4
-A2 | grün | ―――┘
-A3 | blau | ―――┐
-A4 | rot  | RGB-LED 5
-A5 | grün | ―――┘
-A6 | blau | ―――┐
-A7 | rot  | RGB-LED 6
-B7 | grün | ―――┘
-B0 | blau | ―――┐
-B1 | rot  | RGB-LED 7
-B2 | grün | ―――┘
+Pin | Farbe| LED | Position am Caravan
+---|---|---|---
+A0 | blau | ―――┐|
+A1 | rot  | RGB-LED 4 | Achse links
+A2 | grün | ―――┘|
+A3 | blau | ―――┐|
+A4 | rot  | RGB-LED 5 | Achse rechts
+A5 | grün | ―――┘|
+A6 | blau | ―――┐|
+A7 | rot  | RGB-LED 6 | hinten links
+B7 | grün | ―――┘|
+B0 | blau | ―――┐|
+B1 | rot  | RGB-LED 7 | hinten rechts
+B2 | grün | ―――┘|
 
 # Funktionstest
 Voraussetzungen:
