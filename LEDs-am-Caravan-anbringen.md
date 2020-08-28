@@ -34,11 +34,11 @@ Schließlich werden alle Kabel mit einem Schrupfschlauch versehen.
 Ich habe Metallfassungen verwendet, die ich an der Karosserie festgeschraubt habe.
 
 ## Bug
-![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Bug.jpg)
+![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Bug.jpg)
 
 ## Heck
-![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Heck.jpg)
+![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Heck.jpg)
 
 ## Deichsel
-![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Deichsel.jpg)
+![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Deichsel.jpg)
 
