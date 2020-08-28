@@ -42,3 +42,10 @@ Ich habe Metallfassungen verwendet, die ich an der Karosserie festgeschraubt hab
 ## Deichsel
 ![CaravanPi - LED im Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LED-Einbau-Deichsel.jpg)
 
+# LEDs in die Fassungen schieben
+
+Nun bleibt nur noch die LEDs in die Fassungen zu schieben.
+
+# Funktionstest
+
+Ich habe mir ein Testgerät gebaut, um die LEDs unabhängig vom CaravanPi testen zu können. Mehr dazu im entsprechenden Kapitel
