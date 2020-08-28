@@ -36,6 +36,10 @@ XX = in Bearbeitung
 * Kalibrieren und Inbetriebnehmen
     * [**XX Gasflaschenwaage in Betrieb nehmen**](Gasflaschen-Waage-in-Betrieb-nehmen)
     * [**XX Defaultwerte für Lage, etc eintragen**](Defaultwerte-über-Weboberfläche-eintragen)
+* CaravanPi Updates
+    * [**XX CaravanPi aus github updaten**](CaravanPi-aus-github-updaten)
+
+
 
 English Instructions
 * [**Home**](home)
