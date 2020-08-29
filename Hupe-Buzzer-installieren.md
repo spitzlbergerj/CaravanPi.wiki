@@ -4,7 +4,7 @@ Um bei Kalibrierungsvorgängen ein akustisches Signal zu bekommen, habe ich eine
 
 Verbinden Sie Ground des Buzzers mit Ground des Raspberry Pi. Außerdem verbinden Sie GPIO BCM26 mit den Stromeingang des Buzzers.
 
-![CaravanPi - Anschluss des Buzzers](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPiBoard-Buzzerr.jpg)
+![CaravanPi - Anschluss des Buzzers](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPiBoard-Buzzerr.jpg)
 
 # Funktionstest
 
