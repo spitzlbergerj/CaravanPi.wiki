@@ -6,4 +6,8 @@ Beim Bodendurchlass zum CaravanPi habe ich einen Verteilerkasten angebracht, so 
 
 ![CaravanPi - Bodendurchlass Kabel](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Bodendurchlass-Kabel.jpg)
 
+Einige der Kabel habe ich über Verteilerdosen zusammengeführt. So benötigt jede LED ja nur vier Kabel der vorhandenen 8 Adern. Zwei LEDs nutzen also ein Cat 7 Kabel voll aus. Zum Verklemmen nutzte ich LSA-Leisten
+
+![CaravanPi - LSA Verteiler](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Verkabelung-LSABox.jpg)
+
 
