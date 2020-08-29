@@ -5,8 +5,8 @@ Der GPIO Extender MCP23017 wird ebenfalls über 4 Pins versorgt: GND, VIN sowie 
 
 Dazu legen wir bei einem Baustein die Pins A0, A1, A2 auf GND. Am anderen Baustein legen wir die Pins A0 auf VIN und A1, A2 auf GND.
 
-![CaravanPi - MCP23017 - Draufsicht](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-MCP23017-1.jpg)
-![CaravanPi - MCP23017 - Seitenansicht](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-MCP23017-2.jpg)
+![CaravanPi - MCP23017 - Draufsicht](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Board-MCP23017-1.jpg)
+![CaravanPi - MCP23017 - Seitenansicht](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Board-MCP23017-2.jpg)
 
 # Funktionstest
 - Wird der Sensor am Bus erkannt?
