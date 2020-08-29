@@ -23,6 +23,7 @@ XX = in Bearbeitung
     * [**GPIO Ports mit MCP23017 erweitern**](GPIO-erweitern)
     * [**Lage-Sensor installieren**](Lage-Sensor-installieren)
     * [**Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
+    * [**XX I2C Extender - langes Kabel**](I2C-mit-Extender-verlängern)
 * Anzeigen installieren
     * [**LEDs zur Lageanzeige**](LEDs-zur-Lageanzeige)
     * [**RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
