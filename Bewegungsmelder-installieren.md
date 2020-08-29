@@ -10,9 +10,8 @@ Zur Abfrage des Bewegungsmelders bieten sich zwei Methoden an. Zum einen über e
 
 ***
 
-> _**ACHTUNG:**_
-
-> _**Es wurden nachträglich einige Pins verändert, um sicherzustellen, dass alle Kabel zum Bedien-Panel von der "ungeraden GPIO Pin Seite" aus versorgt werden. Dies vereinfacht das Platinenlayout später erheblich. Daher sind einige Fotos nicht mehr korrekt**_
+_**ACHTUNG:**_<br/>
+_**Es wurden nachträglich einige Pins verändert, um sicherzustellen, dass alle Kabel zum Bedien-Panel von der "ungeraden GPIO Pin Seite" aus versorgt werden. Dies vereinfacht das Platinenlayout später erheblich. Daher sind einige Fotos nicht mehr korrekt**_
 
 ***
 
