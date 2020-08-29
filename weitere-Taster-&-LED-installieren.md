@@ -49,8 +49,7 @@ Falls die Skripte laufen, beenden Sie diese über ein ```kill <Prozess-ID>```Kom
 ## Taster testen
 Um die Taster testen zu können, starten Sie nachfolgendes Skript:
 ```
-cd ~/CaravanPi/tactileSwitch/
-python3 testTactileSwitches.py
+python3 ~/CaravanPi/tactileSwitch/testTactileSwitches.py
 ```
 Anschließend drücken Sie die unterschiedliches Taster. Der gedrückte Taster sollte Ihnen angezeigt werden.
 
