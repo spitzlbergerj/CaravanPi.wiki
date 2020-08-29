@@ -31,6 +31,9 @@ XX = in Bearbeitung
     * [**RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
     * [**LED Einbau im Testaufbau**](LED-Einbau-im-Testaufbau)
     * [**Caravan ausrichten im Testaufbau**](Caravan-ausrichten-im-Testaufbau)
+* Raspberry stabilisieren
+    * [**XX Dateigrößen kontrollieren**](Datei)
+    * [**XX Datensicherung**](Datensicherung)
 * Einbau im Caravan
     * [**Testgerät bauen**](Test-Raspberry-Pi-bauen)
     * [**Verkabeln am Caravan**](Verkabeln-am-Caravan)
