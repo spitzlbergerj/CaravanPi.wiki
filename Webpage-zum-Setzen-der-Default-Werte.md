@@ -82,11 +82,3 @@ grep APACHE_LOG_DIR /etc/apache2/envvars
 und erhalte ```export APACHE_LOG_DIR=/var/log/apache2$SUFFIX```. Nun ist es am einfachsten unter /var/log nachzusehen, wie das Verzeichnis, das mit apache2 beginnt, konkret heißt. Bei mir ist es ```/var/log/apache2/```
 
 Darin finden sich u.a. die Log-Files ```access.log```und ```error.log```
-
-
-
-
-
-
-
-Falls in der Antwort von grep Umgebungsvariable vorkommen, so
