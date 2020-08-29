@@ -47,15 +47,15 @@ Rufen Sie nun an einem PC in Ihrem LAN/WLAN, dessen IP Adresse Sie vorhin einget
 http://<IP-Adresse des CaravanPi>:8080/remote.html#main-menu
 ```
 Sie sollten folgende Anzeige erhalten:
-![CaravanPi - MagicMirror Remote Control](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MagicMirror-RemoteControl.jpg)
+![CaravanPi - MagicMirror Remote Control](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-MagicMirror-RemoteControl.jpg)
 
 Klicken Sie nun auf den letzten Eintrag "MagicMirror²". Sie sollten dann den MagicMirror im Browser Ihres PCs angezeigt bekommen. Klicken Sie nun mit der rechten Mousetaste in diese Anzeige. Sie bekommen ein Menü angezeigt mit einem Eintrag "Untersuchen", den Sie nun klicken.
 
-![CaravanPi - Website Menü](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MagicMirror-Untersuchen.jpg)
+![CaravanPi - Website Menü](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-MagicMirror-Untersuchen.jpg)
 
 Danach sollte die Anzeige in etwa so aussehen:
 
-![CaravanPi - Website Console](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MagicMirror-Console.jpg)
+![CaravanPi - Website Console](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-MagicMirror-Console.jpg)
 
 In dieser Anzeige finden Sie im mittleren Menü den Eintrag "Console", auf den Sie nun wechslen. Nun sollte im unteren linken Menü der Bereich "error" auswählbar sein.
 
