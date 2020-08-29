@@ -39,11 +39,10 @@ Fügen Sie am Ende der Datei die folgenden Zeilen ein
 
 ```
 # Temperature sensor on 1-Wire
-dtoverlay=w1-gpio
-gpiopin=18
+dtoverlay=w1-gpio,gpiopin=18
 ```
 
-Dieser Eintrag setzt voraus, dass die Temperatursensoren an GPIO-Pin BCM18 angeschlossen sind. Es können mehrere Sensoren parallel angeschlossen werden. Ein 4,7-K-Ohm-Widerstand muss zwischen der 3,3-Volt-Leitung und der Datenleitung Pin #4 angeschlossen werden.
+Dieser Eintrag setzt voraus, dass die Temperatursensoren an GPIO-Pin BCM18 angeschlossen sind. Es können mehrere Sensoren parallel angeschlossen werden. Ein 4,7-K-Ohm-Widerstand muss zwischen der 3,3-Volt-Leitung und der Datenleitung Pin #18 angeschlossen werden.
 
 ![CaravanPi - Temperatursensor](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Board-DS18B20.jpg)
 
@@ -60,4 +59,7 @@ Siehe auch http://webnist.de/temperatur-sensor-ds1820-am-raspberry-pi-mit-python
    cat /sys/bus/w1/devices/28*/w1_slave
    ```
    Sie sollten für jeden angeschlossenen Temperatursensor zwei Zeilen erhalten. Die Zahl t in der zweiten Zeile /1000 sollte die aktuelle Temperatur darstellen.
+
+# Quellen
+siehe auch https://pinout.xyz/pinout/1_wire
 
