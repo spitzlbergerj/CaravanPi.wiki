@@ -21,6 +21,15 @@ Wir benötigen auf dem Breakout Board also folgende Funktionalitäten:
 - Klemmleiste 3 Polig  für die 1-Wire Tests inkl. Widerstand zwischen 3.3V und Datenleitung
 - I2C - Extender für die abgesetzten Klimasensoren
 
+So sieht das Board bei mir aus:
+
+![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPiTester1.jpg)
+
+![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPiTester2.jpg)
+
+![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPiTester3.jpg)
+
+
 # Raspberry Pi aufsetzen
 Dies erläutere ich nur in Stichworten. Die Einzelheiten stehen ja in den Kapiteln zum Grundaufbau und Sensoren
 - Raspberry Pi OS auf SD Karte bringen
