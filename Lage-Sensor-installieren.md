@@ -3,7 +3,7 @@ Nachdem der I2C-Bus grundsätzlich eingerichtet ist und funktioniert, schließen
 # Lagesensor ADXL345 anschließen
 Der Lagesensor ADXL345 wird ebenfalls über 4 Pins versorgt: GND, VIN sowie die I2C-Ports SCL, SCA. Diese Pins werden "parallel" an den Bus angeschlossen:
 
-![CaravanPi - ADXL345](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-ADXL345.jpg)
+![CaravanPi - ADXL345](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Board-ADXL345.jpg)
 
 # Funktionstest
 - Wird der Sensor am Bus erkannt?
