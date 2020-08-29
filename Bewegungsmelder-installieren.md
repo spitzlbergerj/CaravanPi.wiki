@@ -7,14 +7,18 @@ Als Bewegungsmelder kommt ein klassischer PIR Melder in Frage oder ein Radarsens
 
 Zur Abfrage des Bewegungsmelders bieten sich zwei Methoden an. Zum einen über ein entsprechendes Python skript, zum anderen über ein Modul im Magic Mirror. Ich erläutere hier beide Methoden. Mit den MagicMirror Modulen habe ich gemischte Erfahrungen gemacht, so dass ich eigentlich immer die Skriptlösung verbaue. 
 
+_**ACHTUNG:**_
+_**Es wurden nachträglich einige Pins verändert, um sicherzustellen, dass alle Kabel zum Bedien-Panel von der "ungeraden GPIO Pin Seite" aus versorgt werden. Dies vereinfacht das Platinenlayout später erheblich. Daher sind einige Fotos nicht mehr korrekt**_
+
 Doch zunächst wird der Bewegungsmelder angeschlossen:
 
 # Installation eines Bewegungsmelders
-Der Bewegungsmelder wird über Ground und 3.3V versorgt. Der Datenausgang ist mit dem GPIO Pin BCM25 zu verbinden.
+Der Bewegungsmelder wird über Ground und 3.3V versorgt. Der Datenausgang ist mit dem GPIO Pin BCM4 (siehe Hinweis zu Pin Änderung gegenüber Foto oben) zu verbinden.
 
 ![CaravanPi - Anschluss des Bewegungsmelders](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPiBoard-PIR-Sensor.jpg)
 
-Falls die Skriptlösung gewählt wird, kann noch eine LED verbaut werden, die die Bewegungserkennung signalisiert. Dazu wird eine LED an GND angeschlossen und über einen entsprechenden Widerstand mit Pin BCM21 verbunden.
+
+Falls die Skriptlösung gewählt wird, kann noch eine LED verbaut werden, die die Bewegungserkennung signalisiert. Dazu wird eine LED an GND angeschlossen und über einen entsprechenden Widerstand mit Pin BCM27 (siehe Hinweis zu Pin Änderung gegenüber Foto oben) verbunden.
 
 ![CaravanPi - BewegungsLED](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPiBoard-PIR-LED.jpg)
 
