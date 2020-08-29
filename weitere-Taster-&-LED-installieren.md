@@ -7,22 +7,27 @@ Für eine Reihe von auszulösenden Aktionen installieren wir weitere Taster und 
 
 Die Taster werden später über diverse Skripts abgefragt, die über die crontab beim Starten des Raspberry Pi aktiviert werden. 
 
+***
+_**ACHTUNG:**_<br/>
+_**Es wurden nachträglich einige Pins verändert, um sicherzustellen, dass alle Kabel zum Bedien-Panel von der "ungeraden GPIO Pin Seite" aus versorgt werden. Dies vereinfacht das Platinenlayout später erheblich. Daher sind einige Fotos nicht mehr korrekt**_
+***
+
 # Taster installieren und anschließen
 
 ## Taster zum Kalibrieren der Gasflaschenwaage
-Anschließen eines Tasters an GPIO Pin #32 (BCM 12) und an 3.3V für die Gaswaagen-Kalibrierung
+Anschließen eines Tasters an GPIO Pin BCM 22 und an 3.3V für die Gaswaagen-Kalibrierung
 
 ## Taster zum Kalibrieren des Lagesensors
-Anschließen eines Tasters an GPIO Pin #16 (BCM 23) und an 3.3V für die Lagen-Kalibrierung
+Anschließen eines Tasters an GPIO Pin BCM 19 und an 3.3V für die Lagen-Kalibrierung
 
 ## Taster zum Aktivieren des Live-Modus 
-Anschließen eines Tasters an GPIO Pin #33 (BCM 13) und an 3.3V für das Aktivieren des Live-Modus
+Anschließen eines Tasters an GPIO Pin BCM 13 und an 3.3V für das Aktivieren des Live-Modus
 
 ## LED zur Anzeige des Live Modus
-Anschließen einer LED über einen entsprechenden Widerstand an GPIO Pin #36 (BCM 16) und an GND für das Anzeigens des Live-Modus
+Anschließen einer LED über einen entsprechenden Widerstand an GPIO Pin BCM 5 und an GND für das Anzeigens des Live-Modus
 
 ## Taster zum setzen der aktuellen Querlage als Waagrecht  
-Anschließen eines Tasters an GPIO Pin #xx  (BCM xxx) und an 3.3V für das Aktivieren des Live-Modus
+Anschließen eines Tasters an GPIO Pin BCM 6 und an 3.3V für das Aktivieren des Live-Modus
 
 ![Breadboard - Kalibrierungstaster](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Board-div-taster.jpg)
 
