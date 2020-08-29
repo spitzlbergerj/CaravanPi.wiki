@@ -27,6 +27,17 @@ Aderpaar braun-weiß:
 - braun = LDL
 - weiß = GND
 
+# I2C Extender im Testaufbau
+
+Für den Testaufbau habe ich eine Horter & Kalb Platine mit Pins versehen, so dass diese auf das Breadboard gesteckt werden kann. Die Gegenseite entspricht bereits dem Aufbau am Caravan: Eine wasserdichte Verteilerdose mit der zweiten Horter & kalb Platine und einen mit kurzem Kabel abgesetzten BME280 Klimasensor.
+
+![CaravanPi - I2C Extender von Horter & Kalb](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-I2C-Extender1.jpg)
+
+![CaravanPi - I2C Extender von Horter & Kalb](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-I2C-Extender2.jpg)
+
+![CaravanPi - I2C Extender von Horter & Kalb](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-I2C-Extender3.jpg)
+
+Der abgesetzte Klimasensor wird bei diesem Testaufbau einwandfrei am I2C Bus erkannt.
 
 # Quellen
 
