@@ -17,6 +17,6 @@ Einige der Kabel habe ich über Verteilerdosen zusammengeführt. So benötigt je
 # Verkabelungsdokumentation
 
 Zur Dokumentation der Verkabelung benutzte ich ein Excel-Sheet
-![CaravanPi - LSA Verteiler](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/Verkabelung CaravanPi.xlsx)
+https://github.com/spitzlbergerj/CaravanPi/blob/master/images/doku/Verkabelung%20CaravanPi.xlsx 
 
 
