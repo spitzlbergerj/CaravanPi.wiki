@@ -68,7 +68,7 @@ Anschließend ist die ```config.js``` des Magic Mirror unter ```/home/pi/Caravan
 {
 	module: 'MMM-PIR-Sensor',
 	config: {
-		sensorPin: 25,
+		sensorPin: 4,
 		sensorState: 1,
 		powerSaving: 1,
 		powerSavingDelay: 30, // 30 Sekunden bis power off
