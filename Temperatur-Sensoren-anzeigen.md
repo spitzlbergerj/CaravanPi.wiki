@@ -94,4 +94,4 @@ pm2 restart mm
 # Funktionstest Teil 2
 Nach dem Neustart des MagicMirror sollte das Temperaturmodul angezeigt werden:
 
-![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-MagicMirror-Temperature.jpg)
+![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-MagicMirror-Temperature.jpg)
