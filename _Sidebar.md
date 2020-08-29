@@ -32,7 +32,7 @@ XX = in Bearbeitung
     * [**LED Einbau im Testaufbau**](LED-Einbau-im-Testaufbau)
     * [**Caravan ausrichten im Testaufbau**](Caravan-ausrichten-im-Testaufbau)
 * Raspberry stabilisieren
-    * [**XX Dateigrößen kontrollieren**](Datei)
+    * [**XX Dateigrößen kontrollieren**](Dateigrößen-beschränken)
     * [**XX Datensicherung**](Datensicherung)
 * Einbau im Caravan
     * [**Testgerät bauen**](Test-Raspberry-Pi-bauen)
