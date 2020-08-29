@@ -7,7 +7,7 @@ Um einen Taster als Ein/Aus-Schalter einzurichten, führen wir folgende Schritte
 - Anschließen eines Tasters an GPIO Pin #11 (BCM 17) und an Ground (GND)
 - Einfügen einer Diode zwischen Pin #11 (BCM 17) und Pin #5 (BCM3). Flussrichtung #5 nach #11
 
-  ![Breadboard - Ein-Aus-Schalter](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Board-OnOffSwitch.jpg)
+  ![Breadboard - Ein-Aus-Schalter](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Board-OnOffSwitch.jpg)
 
 - Installieren von pishutdown.py als Dienst mit den folgenden Befehlen
    ```
