@@ -1,3 +1,8 @@
+***
+_**ACHTUNG:**_<br/>
+_**Es wurden nachträglich einige Pins verändert, um sicherzustellen, dass alle Kabel zum Bedien-Panel von der "ungeraden GPIO Pin Seite" aus versorgt werden. Dies vereinfacht das Platinenlayout später erheblich. Daher sind einige Fotos nicht mehr korrekt**_
+***
+
 # 1-Wire-Sensoren einrichten
 Aktivieren Sie die 1-Wire-Funktionalität mit den folgenden Befehlen
 
@@ -42,7 +47,8 @@ Fügen Sie am Ende der Datei die folgenden Zeilen ein
 dtoverlay=w1-gpio,gpiopin=18
 ```
 
-Dieser Eintrag setzt voraus, dass die Temperatursensoren an GPIO-Pin BCM18 angeschlossen sind. Es können mehrere Sensoren parallel angeschlossen werden. Ein 4,7-K-Ohm-Widerstand muss zwischen der 3,3-Volt-Leitung und der Datenleitung Pin #18 angeschlossen werden.
+Dieser Eintrag setzt voraus, dass die Temperatursensoren an GPIO-Pin BCM18 angeschlossen sind. Es können mehrere Sensoren parallel angeschlossen werden. Ein 4,7-K-Ohm-Widerstand muss zwischen der 3,3-Volt-Leitung und der Datenleitung Pin #18 (siehe Hinweis zu Pin Änderung gegenüber Foto oben) 
+ angeschlossen werden.
 
 ![CaravanPi - Temperatursensor](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Board-DS18B20.jpg)
 
