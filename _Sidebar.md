@@ -29,7 +29,7 @@ XX = in Bearbeitung
     * [**LED Einbau im Testaufbau**](LED-Einbau-im-Testaufbau)
 * Einbau im Caravan
     * [**Testgerät bauen**](Test-Raspberry-Pi-bauen)
-    * [**XX Verkabeln**](Verkabeln)
+    * [**Verkabeln am Caravan**](Verkabeln-am-Caravan)
     * [**XX Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
     * [**LEDs am Caravan anbringen**](LEDs-am-Caravan-anbringen)
     * [**XX Temperaturfühler im Kühlschrank anbringen**](Temperaturfühler-im-Kühlschrank-anbringen)
