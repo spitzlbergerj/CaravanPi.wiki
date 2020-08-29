@@ -7,9 +7,14 @@ Als Bewegungsmelder kommt ein klassischer PIR Melder in Frage oder ein Radarsens
 
 Zur Abfrage des Bewegungsmelders bieten sich zwei Methoden an. Zum einen über ein entsprechendes Python skript, zum anderen über ein Modul im Magic Mirror. Ich erläutere hier beide Methoden. Mit den MagicMirror Modulen habe ich gemischte Erfahrungen gemacht, so dass ich eigentlich immer die Skriptlösung verbaue. 
 
-_**ACHTUNG:**_
 
-_**Es wurden nachträglich einige Pins verändert, um sicherzustellen, dass alle Kabel zum Bedien-Panel von der "ungeraden GPIO Pin Seite" aus versorgt werden. Dies vereinfacht das Platinenlayout später erheblich. Daher sind einige Fotos nicht mehr korrekt**_
+***
+
+> _**ACHTUNG:**_
+
+> _**Es wurden nachträglich einige Pins verändert, um sicherzustellen, dass alle Kabel zum Bedien-Panel von der "ungeraden GPIO Pin Seite" aus versorgt werden. Dies vereinfacht das Platinenlayout später erheblich. Daher sind einige Fotos nicht mehr korrekt**_
+
+***
 
 Doch zunächst wird der Bewegungsmelder angeschlossen:
 
