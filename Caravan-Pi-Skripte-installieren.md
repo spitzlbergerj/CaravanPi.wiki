@@ -18,4 +18,4 @@ Das Klonen sollte die Struktur des CaravanPi-Verzeichnisses erzeugen und die ges
 # Funktionsprüfung
 Nach dem Klonen von CaravanPi sollte sich unter ```/home/pi/``` ein Verzeichnis ```CaravanPi``` befinden. Dieses sollte in etwa folgenden Inhalt haben:
 
-![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Verzeichnisstruktur.jpg)
+![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Verzeichnisstruktur.jpg)
