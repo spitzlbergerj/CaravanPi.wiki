@@ -12,7 +12,7 @@ Doch zunächst wird der Bewegungsmelder angeschlossen:
 # Installation eines Bewegungsmelders
 Der Bewegungsmelder wird über Ground und 3.3V versorgt. Der Datenausgang ist mit dem GPIO Pin BCM25 zu verbinden.
 
-![CaravanPi - Anschluss des Bewegungsmelders](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPiBoard-PIR-Sensor.jpg)
+![CaravanPi - Anschluss des Bewegungsmelders](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPiBoard-PIR-Sensor.jpg)
 
 Falls die Skriptlösung gewählt wird, kann noch eine LED verbaut werden, die die Bewegungserkennung signalisiert. Dazu wird eine LED an GND angeschlossen und über einen entsprechenden Widerstand mit Pin BCM21 verbunden.
 
