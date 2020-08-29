@@ -99,4 +99,4 @@ pm2 restart mm
 # Funktionstest Teil 2
 Nach dem Neustart des MagicMirror sollte das Temperaturmodul angezeigt werden:
 
-![CaravanPi - MagicMirror Modul Klima](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/MMM-CaravanPiClimate-Screendump-Boxlines.jpg)
+![CaravanPi - MagicMirror Modul Klima](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/MMM-CaravanPiClimate-Screendump-Boxlines.jpg)
