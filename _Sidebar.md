@@ -26,6 +26,7 @@ XX = in Bearbeitung
     * [**Lage-Sensor installieren**](Lage-Sensor-installieren)
     * [**Lage-Sensor anzeigen**](Lage-Sensor-anzeigen)
     * [**I2C Extender - langes Kabel**](I2C-mit-Extender-verlängern)
+    * [**Tank-Füllstände auslesen**](Tank-Füllstände-auslesen)
 * Anzeigen installieren
     * [**LEDs zur Lageanzeige**](LEDs-zur-Lageanzeige)
     * [**RGB-LEDs am MCP23017 betreiben**](RGB-LEDs-am-MCP23017-betreiben)
