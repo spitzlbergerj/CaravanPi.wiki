@@ -24,5 +24,11 @@ Die Entkoppelung des Raspberry von den 12 V erledigen wir über den Chip ULN2003
 
 ![CaravanPi - ULN2003](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Schaltplan.png)
 
+Die Widerstandswerte sind die errechneten Werte. Da ein 8,7 kOhm Wiederstand schwewr zu beschaffen ist und bei einem Spannungsteiler 15% Toleranz möglich sind, verwende ich 8,2 kOhm Widerstände.
+
+Die kleine Platine sieht so aus.
+
+
+
 
 
