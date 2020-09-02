@@ -28,7 +28,10 @@ Die Widerstandswerte sind die errechneten Werte. Da ein 8,7 kOhm Wiederstand sch
 
 Die kleine Platine sieht so aus.
 
+...
 
+# Fäkalientank anzapfen
+Erforschen der Reed Kontakte und des Magnetschwimmers .... muss noch erfolgen ....
 
 
 
