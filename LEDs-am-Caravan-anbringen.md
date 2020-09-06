@@ -48,4 +48,9 @@ Nun bleibt nur noch die LEDs in die Fassungen zu schieben.
 
 # Funktionstest
 
-Ich habe mir ein Testgerät gebaut, um die LEDs unabhängig vom CaravanPi testen zu können. Mehr dazu im entsprechenden Kapitel
+Ich habe mir ein [Testgerät](Test-Raspberry-Pi-bauen) gebaut, um die LEDs unabhängig vom CaravanPi testen zu können. Ich habe jede einzelne LED mehrfach getestet:
+- Nach Montage der Dupont-Stecker und deren Verschweißung mit Schrumpfschlauch
+- Nach Verschmelzung der vier Adern zu einem Strang mit einem größeren Schrumpfschlauch
+- Nach Einbau der LED in die LED Fassung
+
+Ich kann nur dazu raten, die Einzeltests durchzuführen. Mit den Testgerät und der App RaspiController ist das schnell und zuverlässig erleidigt. Uns es lohnt sich. Bei einem macht euch sofort auf die Fehlersuche. Ich bin einem Fehler erst später nachgegangen und hatte dann noch Folgefehler zu korrigieren.
