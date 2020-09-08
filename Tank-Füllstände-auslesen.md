@@ -28,9 +28,9 @@ Die Widerstandswerte sind die errechneten Werte. Da ein 8,7 kOhm Wiederstand sch
 
 Die kleine Platine sieht so aus.
 
-![CaravanPi - ULN2003](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Platine1.png)
+![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Platine1.png)
 
-![CaravanPi - ULN2003](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Platine2.png)
+![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Platine2.png)
 
 # Fäkalientank anzapfen
 Erforschen der Reed Kontakte und des Magnetschwimmers .... muss noch erfolgen ....
