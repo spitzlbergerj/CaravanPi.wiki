@@ -1,4 +1,4 @@
-Als nächstes Laden wir die aktuelle Version der Skripte und Daten von CaravanPi auf den Raspberry Pi. Ab jetzt werden Stück für Stück Funktionalitäten in Betrieb genommen. In der Regel sind die dazu notwendigen Skripte und Daten im CaravanPi Verzeichnis enthalten.
+Als nächstes laden wir die aktuelle Version der Skripte und Daten von CaravanPi auf den Raspberry Pi. Ab jetzt werden Stück für Stück Funktionalitäten in Betrieb genommen. In der Regel sind die dazu notwendigen Skripte und Daten im CaravanPi Verzeichnis enthalten. Wenn Sie sichergehen wollen, dass Sie zu früheren Arbeitsschritten zurückkehren können, ohne ganz von vorne zu starten, so erstellen Sie zwischendurch Kopien der SD-Karte im Raspberry Pi.
 
 # Klonen von github CaravanPi auf den Raspberry
 Um alle Skripte von CaravanPi auf Ihrem Raspberry Pi zu installieren/kopieren, nutzen Sie ein Terminal oder eine SSH Session.
