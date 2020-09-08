@@ -78,17 +78,17 @@ mm-out.log
 ```
 In mm-out.log finden Sie Ausgaben (Print-Befehle) der node-helper. In der Datei mm-error.log werden eventuelle Fehler in den node-helpern gelistet. Um aktuellen Fehlern auf die Spur zu kommen, empfiehlt es sich die beiden Dateien zunächst zu löschen und dann den MagicMirror neu zu starten:
 
-´´´
+```
 rm *.log
 pm2 restart mm
-´´´
+```
 
 Die Error-Log-Datei lassen Sie sich dann mit 
-´´´
+```
 more mm-error.log
-´´´
+```
 anzeigen. Um fortlaufende Updates dieser Datei zu sehen, führen Sie folgendes Kommando aus
-´´´
+```
 tail -f mm-error.log
-´´´
+```
 Im besten Fall ist diese Datei leer. Dann funktioniert der MagicMirror aus Sicht der node-helper fehlerfrei.
