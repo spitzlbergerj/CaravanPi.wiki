@@ -10,6 +10,7 @@ Folgende Testmöglichkeiten sehe ich als sinnvoll an
 - LED - Test
 - 1-Wire Test für die Temperaturfühler im Kühlschrank
 - I2C Test für lange Kabel (Klimasensoren)
+- Montageort für einen PIR- oder Radar-Sensor als Bewegungsmelder zumm Steuern des Bildschirms
 
 Womöglich wäre auch noch das Prüfen der Wägezelle sinnvoll, das wird jedoch aufwändiger, warum ich es zunächst mal weggelassen habe.
 
@@ -41,8 +42,6 @@ Dies erläutere ich nur in Stichworten. Die Einzelheiten stehen ja in den Kapite
 # Zusammenbau
 Bitte setzen Sie das Breakout Board unbedingt vor dem Verlöten einmal auf den Raspberry Pi auf, damit Sie sehen, wo es welche Raumbeschränkungen gibt. Ich habe das leider versäumt und eine Komponente zu nahe an die LAN-Buchsen gelötet.
 
-
-
 # Bedienung über die App RaspController
 Um die Tests durchzuführen eignet sich die [Android App RaspController](https://play.google.com/store/apps/details?id=it.Ettore.raspcontroller&hl=de) hervorragend.
 
@@ -68,7 +67,12 @@ Eine Reihe von Befehlen werden wir zum Testen immer wieder benötigen, daher ric
 ## Werteabfrage über vorhandene Widgets
 Wenn 1-Wire eingerichtet ist, sollte der Temperatursensor auch über das vorhandene Widgetr "DS18B20" abfragbar sein.
 
-
+## Bewegungsmelder
+- Anschließen des PIR/Radar-Sensors an 3.3V und GND
+- Anschließen des Datenausgangs des Sensosrs am Pin 27
+- Anschließen einer LED am Pin 21
+- Starten des Testprogrammsam RaspController SSH Fenster
+  ```python3 ~/CaravanPi/pir/pirtestgeraet.py```
 
 
 
