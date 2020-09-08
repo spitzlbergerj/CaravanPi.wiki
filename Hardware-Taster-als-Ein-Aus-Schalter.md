@@ -24,10 +24,10 @@ Nach einem Reboot sollten Sie über den neu eingefügten Taster den Raspberry Pi
 Drücken Sie kurz (< drei Sekunden) auf den Taster. Der Raspberry sollte einen Reboot ausführen
 
 ## Herunterfahren
-Drücken Sie lange 8> drei Sekunden) auf den Taster. Der Raspberry sollte einen shutdown durchführen
+Drücken Sie lange (> drei Sekunden) auf den Taster. Der Raspberry sollte einen shutdown durchführen
 
 ## neu starten
-Ohne die Stromzufuhr zu unterbrechen drücken Sie nach einem Shutdown über den Taster wieder kurz auf den Taster. Der Raspberry sollte dadurch starten.
+Ohne die Stromzufuhr zu unterbrechen, drücken Sie nach einem Shutdown über den Taster wieder kurz auf den Taster. Der Raspberry sollte dadurch starten.
 
 # Quellen
 Siehe hierzu auch https://www.heise.de/select/ct/2017/25/1512425684709349#titel_1512425684709349_3
