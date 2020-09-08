@@ -10,7 +10,7 @@ Folgende Testmöglichkeiten sehe ich als sinnvoll an
 - LED - Test
 - 1-Wire Test für die Temperaturfühler im Kühlschrank
 - I2C Test für lange Kabel (Klimasensoren)
-- Montageort für einen PIR- oder Radar-Sensor als Bewegungsmelder zumm Steuern des Bildschirms
+- Montageort für einen PIR- oder Radar-Sensor als Bewegungsmelder zum Steuern des Bildschirms finden, testen
 
 Womöglich wäre auch noch das Prüfen der Wägezelle sinnvoll, das wird jedoch aufwändiger, warum ich es zunächst mal weggelassen habe.
 
