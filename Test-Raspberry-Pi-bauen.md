@@ -72,7 +72,7 @@ Wenn 1-Wire eingerichtet ist, sollte der Temperatursensor auch über das vorhand
 - Anschließen des Datenausgangs des Sensosrs am Pin 27
 - Anschließen einer LED am Pin 21
 - Starten des Testprogrammsam RaspController SSH Fenster
-  ```python3 ~/CaravanPi/pir/pirtestgeraet.py```
+  ```python3 ~/CaravanPi/pir/pir-testgeraet.py```
 
 
 
