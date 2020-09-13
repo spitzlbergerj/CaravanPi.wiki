@@ -15,7 +15,8 @@ Alle Kabel habe ich am späteren Einbauort des CaravanPi über den Bodendurchlas
 
 Lediglich die beiden Kabel mit dem verlängerten I2C Bus habe ich direkt zum CaravanPi und dem dortigen Horter & Kalb Baustein geführt.
 
-
+![CaravanPi - zentrale LSA Leisten](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LSA-Leiste1.jpg)
+![CaravanPi - zentrale LSA Leisten](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LSA-Leiste2.jpg)
 
 # Verteilerdosen mit LSA Leisten
 Die beiden LEDs am Heck sowie die beiden LEDs am Bug habe ich über Verteilerdosen zusammengeführt. Jede LED benötigt nur vier Adern der vorhandenen 8 Adern. Zwei LEDs nutzen also ein Cat 7 Kabel voll aus. Zum Verklemmen nutzte ich LSA-Leisten in wasserdichten Verteilerdosen
