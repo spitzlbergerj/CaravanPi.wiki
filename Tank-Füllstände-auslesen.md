@@ -28,15 +28,17 @@ siehe hierzu auch
 
 # Frischwassertank Sensor anzapfen
 
-**ACHTUNG: Noch in der Entwicklung - daher häufige Änderungen - optimale Lösung noch nicht gefunden**
+```diff
+- ACHTUNG: Noch in der Entwicklung - daher häufige Änderungen - optimale Lösung noch nicht gefunden
+```
 
-Der "Sensor" im Frischwassertank, also die Sonde mit bei mir 2 gleichlangen und weiteren drei unterschiedlich langen Metallstäben, wird über die 12 V Anlage des Caravan versorgt und auf der Caravan-eigenen Anzeige dargestellt. Bei mir ist die Anzeige nicht ständig aktiv, sondern wird über einen Taster aktiviert. Erst dann wird an der Sonde im Tank Spannung angelegt. 
+Der "Sensor" im Frischwassertank, also die Sonde (Schaudt) mit bei mir 2 gleichlangen und weiteren drei unterschiedlich langen Metallstäben, wird über die 12 V Anlage des Caravan versorgt und auf der Caravan-eigenen Anzeige (Schaudt LT 415) dargestellt. Bei mir ist die Anzeige nicht ständig aktiv, sondern wird über einen Taster aktiviert. Erst dann wird im Tank an den Speisestab eine Spannung von ca. 4,3 V angelegt. 
 
-Da wird den Füllstand vom Raspberry aus abfragen wollen, müssen zwei Dinge geregelt werden:
-- Die Sonde ist 12 V versorgt, die GPIOs am Raspberry sind mit 3.3 V für high zu versorgen
-- Die Sonde ist nur dann unter Spannung, wenn der Taster gedrückt wird. Wir benötigen während der Messung also 12V an der Sonde, die wir selbst steuern oder die immer anliegt.
+Da wir den Füllstand vom Raspberry aus abfragen wollen, müssen zwei Dinge geregelt werden:
+- Die Sonde ist 4,3 V versorgt, die GPIOs am Raspberry sind mit 3.3 V für high zu versorgen
+- Die Sonde ist nur dann unter Spannung, wenn der Taster gedrückt wird. Wir benötigen während der Messung also ca.5 V an der Sonde, die wir selbst steuern oder die immer anliegt. Letzteres wollen wir wegen der dann stattfindenden Elektrolyse natürlich vermeiden.
 
-Die Entkoppelung des Raspberry von den 12 V erledigen wir über den Chip ULN2003. Die Spannungsdifferenz bauen wir über einen Spannungsteiler aus Widerständen ab.
+Die Entkoppelung des Raspberry von den Füllstandssensoren und der 12 V Zuleitung zur Pumpe erledigen wir über den Chip ULN2003. Die Spannungsdifferenz bei der Pumpe bauen wir über einen Spannungsteiler aus Widerständen ab. Die GPIO Ports dxer Füllstandssensoren schützen wir ebenfalls über Widerstände.
 
 ![CaravanPi - ULN2003](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Schaltplan.png)
 
@@ -47,6 +49,9 @@ Die kleine Platine sieht so aus.
 ![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Platine2.jpg)
 
 ![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Platine1.jpg)
+
+
+
 
 # Fäkalientank anzapfen
 Erforschen der Reed Kontakte und des Magnetschwimmers .... muss noch erfolgen ....
