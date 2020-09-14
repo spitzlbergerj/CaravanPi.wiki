@@ -2,7 +2,20 @@ In einem Caravan gibt es in der Regel zwei Tanks, den Frischwassertank und den F
 
 Im Frischwassertank ist der übliche Füllstandssensor mit den unterschiedlich langen Metallstäben verbaut. Im Fäkalientank gibt es einen Schwimmer mit Magneten, der über REED-Kontakte ausgelesen wird. Den Frischwassersensor habe ich über einen ULN2003 Chip "angezapft" und ausgelesen. Für den Fakalientank habe ich eigene Reed-Kontakte verbaut und lese diese aus.
 
-Die Signale von den Füllstandssensoren lege ich auf die noch freien GPIO Kontakte der beiden MCP23017 GPIO Expander.
+Da bei mir die Toilette über den Frischwassertank das Spülwasser erhält, kann für das Ablesen der beiden Tanks die gleiche Logik angewandt werden. Der Logik liegt zugrunde, dass sich der Wasserstand nur ändert, wenn die Pumpe läuft. Damit kann also das Anlaufen der Pumpe als Startsignal für eine Messung genommen werden. Natürlich sollte auch zum Start des CartavanPi eine Messung erfolgen.
+
+Ablauf:
+- Pumpe läuft an
+- Nach dem letzten Anlaufen der Pumpe abwarten, bis sich alles beruhigt hat (ca. 5 Minuten)
+- Messung starten
+- Werte anzeigen
+- Warten bis zum nächsten Start der Pumpe
+
+Die Signale von den Füllstandssensoren lege ich auf die noch freien GPIO Kontakte der beiden MCP23017 GPIO Expander. Die Füllstandssonden werden für die Messung über das Originaltableau mit einer Speisespannung von ca. 4,3 V gespeist. Damit die GPIO Ports nicht beschädigt werden, müssen entsprechende Widerstände vor die Ports geschaltet werden.
+
+Die Pumpe wird über 12 V angesteuert. Die Zuleitung der Pume lege ich über einen Spannungsteiler ebenfalls auf einen GPIO Port. Das Anheben der Spannung beim Einschalten der Pumpe möchte ich über einen Interrupt abfangen. Die MCP23017 sind in der Lage Interrupts (Interrupt-on-Change) zu erzeugen/verarbeiten. Allerdings ist dazu von jedem MCP23017 ein bzw. zwei Verbindungen (Pins INTA und INTB; falls gemirrored nur eine Leitung)zu Raspberry GPIO Ports notwendig. Da ich nur einen Input-Interrupt benötige, spare ich mir die Interruptbehandlung am MCP23017 und lege die Pumpe auf eine noch freien GPIO Port des Raspberry.
+
+Das Auslesen der Input Pins am MCP23017 erledige ich über die Adafruit Bibliothek für den MCP23017.
 
 # Adafruit Bibliothek für MCP23017 installieren
 Adafruit bietet einen Bibliothek zum Auslesen des MCP23017 an. Um diese zu installieren führen wir nachfolgendes Kommando aus:
@@ -14,6 +27,9 @@ siehe hierzu auch
 - https://learn.adafruit.com/mcp230xx-gpio-expander-on-the-raspberry-pi/using-the-library
 
 # Frischwassertank Sensor anzapfen
+
+**ACHTUNG: Noch in der Entwicklung - daher häufige Änderungen - optimale Lösung noch nicht gefunden**
+
 Der "Sensor" im Frischwassertank, also die Sonde mit bei mir 2 gleichlangen und weiteren drei unterschiedlich langen Metallstäben, wird über die 12 V Anlage des Caravan versorgt und auf der Caravan-eigenen Anzeige dargestellt. Bei mir ist die Anzeige nicht ständig aktiv, sondern wird über einen Taster aktiviert. Erst dann wird an der Sonde im Tank Spannung angelegt. 
 
 Da wird den Füllstand vom Raspberry aus abfragen wollen, müssen zwei Dinge geregelt werden:
