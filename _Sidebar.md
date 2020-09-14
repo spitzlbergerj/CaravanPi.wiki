@@ -41,7 +41,7 @@ XX = in Bearbeitung
     * [**Verkabeln am Caravan**](Verkabeln-am-Caravan)
     * [**XX Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
     * [**LEDs am Caravan anbringen**](LEDs-am-Caravan-anbringen)
-    * [**XX Temperaturfühler im Kühlschrank anbringen**](Temperaturfühler-im-Kühlschrank-anbringen)
+    * [**Temperaturfühler im Kühlschrank anbringen**](Temperaturfühler-im-Kühlschrank-anbringen)
     * [**XX Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
     * [**Stromversorgung Raspberry Pi**](StromPi-einsetzen)
 * Kalibrieren und Inbetriebnehmen
