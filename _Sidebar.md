@@ -42,7 +42,7 @@ XX = in Bearbeitung
     * [**XX Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
     * [**LEDs am Caravan anbringen**](LEDs-am-Caravan-anbringen)
     * [**Temperaturfühler im Kühlschrank anbringen**](Temperaturfühler-im-Kühlschrank-anbringen)
-    * [**XX Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
+    * [**Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
     * [**Stromversorgung Raspberry Pi**](StromPi-einsetzen)
 * Kalibrieren und Inbetriebnehmen
     * [**XX Gasflaschenwaage in Betrieb nehmen**](Gasflaschen-Waage-in-Betrieb-nehmen)
