@@ -8,9 +8,9 @@ Unser Dometic Kühlschrank hat ein separates Getränkefach, das normale Kühlfac
 
 Um die Sensoren zu montieren, habe ich die Seitenwand zwischen Kühlschrank und Kleiderschrank ausgehend vom Kühlschrank durchbohrt. Dazu ist ein langer 6 mm Bohrer mit einer Länge von mindestens 9 cm notwendig. 
 
-Die Sensoren habe ich in die bei uns nicht benötigten Schienen für weitere Einlegeböden montiert und mit Heißkleber eingeklebt.
+Die Sensoren habe ich in die bei uns nicht benötigten Schienen für weitere Einlegeböden montiert und mit Heißkleber eingeklebt. Aus der Kühlschublade habe ich im hinteren linken Eck nach schräg oben in den Kleiderschrank gebohrt. 
 
-***Achtung: Da der Heißkleber sehr heiß wird, kann der Temperatursensor beschädigt werden. Daher nur kleine Klebepunkte anbringen. ***
+**_Achtung: Da der Heißkleber sehr heiß wird, kann der Temperatursensor beschädigt werden. Daher nur kleine Klebepunkte anbringen. _**
 
 ## Anschluss der Sensoren 
 
