@@ -35,6 +35,10 @@ XX = in Bearbeitung
 * Raspberry stabilisieren
     * [**XX Dateigrößen kontrollieren**](Dateigrößen-beschränken)
     * [**XX Datensicherung**](Datensicherung)
+* Platine entwerfen
+    * [**Vorüberlegungen**](Vorüberlegungen-zur-Platine)
+    * [**XX Design**](Platinen-Design)
+    * [**XX Platine anfertigen (lassen)**](Platine-anfertigen-lassen)
 * Einbau im Caravan
     * [**Stromversorgung Grundsätzliches**](Grundsätzliches-zur-Stromversorgung)
     * [**Testgerät bauen**](Test-Raspberry-Pi-bauen)
