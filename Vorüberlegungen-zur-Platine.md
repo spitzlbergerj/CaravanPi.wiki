@@ -6,6 +6,9 @@ Geholfen hat auch, dass ich mir im zweiten Anlauf genauer überlegte, welche Eig
 
 # Anforderungen an die Platine
 
+- die Platine muss einfach an den Raspberry Pi anschlossen werden können
+   - der 40-polige Wannenstecker ist so zu positionieren, dass ein Standard-Flachbandkabel genutzt werden kann
+   - das Flachbandkabel soll nicht verdreht werden müssen
 - die Platine soll **zukünftige Erweiterungen** ermöglichen
    - daher werden auch alle noch freien GPIO Ports und MCP23017 Ports auf Klemmstellen geführt
    - auf der Platine oder am Raspberry Pi ist eine Möglichkeit zu schaffen, dass die GPIO Ports auf eine weitere Platine geschliffen werden können  
