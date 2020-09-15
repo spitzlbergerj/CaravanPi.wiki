@@ -17,7 +17,7 @@ Geholfen hat auch, dass ich mir im zweiten Anlauf genauer überlegte, welche Eig
 - die Platine soll einen steckbaren **Anschluss für den Deckel** haben
    - der Deckel kann so abgenommen werden; für Verkabelung wichtig
    - Deckeldesign unabhängig von der Platine
-- Kabelanschlüsse sollen kompakt und einfach und sicher handhabbar sein
+- **Kabelanschlüsse** sollen kompakt und einfach und sicher handhabbar sein
    - Schraubanschlüsse benötigen viel Platz, in der Regel ist nur jeder zweite Lötpunkt nutzbar
    - Klemmanschlüsse sind kompakter 
    - Klemmanschlüsse sind sicherer, weil das "Abdrehen" des Kabels durch die Schraube vermieden wird
