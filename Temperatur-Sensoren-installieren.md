@@ -1,9 +1,18 @@
+# Temperatursensoren
+
+Ich verwende DS18B20 Sensoren, die in einem Metallgehäuse eingearbeitet sind. 
+
+![Sensor DS18B20](https://upload.wikimedia.org/wikipedia/commons/2/24/Sensor_DS18B20.jpg)
+
+Diese lassen sich gut positionieren und sind für den Kühlschrank gut geeignet.
+
+
 ***
 _**ACHTUNG:**_<br/>
 _**Es wurden nachträglich einige Pins verändert, um sicherzustellen, dass alle Kabel zum Bedien-Panel von der "ungeraden GPIO Pin Seite" aus versorgt werden. Dies vereinfacht das Platinenlayout später erheblich. Daher sind einige Fotos nicht mehr korrekt**_
 ***
 
-# 1-Wire-Sensoren einrichten
+## 1-Wire-Schnittstelle einrichten
 Aktivieren Sie die 1-Wire-Funktionalität mit den folgenden Befehlen
 
 ```
