@@ -9,6 +9,8 @@ Um einen Taster als Ein/Aus-Schalter einzurichten, führen wir folgende Schritte
 
   ![Breadboard - Ein-Aus-Schalter](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Board-OnOffSwitch.jpg)
 
+- Einfügen eines Pull-Down Widerstands von 100kOhm von BCM17 zu GND
+
 - Installieren von pishutdown.py als Dienst mit den folgenden Befehlen
    ```
    sudo cp /home/pi/CaravanPi/pishutdown/pishutdown.py /usr/local/bin
