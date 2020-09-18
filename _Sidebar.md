@@ -2,6 +2,7 @@ Deutsche Aufbauanleitung
 XX = in Bearbeitung
 
 [**Vorwort**](Vorwort)
+[**Schaltplan**](Schaltplan)
 * Grundaufbau
     * [**Testaufbau**](Installation-(deutsch))
     * [**Raspberry Pi OS installieren und initial konfigurieren**](Raspberry-Pi-OS-installieren)
