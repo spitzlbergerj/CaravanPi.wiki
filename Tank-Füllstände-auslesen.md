@@ -54,7 +54,14 @@ Die kleine Platine sieht so aus.
 
 
 # Fäkalientank anzapfen
-Erforschen der Reed Kontakte und des Magnetschwimmers .... muss noch erfolgen ....
+Der Dometic Fäkalientank enthält einen Schwimmer mit einem Magneten. Dieser spricht zwei Reed-Kontakte an, die im Toilettengehäuse verbaut sind. Die original Dometic Reed Kontakte sind so angeordnet, dass sich ihre Reichweite gerade nicht überlappt. Daher geht die originale Füllstandaanzeige der Toilette von einem zum anderen Füllstand nahtlos über. 
 
+Auf den beiden Fotos sieht man die verbauten Reed-Kontakte und deren Anordnung im Gehäuse und zum Fäkalientank.
 
+![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Fäkalientank-1.jpg)
 
+![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Fäkalientank-2.jpg)
+
+Die Einbau Positionen der Reed-Kontakte sind leider so, dass der Mittelpunkt der Drehbewegung des Schwimmers nicht zweifelsfrei ermittelt werden kann (ist wohl Absicht :-). Daher hilft nur Try and Error bei der Ermittlung der Positionen der eigenen Reed Kontakte.
+
+Die original verbauten Reed Kontakte melden erst bei einem sehr hohen Füllgrad und dann, wenn der Tank voll ist. Ich möchte mindestens einen weiteren Wert haben. Daher versuche ich den Mittelpunkt der Drehbewegung zu ermitteln und davon abhängig einen weiteren Reed Kontakt anzubringen. Zudem werde ich an die bestehenden Halterungen eigene Reed Kontakte anbringen, so dass mindestens drei Positionen abgefragt werden können.
