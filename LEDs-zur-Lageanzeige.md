@@ -37,12 +37,12 @@ Da die MCP23017 Chips am gleichen I2C Bus hängen wie z.B. die Klimasensoren BME
 # Vorwiderstände
 Die Vorwiderstände müssen auf die Betriebsspannung und die LEDs abgestimmt sein. Am besten nutzt man dazu einen [Vorwiderstandsrechner](https://www.elektronik-kompendium.de/sites/bau/1109111.htm)
 
-Für meine LEDs sind folgende Werte einzugeben
-Farbe | LED-Durchlassspannung V(F) typisch| Betriebsspannung | Betriebsstrom | sich ergebender Vorwiderstand
+Für meine LEDs sind nachfolgende Werte einzugeben. Die sich ergebenden Widerstände für einen 3.3V bzw. einen 5V Betrieb sind ebenfalls angegeben. ich betreibe die LEDs über die MCP23017 mit 5V.
+Farbe | LED-Durchlassspannung V(F) typisch| Betriebsstrom | Betriebsspannung | sich ergebender Vorwiderstand für 3.3V | Betriebsspannung | sich ergebender Vorwiderstand für 5V
 ----|----|----|----|----
-rot | 2.05 V | 3.3 V | 20 mA | 68 Ω
-blau | 3.6 V | 3.3 V | 20 mA | 1 Ω
-grün | 3.6 V | 3.3 V | 20 mA | 1 Ω
+rot | 2.05 V | 20 mA | 3.3 V |  68 Ω | 5 V |  150 Ω
+blau | 3.6 V | 20 mA | 3.3 V |  1 Ω | 5 V |  82 Ω
+grün | 3.6 V | 20 mA | 3.3 V |  1 Ω | 5 V |  82 Ω
 
 
 
