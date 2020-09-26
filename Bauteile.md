@@ -44,6 +44,7 @@ Achtung: Links öffnen im selben Tab - bitte nutzen Sie CTRL+Klick bzw. CMD+Klic
 
 # LEDs zur Lagebestimmung
 [RGB-LED bedrahtet 8000 mcd - LL 5-8000RGB](https://www.reichelt.de/rgb-led-5-mm-bedrahtet-4-pin-rt-gn-bl-8000-mcd-25--led-ll-5-8000rgb-p156358.html?CCOUNTRY=445&LANGUAGE=de&nbc=1&&r=1)  
+[LED Fassung Metall chrom](https://www.reichelt.de/led-halter-fuer-5-mm-leds-chrom-men-rtm5030-p232295.html?&nbc=1)  
   
 # Frischwassertank Füllhöhe
 [ULN2003](https://smile.amazon.de/gp/product/B00VZZ67N8/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1)  
