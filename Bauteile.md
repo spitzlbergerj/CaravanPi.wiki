@@ -30,6 +30,9 @@ Achtung: Links öffnen im selben Tab - bitte nutzen Sie CTRL+Klick bzw. CMD+Klic
   
 [Winkel USB](https://smile.amazon.de/gp/product/B01FCS1M9M/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)  
 
+# Gasflaschenwaage
+[Wägezelle](https://www.bosche.eu/waagenkomponenten/waegezellen/plattform-waegezellen/plattform-waegezellen-h30a)  
+
 # MagicMirror
 [Bildschirm](https://smile.amazon.de/gp/product/B07JHFT63N/ref=ppx_yo_dt_b_asin_title_o04_s01?ie=UTF8&psc=1)  
 [Schwenkarm](https://smile.amazon.de/gp/product/B07QKFS8QQ/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)  
