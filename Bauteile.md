@@ -43,7 +43,8 @@ Achtung: Links öffnen im selben Tab - bitte nutzen Sie CTRL+Klick bzw. CMD+Klic
 [Taster](https://smile.amazon.de/gp/product/B075YN3BY5/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1)  
 
 # LEDs zur Lagebestimmung
-
+[RGB-LED bedrahtet 8000 mcd - LL 5-8000RGB](https://www.reichelt.de/rgb-led-5-mm-bedrahtet-4-pin-rt-gn-bl-8000-mcd-25--led-ll-5-8000rgb-p156358.html?CCOUNTRY=445&LANGUAGE=de&nbc=1&&r=1)  
+  
 # Frischwassertank Füllhöhe
 [ULN2003](https://smile.amazon.de/gp/product/B00VZZ67N8/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1)  
 [Relais](https://smile.amazon.de/gp/product/B07V1X2RSP/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)  
