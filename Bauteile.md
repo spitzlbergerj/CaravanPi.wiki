@@ -1,16 +1,18 @@
 # Vorbemerkung
 Ich liste hier alle Bauteile auf, die ich für den Bau des CaravanPi sowie den Einbau in unserem Wohnwagen verwendet habe. Natürlich können Sie die Bauteile auch anderweitig beschaffen bzw. ähnliche verwenden. Dies ist also keine Kaufempfehlung, keine Empfehlung für einen Online-Shop oder dergleichen, sondern soll lediglich das Finden der richtigen Bauteile erleichtern.
 
+Achtung: Links öffnen im selben Tab - bitte nutzen Sie CTRL+Klick bzw. CMD+Klick
+
 # CaravanPi
 
-[Raspberry Pi 3 Model B+](https://smile.amazon.de/gp/product/B07BFH96M3/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1){:target="_blank" rel="noopener"}
+[Raspberry Pi 3 Model B+](https://smile.amazon.de/gp/product/B07BFH96M3/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1)
 
-[3-Achsen Sensor](https://smile.amazon.de/gp/product/B01BT4N9BC/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1){:target="_blank" rel="noopener"}
-[MCP23017 I2C Expander](https://smile.amazon.de/gp/product/B07912CGKX/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1){:target="_blank" rel="noopener"}
-[Klimasensoren](https://smile.amazon.de/gp/product/B07FS95JXT/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&th=1){:target="_blank" rel="noopener"}
-[Klima-/Luftsensor BME680](https://smile.amazon.de/gp/product/B07GQQ9ZHN/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1){:target="_blank" rel="noopener"}
-[Wägezelle](https://smile.amazon.de/gp/product/B07MY2PBY4/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1){:target="_blank" rel="noopener"}
-[Temperaturfühler](https://smile.amazon.de/gp/product/B075FYYLLV/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1){:target="_blank" rel="noopener"}
+[3-Achsen Sensor](https://smile.amazon.de/gp/product/B01BT4N9BC/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1)
+[MCP23017 I2C Expander](https://smile.amazon.de/gp/product/B07912CGKX/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+[Klimasensoren](https://smile.amazon.de/gp/product/B07FS95JXT/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&th=1)
+[Klima-/Luftsensor BME680](https://smile.amazon.de/gp/product/B07GQQ9ZHN/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)
+[Wägezelle](https://smile.amazon.de/gp/product/B07MY2PBY4/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+[Temperaturfühler](https://smile.amazon.de/gp/product/B075FYYLLV/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)
 
 [Buzzer](https://smile.amazon.de/gp/product/B089QJKJXW/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1)
 [Bewegungsmelder](https://smile.amazon.de/gp/product/B075QCPNBP/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1)
