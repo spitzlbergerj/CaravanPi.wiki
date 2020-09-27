@@ -19,7 +19,8 @@ auf der Website des Herstellers sind hierzu gut Anleitungen. Bitte diese befolge
 ### serielle Kommunikation installieren und aktiveren
 Zunächst folgende Pakete installieren
 ```
-sudo apt-get install screen
+sudo apt-get update
+sudo apt-get install python-serial python3-serial
 ```
 Blueetooth-Schnittstelle über die config.txt deaktivieren
 ```
@@ -30,6 +31,8 @@ Fügen Sie die folgende Zeilen an das Ende der Datei an:
 ```
 # Deaktivieren Bluetooth für StromPi
 dtoverlay=pi3-miniuart-bt
+enable_uart=1
+core_freq=250
 ```
 
 Aktiveren Sie die serielle Schnittstelle und deaktivieren Sie die serielle Konsole
@@ -43,6 +46,14 @@ The serial login shell is disabled                       │
 The serial interface is enabled
 ```
 Anschließend rebooten Sie den Raspberry Pi.
+
+Dann geben Sie folgende Kommandos ein
+```
+sudo apt-get update
+sudo apt-get install minicom
+sudo minicom -D /dev/serial0 -b 38400
+```
+ 
 
 
 
