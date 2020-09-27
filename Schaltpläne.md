@@ -4,5 +4,12 @@ Achtung - Entwicklung weitgehend abgeschlossen. Die Pläne können sich aber den
 ## Gesamt-Schaltplan
 ![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Gesamt-Schaltplan.png)
 
-## Schaltplan Frischwasser Füllstandsabfrage
+## Schaltplan Frischwassertank Füllstandsabfrage
 ![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Schaltplan.png)
+
+## Schaltplan Fäkalientank Füllstandsabfrage
+![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Fäkalientank-Schaltplan.png)
+
+# Fritzing Pläne
+
+siehe images/doku/*fzz
