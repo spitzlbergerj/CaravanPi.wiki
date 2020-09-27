@@ -39,13 +39,13 @@ XX = in Bearbeitung
     * [**XX Datensicherung**](Datensicherung)
 * Platine entwerfen
     * [**Vorüberlegungen**](Vorüberlegungen-zur-Platine)
-    * [**XX Design**](Platinen-Design)
+    * [**Design**](Platinen-Design)
     * [**XX Platine anfertigen (lassen)**](Platine-anfertigen-lassen)
 * Einbau im Caravan
     * [**Stromversorgung Grundsätzliches**](Grundsätzliches-zur-Stromversorgung)
     * [**Testgerät bauen**](Test-Raspberry-Pi-bauen)
     * [**Verkabeln am Caravan**](Verkabeln-am-Caravan)
-    * [**XX Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
+    * [**Gasflaschen-Waage bauen**](Gasflaschen-Waage-bauen)
     * [**LEDs am Caravan anbringen**](LEDs-am-Caravan-anbringen)
     * [**Temperaturfühler im Kühlschrank anbringen**](Temperaturfühler-im-Kühlschrank-anbringen)
     * [**Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
