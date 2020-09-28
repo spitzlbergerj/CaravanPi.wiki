@@ -61,12 +61,12 @@ sudo minicom -D /dev/serial0 -b 38400
 ![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/strompi3-pinout-700x600.png)
 
 Die anschließend beschriebenen Jumper sind auf diesem Bild blau umrandet.  
-## Jumper „Reset"
+## Jumper „Reset“
 - stammt vom Design des StromPi2 
 - in neuer Revision für den PowerOn Button genutzt
 - Ohne PowerOn Button keine Funktion und Setting nicht relevant
 
-## Jumper Auto
+## Jumper „Auto“
 - genutzt für die Energiesparfunktion der Wide Versorgung am Version 1.72 
 - Jumper auf "On"
   - Spannungswandler der Wide Versorgung dauerhaft eingeschaltet
@@ -74,7 +74,10 @@ Die anschließend beschriebenen Jumper sind auf diesem Bild blau umrandet.
   - Spannungswandler der Wide Versorgung eingeschaltet, wenn eine Versorgungsunterbrechung auf der mUSB Versorgung festgestellt wird
   - System wird mit der gespeicherten Energie aus den Kondensatoren versorgt
 
-## Jumper „CAP“
+## Jumper „Flash“ 
+- siehe Dokumentation
+
+## Jumper „CAP“ = "Umschalter Kondensator-Pufferung"
 - bindet die Pufferkondensatoren in die Versorgung ein. 
 - immer auf „ON“ stecken
 - Nur in speziellen Anwendungsfällen ist es erforderlich diesen auf „OFF“ zu stecken
