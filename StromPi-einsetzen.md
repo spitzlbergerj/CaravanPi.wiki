@@ -86,7 +86,7 @@ python3 ~/StromPi3_Status.py
 ```
 
 
-# meine Installation und Konfiguration
+# meine Installationsschritte
 
 ### serielle Kommunikation installieren und aktiveren
 Zunächst folgende Pakete installieren
