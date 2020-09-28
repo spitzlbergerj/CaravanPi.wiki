@@ -12,15 +12,78 @@ Der StromPi verwendet laut Hersteller lediglich folgende Ressourcen des Raspberr
 Die beiden Pins werden zur Kommunikation mit dem StromPi verwendet. Da der CaravanPi diese beiden Pins nicht verwendet, kommen sich CaravanPi und StromPi nicht in die Quere.
 
 # Installation StromPi
-auf der Website des Herstellers sind hierzu gut Anleitungen. Bitte diese befolgen, da neuere Versionen des StromPi ggf. andere Installationen benötigen. Unten finden Sie meine Methode der Installation
+auf der Website des Herstellers sind hierzu gute Anleitungen. Bitte diese befolgen, da neuere Versionen des StromPi ggf. andere Installationen benötigen. Unten auf dieser Seite finden sich [meine Schritte der Installation](#meine-installation-und-konfiguration).
 
-# Konfigurieren
+# Download der Skripte für den StromPi
+Auf der [Download Website](https://strompi.joy-it.net/downloads/) des Herstellers findet sich ein Link zum Download der Skripte. Für den CaravanPi benötigen wir folgende Skripte:
+- strompi_config_gui.py
+- strompi_config.py
+- StromPi3_Status.py
+- RTCSerial.py
+Diese Skripte finden sich in den unterschiedlichen Verzeichnissen des Download-Pakets
 
-export DISPLAY=:0.0; python3 ~/StromPi3/configGUI/strompi_config_gui.py
+Diese Skripte kopieren wir auf den CaravanPi in ein neues Verzeichnis
+```
+mkdir ~/StromPi3
+```
+In dieses Verzeichnis kopieren Sie die oben genannten Skripte.
 
+# Konfigurieren des StromPi3
 
+## Konfigurieren über den Monitor sowie Tastatur und Mouse
+Da wir am Raspberry eine Monitor haben, müssen wir uns mit den Remote Möglichkeiten zum Starten der GUI, die in der Dokumentation ausführlich beschrieben sind, nicht befassen. Schließen Sie am Raspberry Pi noch eine Tastaur und Mouse an. Danach starten Sie
+```
+export DISPLAY=:0.0; python3 ~/StromPi3/strompi_config_gui.py
+```
 
+## Konfigurieren über SSH und Kommandozeilen Skript
+Falls Sie die Konfiguration ohne Oberfläche vornehmen wollen, starten Sie in SSH Fenster
+```
+python3 ~/StromPi3/strompi_config.py
+```
 
+### meine Konfiguration
+Ich habe den StromPi wie folgt konfiguriert:
+```
+---------------------------------
+StromPi-Status:
+---------------------------------
+StromPi-Output: mUSB
+StromPi-Mode: Wide -> mUSB -> Battery
+Raspberry Pi Shutdown: Disabled
+  Shutdown-Timer: 10 seconds
+Powerfail Warning: Disabled
+Serial-Less Mode: Disabled
+Power Save Mode: Disabled
+PowerOn-Button: Disabled
+  PowerOn-Button-Timer: 30 seconds
+Battery-Level Shutdown: 10%
+Powerfail-Counter: 2
+PowerOff Mode: Disabled
+---------------------------------
+Alarm-Configuration:
+---------------------------------
+WakeUp-Alarm: Disabled
+ Alarm-Mode: Time-Alarm
+ Alarm-Time: 00:00
+ Alarm-Date: 01.11
+ WakeUp-Alarm: Monday
+ Weekend Wakeup: Disabled
+ Minute Wakeup Timer: 30 minutes
+
+PowerOff-Alarm: Disabled
+ PowerOff-Alarm-Time: 00:00
+
+Interval-Alarm: Disabled
+ Interval-On-Time: 00 minutes
+ Interval-Off-Time: 00 minutes
+```
+
+## Statusabfrage
+Die aktuelle Konfiguration des StromPi kann über folgendes Kommando abgefragt werden:
+```
+python3 ~/StromPi3_Status.py
+```
 
 
 # meine Installation und Konfiguration
@@ -56,16 +119,8 @@ The serial interface is enabled
 ```
 Anschließend rebooten Sie den Raspberry Pi.
 
-Dann geben Sie folgende Kommandos ein
-```
-sudo apt-get update
-sudo apt-get install minicom
-sudo minicom -D /dev/serial0 -b 38400
-```
- 
 
-
-# Fehlendes in der Dokumentation
+# Weitere Infos, die sich nicht in der Dokumentation finden
 
 ![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/strompi3-pinout-700x600.png)
 
@@ -90,4 +145,9 @@ Die anschließend beschriebenen Jumper sind auf diesem Bild blau umrandet.
 - bindet die Pufferkondensatoren in die Versorgung ein. 
 - immer auf „ON“ stecken
 - Nur in speziellen Anwendungsfällen ist es erforderlich diesen auf „OFF“ zu stecken
+
+## Pins für Power over Ethernet
+Die Pins PoE des Raspberry werden auf dem StromPi lediglich durchgeschliffen. Sie sind auf dem Bild blau umrandet. Bitte die Pins nicht kurzschließen.
+
+![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/strompi3-pinout-700x600-PoE.png)
 
