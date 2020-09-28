@@ -56,4 +56,14 @@ sudo minicom -D /dev/serial0 -b 38400
  
 
 
+# Fehlendes in der Dokumentation
+## Jumper „Reset"
+- stammt vom Design des StromPi2 
+- in neuer Revision für den PowerOn Button genutzt
+- Ohne PowerOn Button keine Funktion und Setting nicht relevant
+
+
+nicht genutzt, ist es egal ob der Jumper aufgesteckt ist oder nicht.
+Der Jumper „Auto“ wird für die in Version 1.72 eingeführte Energiesparfunktion der Wide Versorgung genutzt. Ist dieser Jumper auf „ON“ gesteckt, ist der Spannungswandler der Wide Versorgung dauerhaft eingeschaltet. Wird der Jumper auf „OFF“ gesteckt und die Energiesparfunktion in der Konfiguration aktiviert, wird der Spannungswandler der Wide Versorgung eingeschaltet, wenn eine Versorgungsunterbrechung auf der mUSB Versorgung festgestellt wird. In diesem Augenblick wird das System mit der gespeicherten Energie aus den Kondensatoren versorgt.
+Der Jumper „CAP“ bindet die Pufferkondensatoren in die Versorgung ein. Dieser muss auf „ON“ gesteckt werden. Nur in speziellen Anwendungsfällen ist es erforderlich diesen auf „OFF“ zu stecken.
 
