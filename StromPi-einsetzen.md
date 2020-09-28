@@ -58,6 +58,8 @@ sudo minicom -D /dev/serial0 -b 38400
 
 # Fehlendes in der Dokumentation
 
+![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/strompi3-pinout-700x600.png)
+
 ## Jumper „Reset"
 - stammt vom Design des StromPi2 
 - in neuer Revision für den PowerOn Button genutzt
