@@ -57,6 +57,7 @@ sudo minicom -D /dev/serial0 -b 38400
 
 
 # Fehlendes in der Dokumentation
+
 ## Jumper „Reset"
 - stammt vom Design des StromPi2 
 - in neuer Revision für den PowerOn Button genutzt
