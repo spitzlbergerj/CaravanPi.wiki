@@ -32,6 +32,10 @@ Drücken Sie lange (> drei Sekunden) auf den Taster. Der Raspberry sollte einen 
 Ohne die Stromzufuhr zu unterbrechen, drücken Sie nach einem Shutdown über den Taster wieder kurz auf den Taster. Der Raspberry sollte dadurch starten.
 
 # Quellen
-Siehe hierzu auch https://www.heise.de/select/ct/2017/25/1512425684709349#titel_1512425684709349_3
+Skripte zum Starten/Stoppen: https://www.heise.de/select/ct/2017/25/1512425684709349#titel_1512425684709349_3
+Nutzung GPIO3 trotz I2C Nutzung: https://raspberrypi.stackexchange.com/a/85316 (Empfehlung Diode)
 
+Weitere ggf. Links:
+https://www.raspberrypi.org/forums/viewtopic.php?f=29&t=24682
+https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=140994
 Hilfreich ist auch diese Belegungsübersicht der GPIO-Pins: http://raspberrypi.ws/pin3
