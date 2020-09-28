@@ -38,4 +38,5 @@ Nutzung GPIO3 trotz I2C Nutzung: https://raspberrypi.stackexchange.com/a/85316 (
 Weitere ggf. Links:
 https://www.raspberrypi.org/forums/viewtopic.php?f=29&t=24682
 https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=140994
+
 Hilfreich ist auch diese Belegungsübersicht der GPIO-Pins: http://raspberrypi.ws/pin3
