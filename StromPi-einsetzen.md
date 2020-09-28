@@ -12,9 +12,18 @@ Der StromPi verwendet laut Hersteller lediglich folgende Ressourcen des Raspberr
 Die beiden Pins werden zur Kommunikation mit dem StromPi verwendet. Da der CaravanPi diese beiden Pins nicht verwendet, kommen sich CaravanPi und StromPi nicht in die Quere.
 
 # Installation StromPi
-auf der Website des Herstellers sind hierzu gut Anleitungen. Bitte diese befolgen, da neuere Versionen des StromPi ggf. andere Installationen benötigen.
+auf der Website des Herstellers sind hierzu gut Anleitungen. Bitte diese befolgen, da neuere Versionen des StromPi ggf. andere Installationen benötigen. Unten finden Sie meine Methode der Installation
 
-## meine Konfiguration
+# Konfigurieren
+
+export DISPLAY=:0.0; python3 ~/StromPi3/configGUI/strompi_config_gui.py
+
+
+
+
+
+
+# meine Installation und Konfiguration
 
 ### serielle Kommunikation installieren und aktiveren
 Zunächst folgende Pakete installieren
