@@ -23,7 +23,7 @@ Ein neuer Remote-Speicher kann über nachfolgendes Kommando eingerichtet werden
 rclone config
 ```
 
-Für mein Google Drive mache ich nachfolgende Eingaben. Bitte beachten Sie, dass Sie vor diesem Schritt auf der Google Developer Console einen Account anlegen müssen und Ihre client_id und Ihren client_secret ermitteln müssen. Da Google die Verfahrensschritte hierzu immer wieder ändert, gebe ich hier keine Anleitung. Auf der rclone Website findet sich jedoch der Hinweis wie die Schritte aktuell sind.
+Für mein Google Drive mache ich nachfolgende Eingaben. Bitte beachten Sie, dass Sie vor diesem Schritt auf der Google Developer Console einen Account anlegen müssen und Ihre client_id und Ihren client_secret ermitteln müssen. Da Google die Verfahrensschritte hierzu immer wieder ändert, gebe ich hier keine Anleitung. Auf der [rclone Website](https://rclone.org/drive/#making-your-own-client-id) findet sich jedoch der Hinweis wie die Schritte aktuell sind.
 ```
 n/s/q> n
 name> MeinGoogleDrive
@@ -48,10 +48,85 @@ rclone -v lsf MeinGoogleDrive:
 ```
 Nun sollte Ihnen Ihr Google Drive aufgelistet werden.
 
-## Backup-Skript verschieben
+Um lokale Daten auf einen externen Speicher zu synchronisieren, richten wir nun in gleicher Weise ein lokales Verzeichnis in rclone ein.
+```
+rclone config
+n/s/q> n
+name> CaravanPi
+storage> 19 <Local Disk>
+nounc> <leer lassen>
+Edit advanced config? <leer lassen>
+Remote config, Use auto config? yes this is OK
+```
+
+Da wir unser Backup Skript schließlich als root starten werden (u.a. um die Crontab des Users root sichern zu können), kopieren wir das rclone Config File noch zum User root:
+```
+sudo cp /home/pi/.config/rclone/rclone.conf /root/.config/rclone
+```
+
+## lokales Verzeichnis für die Backups anlegen
+Alle Backups speichern wir zunächst lokal und synchronisieren diese dann mit unserem Cloudspeicher. Das hat den Vorteil, dass bei intakter SD-karte ein Backup schnell zurückgespielt werden kann, ohne dass der Cloudspeicher benötigt wird.
+
+Wir legen ein Verzeichnis an:
+```
+mkdir /home/pi/Backup
+```
+
+In diesem Verzeichnis werden sich dann mehrere Generationen von Backups befinden. Wie viele Generationen Sie aufbewahren wollen und können, hängt insbesondere auch davon ab, wie groß Ihre SD-karte im CaravanPi ist.
+
+## Backup-Skript konfigurieren und testen
+Das backup-Skript muss noch an Ihre Gegeneheiten angepasst werden:
+```
+nano /home/pi/CaravanPi/backup/backup-caravanpi.sh
+```
+Ändern Sie in den ersten Zeilen die Directory-Pfade auf Ihre Pfade ab und ersetzen Sie ggf. die Bezeichnungen Ihrer rclone Drives:
+```
+# VARIABLEN - HIER EDITIEREN
+BACKUP_PFAD_LOKAL="/home/pi/Backup"
+BACKUP_PFAD_CLOUD="/Backup/Geräte/Raspberry/CaravanPi"
+BACKUP_ANZAHL="30"
+BACKUP_NAME="caravanpi-config-and-scripts"
+BACKUP_DIR=${BACKUP_NAME}-$(date +%Y%m%d-%H%M%S)
+BACKUP_RCLONE_LOKAL="CaravanPi"
+BACKUP_RCLONE_CLOUD="GoogleDriveSJJ"
+```
+Weitere Änderungen sind nicht notwendig. Bitte legen Sie Ihr lokales Backup Verzeichnis nicht als Unterverzeichnis von ~/CaravanPi an, da ansonsten das Updaten von CaravanPi über git Probleme bereiten kann.
+
+Um das Backup Skript zu testen, gehen wir wie folgt vor:
+```
+sudo /home/pi/CaravanPi/backup/backup-caravanpi.sh
+```
+
+Solange wir die maximale Anzahl der angegebenen Sicherungen noch nicht erreicht haben, wird eine Fehlermeldung erscheinen, die wir ignorieren können:
+```
+alte Sicherungen loeschen .....
+rm: fehlender Operand
+„rm --help“ liefert weitere Informationen.
+```
+
 
 ## crontab konfigurieren
+Nun können wir die Datensicherung als festen Bestandteil in die Crontab des Users root aufnehmen:
+```
+sudo crontab -e
+```
+Die Crontab sollte in etwa so aussehen:
+```
+# crontab root
+#
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+#
+# min  hour  dayofmonth  month  dayofweek(0=Sonntag)   command
+#
+# beim Neustart Skript fuer Sensor starten
+@reboot python3 /home/pi/CaravanPi/pir/pir.py 120 1
 
+# Backup Dateien starten
+@reboot sleep 300 && /home/pi/CaravanPi/backup/backup-caravanpi.sh >>/home/pi/CaravanPi/.log/backup-caravanpi.log 2>&1
+01 02 * * * /home/pi/CaravanPi/backup/backup-caravanpi.sh >>/home/pi/CaravanPi/.log/backup-caravanpi.log 2>&1
+```
+Die Datensicherung wird damit bei jedem Start des Raspberry Pi gestartet und jede Nacht um 02:01 Uhr.
 
-
-# C
+# Quellen
+https://www.bitblokes.de/rclone-rsync-fuer-die-cloud-backups-in-nextcloud-und-andere-cloud-anbieter
