@@ -36,7 +36,7 @@ XX = in Bearbeitung
     * [**Caravan ausrichten im Testaufbau**](Caravan-ausrichten-im-Testaufbau)
 * Raspberry stabilisieren
     * [**XX Dateigrößen kontrollieren**](Dateigrößen-beschränken)
-    * [**XX Datensicherung**](Datensicherung)
+    * [**Datensicherung**](Datensicherung)
 * Platine entwerfen
     * [**Vorüberlegungen**](Vorüberlegungen-zur-Platine)
     * [**Design**](Platinen-Design)
