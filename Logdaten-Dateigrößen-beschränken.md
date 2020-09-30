@@ -14,13 +14,75 @@ Dazu ändern wir die Crontab wie folgt:
 ```
 sudo crontab -e
 ```
-Wir nehmen folgende Zeilen auf
+Wir nehmen folgende Zeilen auf, falls nicht schon enthalten
 ```
-/etc/logrotate.conf
+# Logrotate starten
+@reboot sleep 300 && logrotate /etc/logrotate.conf
+00 05 * * * logrotate /etc/logrotate.conf
 ```
 
 ## Konfiguration für allgemeine Logdaten
+Nun kontrollieren wir die vorhandene /etc/logrotate.conf bzw. legen diese an:
+```
+sudo nano /etc/logrotate.conf
+```
+Die Datei sollte in etwa so aussehen:
+```
+# see "man logrotate" for details
+# rotate log files weekly
+weekly
+
+# keep 4 weeks worth of backlogs
+rotate 4
+
+# create new (empty) log files after rotating old ones
+create
+
+# use date as a suffix of the rotated file
+#dateext
+
+# uncomment this if you want your log files compressed
+#compress
+
+# packages drop log rotation information into this directory
+include /etc/logrotate.d
+
+# system-specific logs may be also be configured here.
+
+# CaravanPi
+include /home/pi/CaravanPi/logrotate/logrotate-CaravanPi.conf
+```
+
+Nun kontrollieren Sie die Konfigurationsdateien unter ```/etc/logrotate.d```. Kontrollieren Sie auch das Verzeichnis ```/var/log``` indem Sie aufrufen
+```
+sudo ls -al /var/log
+```
+In der Regel sollten alle Dateien dort mehrfach mit den Erweiterungen ```.1``` oder auch ```.2.gz``` vorhanden sein. Gibt es (große) Dateien, die noch nicht versioniert werden, so legen Sie unter ```/etc/logrotate.d``` eine entsprechende Konfigurationsdatei an. Als Muster kann z.B. ```/etc/logrotate.d/alternatives``` dienen.
+
 
 ## Konfiguration für CaravanPi
+
+Nehmen Sie, falls noch nicht geschehen, in die Datei ```/etc/logrotate.conf``` die nachfolgenden Zeilen am Ende der Datei auf:
+```
+# system-specific logs may be also be configured here.
+
+# CaravanPi
+include /home/pi/CaravanPi/logrotate/logrotate-CaravanPi.conf
+```
+
+In der Datei ```/home/pi/CaravanPi/logrotate/logrotate-CaravanPi.conf```wird festgelegt, dass 
+- alle Logdateien wöchentlich "rotiert" werden
+- vier Versionen aufbewahrt werden
+- die rotierten Logdateien eine Datumsextension bekommen
+- die rotierten Logdateien ab der zweiten Generation komprimiert werden
+
+Welche Logdateien logrotate einbezieht ist, dann wiederum im jeweiligen Directory in der Datei ```.logrotate.conf``` geregelt.
+
+Diese Verzeichnisse sind im Standard von CaravanPi vorgesehen:
+- ~/CaravanPi/.log
+- ~/CaravanPi/values
+- ~/.pm2 (für den MagicMirror)
+
+
 
 
