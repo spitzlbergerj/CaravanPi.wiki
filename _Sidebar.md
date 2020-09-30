@@ -4,6 +4,8 @@ XX = in Bearbeitung
 [**Vorwort**](Vorwort)  
 [**Schaltpläne**](Schaltpläne)  
 [**Bauteile**](Bauteile)  
+* Funktionsprinzip
+    * [**Darstellung der Lage**](Darstellung-der-Lage)
 * Grundaufbau
     * [**Testaufbau**](Installation-(deutsch))
     * [**Raspberry Pi OS installieren und initial konfigurieren**](Raspberry-Pi-OS-installieren)
