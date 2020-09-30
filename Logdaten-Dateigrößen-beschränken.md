@@ -83,6 +83,16 @@ Diese Verzeichnisse sind im Standard von CaravanPi vorgesehen:
 - ~/CaravanPi/values
 - ~/.pm2 (für den MagicMirror)
 
+Alle Konfigurationsdateien für logrotate müssen root gehören. Dies erledigen wir so
+```
+sudo chown root.root /home/pi/CaravanPi/logrotate/logrotate-CaravanPi.conf /home/pi/CaravanPi/*/.logrotate.conf /home/pi/CaravanPi/.*/.logrotate.conf
+```
 
+# Funktionstest
+
+Starten Sie logrotate einmal manuell mit dem Befehl
+```
+sudo logrotate --force /etc/logrotate.conf
+```
 
 
