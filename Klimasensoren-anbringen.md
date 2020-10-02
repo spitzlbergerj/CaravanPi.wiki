@@ -1,6 +1,6 @@
 # BME280 - Temperatur, Luftfeuchtigkeit und Luftdruck
 
-Der BME280 benötigt zur einwandfreien Funktion "freien Luftzugang". Daher kann er nicht I. Geschlossenen Gehäusen untergebracht werden. Ich habe mir daher aus dem 3D Drucker entsprechende Gehäuse drucken lassen. Auf thingiverse gibt es entsprechende Druckdaten.
+Der BME280 benötigt zur einwandfreien Funktion "freien Luftzugang". Daher kann er nicht in geschlossenen Gehäusen untergebracht werden. Ich habe mir daher aus dem 3D Drucker entsprechende Gehäuse drucken lassen. Auf thingiverse gibt es entsprechende Druckdaten.
 
 ![CaravanPi - Gehäuse BME280](
 https://cdn.thingiverse.com/renders/87/7e/7c/f6/c5/ab3233d30d8a7b498f7097f913af4c1d_preview_card.jpg) 
