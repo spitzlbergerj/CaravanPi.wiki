@@ -14,7 +14,7 @@ Mit der Software des CaravanPi ist es auch möglich, die aktuelle Position in Qu
 
 ## Mathematische Grundlagen
 
-![] (https://raw.githubusercontent.com/spitzlbergerj/CaravanPi/master/images/WindschiefeFlaeche-WinkelBerechnung.jpg)
+![CaravanPi - Geometrie](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/WindschiefeFlaeche-WinkelBerechnung.jpg)
 
 Die Berechnung der aktuellen Lage erfolgt nach folgendem Ansatz:
 Geht man eine schiefe Ebene abs_b Schritte in Richtung des Winkels α, so ergibt sich die Höhendifferenz zur Horizontalebene so:
