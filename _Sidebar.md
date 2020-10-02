@@ -5,6 +5,7 @@ XX = in Bearbeitung
 [**Schaltpläne**](Schaltpläne)  
 [**Bauteile**](Bauteile)  
 * Funktionsprinzip
+    * [**Berechnung der aktuellen Lage**](Berechnung-der-aktuellen-Lage)
     * [**Darstellung der Lage**](Darstellung-der-Lage)
 * Grundaufbau
     * [**Testaufbau**](Installation-(deutsch))
