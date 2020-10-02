@@ -25,7 +25,7 @@ Die Anzeige der Höhendifferenz erfolgt auf dem montierten Bildschirm:
 Die konkrete Ausrichtung des Wohnwagens bzw. Wohnmobils wird durch die 7 montierten LEDs unterstützt. 
 
 ### Achse (Querrichtung) in die Waagrechte bringen
-Der Wohnwagen wird zunächst durch Anheben eines der Reifen, z.B. mit einem [Hebekissen] (https://www.emukairlift.de/) oder mit Auffahrkeilen, in Querrichtung in die horizontale Lage gebracht. Natürlich kann auch der höhere Reifen "eingegraben" werden. Dazu achtet man auf die LED am Reifen, die in der Regel von dauerhaft grün über blinkend grün nach rot wechseln wird.
+Der Wohnwagen wird zunächst durch Anheben eines der Reifen, z.B. mit einem [Hebekissen](https://www.emukairlift.de/) oder mit Auffahrkeilen, in Querrichtung in die horizontale Lage gebracht. Natürlich kann auch der höhere Reifen "eingegraben" werden. Dazu achtet man auf die LED am Reifen, die in der Regel von dauerhaft grün über blinkend grün nach rot wechseln wird.
 
 ### Fahrzeug in Längsrichtung in die Waagrechte bringen
 Nun wird der Wohnwagen über das Bugrad an der Deichsel in Längsrichtung in die horizontale Lage gebracht. Die LED an der Deichsel wird dazu über dauerhaft blau/grün über blinkend blau/grün nach rot gebracht.
