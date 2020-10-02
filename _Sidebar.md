@@ -100,6 +100,4 @@ English Instructions
     * [**power supply StromPi**](Installing-the-universial-Power-Supply)
     * [**Customize Boot up Screens**](Customize-Boot-up-Screens)
 * Configuration
-    * [**Raspberry Pi**](Configuring-the-Raspberry-Pi)
-    * [**MagicMirror**](Configuring-the-MagicMirror)
     * [**CaravanPi**](Configuring-the-CaravanPi)
