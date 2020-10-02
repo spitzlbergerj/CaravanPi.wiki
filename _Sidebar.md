@@ -103,4 +103,3 @@ English Instructions
     * [**Raspberry Pi**](Configuring-the-Raspberry-Pi)
     * [**MagicMirror**](Configuring-the-MagicMirror)
     * [**CaravanPi**](Configuring-the-CaravanPi)
-* [**FAQ**](faq)
