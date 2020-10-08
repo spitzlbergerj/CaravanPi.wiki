@@ -2,7 +2,7 @@
 In einem Caravan gibt es in der Regel zwei Tanks, den Frischwassertank und den Fäkalientank der Toilette. In meinem Caravan sind für beide Tanks bereits entsprechende Füllstandsanzeigen vorhanden. Diese möchte ich jedoch ebenfalls über den CaravanPi zugreifbar haben.
 
 ## Logik der Messung über den CaravanPi
-Der Füllstand im Frischwassertank ändert sich, wenn ein Wasserhahn oder die Toilette betätigt wird (Die Toilette erhält ihr Spülwasser in meinem Caravan über den Frischwassertank). Dann nämlich läuft die Pumpe an und pumpt Wasser aus dem Tank. Die Füllhöhe reduziert sich. Dieses "Signal" möchte ich im CaravanPi verwenden, um eine Messung zu veranlassen.
+Der Füllstand im Frischwassertank ändert sich, wenn ein Wasserhahn oder die Toilette betätigt wird (Die Toilette erhält ihr Spülwasser in meinem Caravan über den Frischwassertank). Dann nämlich läuft die Pumpe an und pumpt Wasser aus dem Tank. Die Füllhöhe reduziert sich. Dieses "Signal" möchte ich im CaravanPi verwenden, um eine Messung zu veranlassen. Das gleiche Signal, also das Betätigen der Spülung, kann dann auch verwendet werden, um den Füllstand im Fäkalientank zu messen. Da nicht alle Fäkalientanks über den Frischwassertank versorgt werden, habe ich für die Messung des Füllstands im Fäkalientank zwei Python Skripte "im Angebot", ein dauernd laufendes, durch Spülung zur Messung aktiviertes und eines, das einfach regelmäßig über die crontab aktiviert wird.
 
 Und natürlich soll zum Start des CaravanPi eine Messung erfolgen.
 
@@ -53,6 +53,12 @@ Die Platine sieht bei mir so aus:
 Über git pull im Verzeichnis CaravanPi werden auch die Skripte für die Füllatandsermittliung in das Verzeichnis ~/CaravanPi/levels geladen. Über die Konfigurationswebsite werden die Literangaben zu den unterschiedlichen Füllsstandsleveln konfiguriert.
 
 
+## Funktionstest
+x  
+x  
+x  
+x  
+
 # Fäkalientank anzapfen
 Der Dometic Fäkalientank enthält einen Schwimmer mit einem Magneten. Dieser spricht zwei Reed-Kontakte an, die im Toilettengehäuse verbaut sind. Die original Dometic Reed Kontakte sind so angeordnet, dass sich ihre Reichweite gerade nicht überlappt. Daher geht die originale Füllstandaanzeige der Toilette von einem zum anderen Füllstand nahtlos über. 
 
@@ -62,6 +68,18 @@ Auf den beiden Fotos sieht man die verbauten Reed-Kontakte und deren Anordnung i
 
 ![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Fäkalientank-2.jpg)
 
-Die Einbau Positionen der Reed-Kontakte sind leider so, dass der Mittelpunkt der Drehbewegung des Schwimmers nicht zweifelsfrei ermittelt werden kann (ist wohl Absicht :-). Daher hilft nur Try and Error bei der Ermittlung der Positionen der eigenen Reed Kontakte.
+Die Einbau Positionen der Reed-Kontakte sind leider so, dass der Mittelpunkt der Drehbewegung des Schwimmers nicht zweifelsfrei ermittelt werden kann (ist wohl Absicht :-). Daher habe ich die Drehbewegung und damit den Mittelpunkt über den Tank ermittelt und mithiolfe einer Klarsichtfolie auf das Gehäuse bzw. die Aufnahme des Tanks übertragen. Bei meinem Dometic Tank ergibt sich die Bemaßung so:
 
-Die original verbauten Reed Kontakte melden erst bei einem sehr hohen Füllgrad und dann, wenn der Tank voll ist. Ich möchte mindestens einen weiteren Wert haben. Daher versuche ich den Mittelpunkt der Drehbewegung zu ermitteln und davon abhängig einen weiteren Reed Kontakt anzubringen. Zudem werde ich an die bestehenden Halterungen eigene Reed Kontakte anbringen, so dass mindestens drei Positionen abgefragt werden können.
+![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-FäkTank.png)  
+![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-FäkTank-inkl-Maße.png)  
+![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-FäkTank-nur-Maße.png)  
+
+Die original verbauten Reed Kontakte melden erst bei einem sehr hohen Füllgrad und dann, wenn der Tank voll ist. Ich möchte mindestens einen weiteren Wert haben. Ich sehe vier Kontakte vor.
+
+Den Einbau der Kontakte habe ich folgendermaßen erledigt:
+
+x  
+x  
+x  
+x  
+
