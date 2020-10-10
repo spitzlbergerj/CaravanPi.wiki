@@ -35,6 +35,8 @@ network={
 }
 ```
 
+**Hinweis:** Nach der initialen Konfiguration des Raspberry beim ersten Start findet sich die WLAN Konfiguraion unter ```/etc/wpa_supplicant/wpa_supplicant.conf```
+
 # initiale Konfiguration des Raspberry Pi
 Nehmen Sie im Rahmen der initialen Konfiguration nachfolgende Einstellungen vor. Starten Sie dazu z.B. ```sudo raspi-config```oder nutzen Sie die Einstellungen via Bildschirm:
 
