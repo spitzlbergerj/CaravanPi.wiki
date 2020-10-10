@@ -5,17 +5,19 @@ Das Installationsverfahren umfasst in der Regel diese Schritte:
 
 - Download der aktuellen Raspberry Pi OS Version
 - Flashen einer geeigneten SD-Karte (Ich verwende 16 oder 32 GB Karten)
+- Konfigurieren von SSH und Wifi noch bevor die SD karte in den Raspberry Pi eingelegt wird (siehe unten)
 - Einsetzen der SD-Karte in den Raspberry Pi
 - Erster Start des Raspberry Pi
-- initiale Konfiguration (Sprache, Land, Passwort, Wifi-Netze, Software-Update, ...)
+- initiale Konfiguration (Sprache, Land, Passwort, Wifi-Netze, Software-Update, ...) (siehe unten)
 - Neustart des Raspberry Pi
 
+# SSH und Wifi noch außerhalb des Raspberry Pi konfigurieren
 SSH und WiFi können gleich nach dem Flashen der Karte eingestellt werden, so dass nach dem Erststart z.B. sofort ein Zugriff via SSH möglich ist. Legen Sie dazu die eben geflashde Karte in den PC ein. Die Karte wird daraufhin gemounted/eingebunden. Wechseln Sie in dieses Laufwerk
 
-### SSH aktivieren
+## SSH aktivieren
 Dazu legen Sie in dem Verzeichnis einfach eine leere Datei mit dem Dateinamen "ssh" an
 
-### Wifi konfigurieren
+## Wifi konfigurieren
 Dazu legen Sie eine Datei mit dem Dateinamen "wpa_supplicant.conf" an und kopieren folgenden Inhalt in diese Datei:
 
 ```
