@@ -6,13 +6,13 @@ Die in der Gasflasche noch vorhandene Gasmenge wird durch Wiegen der Gasflasche 
 
 ![Bosche Load Cell](https://www.bosche.eu/media/image/a3/33/c6/Plattformwaegezelle_H10A.png)
 
-![CaravanPi Gasflaschenwaage](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Gasflaschenwaage1.png)
+![CaravanPi Gasflaschenwaage](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Gasflaschenwaage1.jpg)
 
-![CaravanPi Gasflaschenwaage](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Gasflaschenwaage2.png)
+![CaravanPi Gasflaschenwaage](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Gasflaschenwaage2.jpg)
 
-![CaravanPi Gasflaschenwaage](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Gasflaschenwaage3.png)
+![CaravanPi Gasflaschenwaage](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Gasflaschenwaage3.jpg)
 
-![CaravanPi Gasflaschenwaage](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Gasflaschenwaage4.png)
+![CaravanPi Gasflaschenwaage](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Gasflaschenwaage4.jpg)
 
 Die Gasflasche wird sodann dauerhaft auf dieser Waage platziert. Bitte achten Sie beim Einbau wirklich darauf, dass die Entlüftungsöffnungen im Boden des Gaskastens durch die Gasflaschenwaage nicht verdeckt werden. Die Befestigung der Gasflasche an der Rückwand des Gaskastens mit dem üblichen Spannband hat keinen Einfluss auf das Wiegeergebnis. Das Spannband für die Gasflasche muss also zum Wiegen nicht gelöst werden.
 
