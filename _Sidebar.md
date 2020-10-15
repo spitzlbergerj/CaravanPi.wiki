@@ -53,7 +53,8 @@ XX = in Bearbeitung
     * [**Temperaturfühler im Kühlschrank anbringen**](Temperaturfühler-im-Kühlschrank-anbringen)
     * [**Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
     * [**Stromversorgung Raspberry Pi**](StromPi-einsetzen)
-* Kalibrieren und Inbetriebnehmen
+* Inbetriebnehmen und Kalibrieren 
+    * [**WLAN im Caravan**](WLAN-im-Caravan)
     * [**CaravanPi in Betrieb nehmen**](CaravanPi-in-Betrieb-nehmen)
     * [**Gasflaschenwaage in Betrieb nehmen**](Gasflaschen-Waage-in-Betrieb-nehmen)
     * [**Defaultwerte für Lage, etc eintragen**](Defaultwerte-über-Weboberfläche-eintragen)
