@@ -54,8 +54,9 @@ XX = in Bearbeitung
     * [**Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
     * [**Stromversorgung Raspberry Pi**](StromPi-einsetzen)
 * Kalibrieren und Inbetriebnehmen
-    * [**XX Gasflaschenwaage in Betrieb nehmen**](Gasflaschen-Waage-in-Betrieb-nehmen)
-    * [**XX Defaultwerte für Lage, etc eintragen**](Defaultwerte-über-Weboberfläche-eintragen)
+    * [**CaravanPi in Betrieb nehmen**](CaravanPi-in-Betrieb-nehmen)
+    * [**Gasflaschenwaage in Betrieb nehmen**](Gasflaschen-Waage-in-Betrieb-nehmen)
+    * [**Defaultwerte für Lage, etc eintragen**](Defaultwerte-über-Weboberfläche-eintragen)
 * CaravanPi Updates
     * [**XX CaravanPi aus github updaten**](CaravanPi-aus-github-updaten)
 
