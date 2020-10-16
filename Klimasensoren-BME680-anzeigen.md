@@ -11,6 +11,14 @@ Für den Klimasensor BME680 - ich nutze [diesen Sensor von pimoroni.com](https:/
 sudo pip install bme680
 ```
 
+# Funktionstest Teil 1
+Nun können Sie den angeschlossenen Sensor ein erstes Mal testen:
+```
+cd ~CaravanPi/climate
+python bme680-read-all.py
+```
+Der Sensor wird nun "eingebrannt" und kalibriert. Dieser Vorgang dauert beim allerersten Starten etwa 20 Minuten. Lassen Sie das Skript dazu einfach laufen und stoppen Sie es nach den 20 Minuten mit ```Ctrl-C```
+
 # Klimawerte regelmäßig auslesen und aufbereiten
 Damit die Klimawerte im Magic Mirror angezeigt werden können, müssen diese aus den Sensoren ausgelesen und aufbereitet werden. Dazu dient das Python Skript ```/home/pi/CaravanPi/climate/climateAir2file.py```. Dieses muss nun regelmäßig gestartet werden. Diese Aufgabe erledigt die crontab des Users pi für uns.
 
@@ -22,14 +30,14 @@ Falls Sie gefragt werden, welchen Editor Sie nutzen wollen, wählen Sie am beste
 Fügen Sie dann vor dem Webservice bottleFramework nachfolgende Zeilen ein. Bitte achten Sie auf die richtigen I2C-Adresse, falls Sie nur eine Zeile für einen Sensor einfügen:
 ```
 # Klimasensoren alle 60 Sekunden auslesen
-* * * * * python3 -u /home/pi/CaravanPi/climate/climateAir2file.py 76 1  >/home/pi/CaravanPi/.log/climate2file76.log 2>&1
+* * * * * python3 -u /home/pi/CaravanPi/climate/climateAir2file.py -d 76 -f >/home/pi/CaravanPi/.log/climate2file76.log 2>&1
 ```
 Um den Klimasensor erstmalig manuell abzufragen, starten Sie folgende Kommandos
 ```
-python3 /home/pi/CaravanPi/climate/climateAir2file.py 76 1
+python3 /home/pi/CaravanPi/climate/climateAir2file.py -d 76 -s -f
 ```
 
-# Funktionstest Teil 1
+# Funktionstest Teil 2
 - Führen Sie nachfolgendes Kommando aus
   ``` 
   ls -al /home/pi/CaravanPi/values/BME*
@@ -39,7 +47,7 @@ python3 /home/pi/CaravanPi/climate/climateAir2file.py 76 1
   ``` 
   cat /home/pi/CaravanPi/values/BME*
   ```
-  Es sollten Ihnen eine Reihe von Zeilen der Form ```<Sensor-Adresse> <Datum Zeit> <Temperatur> <Luftdruck> <Luftfeuchte>``` angezeigt werden
+  Es sollten Ihnen eine Reihe von Zeilen der Form ```<Sensor-Adresse> <Datum Zeit> <Temperatur> <Luftdruck> <Luftfeuchte> <Widerstandswert der Luft>``` angezeigt werden
 
 # Klimawerte am MagicMirror anzeigen
 
@@ -101,7 +109,7 @@ pm2 restart mm
 ```
 
 
-# Funktionstest Teil 2
+# Funktionstest Teil 3
 Nach dem Neustart des MagicMirror sollte das Temperaturmodul angezeigt werden:
 
 ![CaravanPi - MagicMirror Modul Klima](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/MMM-CaravanPiClimate-Screendump-Boxlines.jpg)
