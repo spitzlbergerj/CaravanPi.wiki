@@ -1,4 +1,4 @@
-Um die Werte der Klimasensoren am Magic Mirror anzeigen zu können, gehen Sie wie folgt vor:
+Um die Werte der Klimasensoren des Typs BME280 am Magic Mirror anzeigen zu können, gehen Sie wie folgt vor:
 
 # Voraussetzungen
 - die Klimasensoren sind angeschlossen
