@@ -10,7 +10,8 @@ Geholfen hat auch, dass ich mir im zweiten Anlauf genauer überlegte, welche Eig
    - der 40-polige Wannenstecker ist so zu positionieren, dass ein Standard-Flachbandkabel genutzt werden kann
    - das Flachbandkabel soll nicht verdreht werden müssen
 - die Platine soll **zukünftige Erweiterungen** ermöglichen
-   - daher werden auch alle noch freien GPIO Ports und MCP23017 Ports auf Klemmstellen geführt oder
+   - der I2C Bus muss so ausgeführt werden, dass er z.B. auf einer weiteren Platine fortgeführt/erweitert werden kann
+   - freie GPIO Ports und freie MCP23017 Ports sind auf Klemmstellen zu führen oder
    - auf der Platine oder am Raspberry Pi ist eine Möglichkeit zu schaffen, dass die GPIO Ports auf eine weitere Platine geschliffen werden können  
      Hierzu kann z.B. ein [Doppel-GPIO-Adapter](https://www.google.com/search?q=Doppel-GPIO-Adapter) eingesetzt werden oder ein Stacking-Head
 - die Platine soll **kompakt** sein, damit das Gehäuse für den CaravanPi insgesamt nicht zu groß wird
