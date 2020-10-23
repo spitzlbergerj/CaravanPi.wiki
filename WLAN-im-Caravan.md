@@ -34,3 +34,6 @@ Benötigt werden dazu:
 - Anschlusskabel (z.B. [Link](https://smile.amazon.de/gp/product/B004FNYGEE/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1))
 - LTE-Antennen (z.B. [Link](https://www.reichelt.de/antenne-low-profile-outdoor-lpb-7-27-5sp-p140797.html?&nbc=1))
 - Alu-Blech für die Montage und als "Antennen-Gegengewicht"
+
+![CaravanPi - LTE-Antenne](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LTE-Antenne-1.jpeg)  
+![CaravanPi - LTE-Antenne](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-LTE-Antenne-2.jpeg)
