@@ -1,29 +1,21 @@
 # CaravanPi
-System zur Messung und Anzeige verschiedener Sensorenwerte in Wohnwagen und Wohnmobilen, wie z.B. Klimawerte, Füllstände und Nivellierungsdaten. Zur Darstellung wird die Software Magic Mirror verwendet.
-
-System for measuring and displaying various values in caravans and motor homes, including climate values, filling levels and levelling data. Magic Mirror is used for presentation.
-
-([direkt zur deutschen Aufbauanleitung (im Aufbau)](https://github.com/spitzlbergerj/CaravanPi/wiki/Installation-(deutsch)))
-
-([go directly to the installation guide](https://github.com/spitzlbergerj/CaravanPi/wiki/Installation))
-
-***This project is currently under development!***
+Der CaravanPi ist ein System zur Messung und Anzeige verschiedener Sensorenwerte in Wohnwagen und Wohnmobilen, wie z.B. Klimawerte, Füllstände und Nivellierungsdaten. Zur Darstellung wird die Software [MagicMirror](https://magicmirror.builders/) verwendet.
 
 ## Motivation
-In a caravan or motorhome there are a number of measuring points. In many cases the measured values are even displayed. Normally the different systems are independent from each other and supply separate displays. With this project the different measuring points are to be evaluated via one system (Raspberry Pi) and displayed elegantly and configurably.
+In einem Wohnwagen oder Wohnmobil gibt es eine Reihe von Messpunkten. In vielen Fällen werden die Messwerte über die bordeigenen Anzeigen des Herstellers sogar angezeigt. Normalerweise sind die verschiedenen Systeme jedoch unabhängig voneinander und liefern getrennte Anzeigen. Mit diesem Projekt sollen die verschiedenen Messpunkte über ein System (Raspberry Pi) ausgewertet und elegant und konfigurierbar dargestellt werden.
 
-![CaravanPi - the idea](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi.jpg)
+![CaravanPi - die Idee](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi.jpg)
 
-## Measuring points
+## Messpunkte
 
-The following data points are to be read in or created:
-- Climate data (temperature, air pressure, humidity) inside and outside the caravan or motor home
-- Temperature data in the refrigerator, preferably at different levels in the refrigerator
-- Filling levels of fresh water and waste-holding tank
-- Filling level of the gas cylinder via a scale
+Folgende Datenpunkte können vom CaravanPi abgefragt und verarbeitet werden:
+- Klimadaten (Temperatur, Luftdruck, Luftfeuchtigkeit) innerhalb und außerhalb des Wohnwagens oder Wohnmobils
+- Temperaturdaten im Kühlschrank, vorzugsweise auf verschiedenen Ebenen im Kühlschrank
+- Füllstände des Frischwasser- und Fäkalientanks
+- Füllstand der Gasflasche
+- Lageanzeige des Caravans bzw. des Wohnmobils zur Horizontalen
 
-In addition, the horizontal position of the caravan or motor home should be determined and suitably displayed. A series of RGB LEDs at the corners of the caravan near the corner steadies will indicate in which direction the caravan or motor home needs to be cranked.
+Die horizontale Lage/Position des Wohnwagens bzw. des Wohnmobils wird durch eine Reihe von RGB-LEDs an den Ecken des Wohnwagens in der Nähe der Eckstützen angezeigt. Unterschiedliche Farben geben an, in welche Richtung der Wohnwagen oder das Wohnmobil gekurbelt werden muss. Zudem wird die Lage als Diagramm auf dem Bildschirm angezeigt.
 
-
- 
-
+## Anzeige
+Alle Daten sollen auf einem an den Raspberry pi angeschlossenen Monitor mit Hilfe der Software MagicMirror angezeigt werden. Darüber hinaus sollen die Anzeigen auch am **SmartPhone **oder am **Tablet **abgelesen werden können.
