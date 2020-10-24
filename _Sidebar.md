@@ -1,6 +1,8 @@
 Deutsche Aufbauanleitung
 XX = in Bearbeitung
 
+[**Home**](Home)  
+
 [**Vorwort**](Vorwort)  
 [**Schaltpläne**](Schaltpläne)  
 [**Bauteile**](Bauteile)  
@@ -66,7 +68,7 @@ XX = in Bearbeitung
 
 
 English Instructions
-* [**Home**](home)
+* [**Home (english)**](Wiki-Home-english)
 * Use of CaravanPi
     * [**Determination of Position**](Position-determination-and-display-for-a-caravan)
 * [**Hardware**](Hardware)
