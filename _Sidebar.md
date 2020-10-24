@@ -54,6 +54,7 @@ XX = in Bearbeitung
     * [**Temperaturfühler im Kühlschrank anbringen**](Temperaturfühler-im-Kühlschrank-anbringen)
     * [**Klimasensoren innen & außen anbringen**](Klimasensoren-anbringen)
     * [**Stromversorgung Raspberry Pi**](StromPi-einsetzen)
+    * [**Stromversorgung Monitor**](Stromversorgung-Monitor)
 * Inbetriebnehmen und Kalibrieren 
     * [**WLAN im Caravan**](WLAN-im-Caravan)
     * [**CaravanPi in Betrieb nehmen**](CaravanPi-in-Betrieb-nehmen)
