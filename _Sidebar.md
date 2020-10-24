@@ -5,7 +5,7 @@ XX = in Bearbeitung
 
 [**Vorwort**](Vorwort)  
 [**Schaltpläne**](Schaltpläne)  
-[**Bauteile**](Bauteile)  
+[**Bauteile / Hardware**](Bauteile)  
 * Funktionsprinzip
     * [**Berechnung der aktuellen Lage**](Berechnung-der-aktuellen-Lage)
     * [**Darstellung der Lage**](Darstellung-der-Lage)
