@@ -18,4 +18,4 @@ Folgende Datenpunkte können vom CaravanPi abgefragt und verarbeitet werden:
 Die horizontale Lage/Position des Wohnwagens bzw. des Wohnmobils wird durch eine Reihe von RGB-LEDs an den Ecken des Wohnwagens in der Nähe der Eckstützen angezeigt. Unterschiedliche Farben geben an, in welche Richtung der Wohnwagen oder das Wohnmobil gekurbelt werden muss. Zudem wird die Lage als Diagramm auf dem Bildschirm angezeigt.
 
 ## Anzeige
-Alle Daten sollen auf einem an den Raspberry pi angeschlossenen Monitor mit Hilfe der Software MagicMirror angezeigt werden. Darüber hinaus sollen die Anzeigen auch am **SmartPhone **oder am **Tablet **abgelesen werden können.
+Alle Daten sollen auf einem an den Raspberry pi angeschlossenen Monitor mit Hilfe der Software MagicMirror angezeigt werden. Darüber hinaus sollen die Anzeigen auch am **SmartPhone** oder am **Tablet** abgelesen werden können.
