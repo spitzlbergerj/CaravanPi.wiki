@@ -1,7 +1,7 @@
 Deutsche Aufbauanleitung
 XX = in Bearbeitung
 
-[**Home**](Home) [**Home (english)](Wiki-Home-english)  
+[**Home**](Home) - [**Home (english)**](Wiki-Home-english)  
 
 [**Vorwort**](Vorwort)  
 [**Schaltpläne**](Schaltpläne)  
