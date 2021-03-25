@@ -1,6 +1,8 @@
 # Schaltplan
 Um die Platine erstellen zu können, habe ich einen Gesamtschaltplan entworfen:
 
+(Achtung: Durch das Platinenlayout sind noch einmal Änderungen entstanden, die noch nicht im Schaltplan eingearbeitet sind)
+
 ![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Gesamt-Schaltplan.png)
 
 Neben der Hauptplatine am Raspberry Pi gibt es drei weitere Platinen:
@@ -14,3 +16,14 @@ Neben der Hauptplatine am Raspberry Pi gibt es drei weitere Platinen:
   ![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Fäkalientank-Schaltplan.png)
 
 # Hauptplatine Layout
+Das Platinenlayout ist fertiggestellt, Testplatine ist aktuell (03/2021) bestellt.
+
+## Schaltplan der Platine:
+![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Platinen-Schaltplan.png)
+
+##Platinenlayout:
+Vorderseite
+![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Platine-Vorderseite.png)
+Rückseite
+![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Platine-Rückseite.png)
+
