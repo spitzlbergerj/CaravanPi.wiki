@@ -21,9 +21,10 @@ Das Platinenlayout ist fertiggestellt, Testplatine ist aktuell (03/2021) bestell
 ## Schaltplan der Platine:
 ![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Platinen-Schaltplan.png)
 
-##Platinenlayout:
+## Platinenlayout:
 Vorderseite
 ![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Platine-Vorderseite.png)
+
 Rückseite
 ![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Platine-Rückseite.png)
 
