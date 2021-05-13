@@ -42,6 +42,13 @@ Am Frischwassertank setzen wir eine kleine Platine ein, die die Ansteuerung des 
 
 ![CaravanPi - ULN2003](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Schaltplan.png)
 
+Das Sondenkabel ist dabei so anzuschließen, dass es an den 5-poligen Klemmen wie folgt anliegt:
+Klemme 1: niedrigstes Fülllevel (längster Prüfstab)
+Klemme 2: nächstes Fülllevel
+Klemme 3: nächstes Fülllevel
+Klemme 4: höchstes Fülllevel (kürzester Prüfstab)
+Klemme 5: 5 V Spannung (zweiter langer Stab)
+
 Die Platine sieht bei mir so aus:
 
 ![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Platine2.jpg)
