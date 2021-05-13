@@ -64,8 +64,8 @@ Die Platine sieht bei mir so aus:
 ## Funktionstest
 Für einen Funktionstest muss die Zusatzplatine an die CaravanPi Platine oder das Breadboard entsprechend angeschlossen werden. An die Sondenkabel Klemmen ist dann ein Prüfkabel anzuschließen. Ich habe dieses so angefertigt:
 
-![CaravanPi - Frischwasser Testkabel](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Testkabel.png)
-![CaravanPi - Frischwasser Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Testaufbau.png)
+![CaravanPi - Frischwasser Testkabel](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Testkabel.jpg)
+![CaravanPi - Frischwasser Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Testaufbau.jpg)
 
 Schließlich wird noch eine 12 V Quelle benötigt (zum Testen sind auch 5V ausreichend), die über einen Taster an die Klemmen zur Pumpe angeschlossen wird. 
 
