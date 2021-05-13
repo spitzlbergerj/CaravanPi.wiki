@@ -62,10 +62,14 @@ Die Platine sieht bei mir so aus:
 
 
 ## Funktionstest
-x  
-x  
-x  
-x  
+Für einen Funktionstest muss die Zusatzplatine an die CaravanPi Platine oder das Breadboard entsprechend angeschlossen werden. An die Sondenkabel Klemmen ist dann ein Prüfkabel anzuschließen. Ich habe dieses so angefertigt:
+
+
+Schließlich wird noch eine 12 V Quelle benötigt (zum Testen sind auch 5V ausreichend), die über einen Taster an die Klemmen zur Pumpe angeschlossen wird. 
+
+Läuft nun das entsprechende Skript, so wird nach einem initialen Auslesen ein nächster Lesevorgang durch betätigen des Tasters am "Pumpenanschluss" gestartet. Nach Betätigen des Tasters wird jedoch noch 30 Sekunden gewartet, bis das Sondenkabel ausgelesen wird. Dis dient zur Beruhigung des Wasserstands im Tank.
+
+Je nach Wasserstand sollten nun die entsprechenden Füllwerte angezeigt bzw. in der Datendatei im Verzeichnis Level abgelegt werden.  
 
 # Fäkalientank anzapfen
 Der Dometic Fäkalientank enthält einen Schwimmer mit einem Magneten. Dieser spricht zwei Reed-Kontakte an, die im Toilettengehäuse verbaut sind. Die original Dometic Reed Kontakte sind so angeordnet, dass sich ihre Reichweite gerade nicht überlappt. Daher geht die originale Füllstandaanzeige der Toilette von einem zum anderen Füllstand nahtlos über. 
