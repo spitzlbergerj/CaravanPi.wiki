@@ -56,6 +56,10 @@ Die Platine sieht bei mir so aus:
 
 ![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Frischwassertank-Platine1.jpg)
 
+## Konfiguration
+
+Die Anzahl der pro Fülllevel im Tank enthaltenen Liter wird in der Datei ~/CaravanPi/defaults/tankDefaults1 gespeichert. Die Datei enthält vier Zeilen. Jede Zeile enthält die Anzahl der Liter für das erreichte Fülllevel. Die erste Zeile enthält die geringste Literzahl, die vierte Zeile die höchste Literzahl.
+
 ## Skripe
 
 Über git pull im Verzeichnis CaravanPi werden auch die Skripte für die Füllatandsermittliung in das Verzeichnis ~/CaravanPi/levels geladen. Über die Konfigurationswebsite werden die Literangaben zu den unterschiedlichen Füllsstandsleveln konfiguriert.
