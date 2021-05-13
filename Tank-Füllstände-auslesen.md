@@ -86,7 +86,7 @@ Auf den beiden Fotos sieht man die verbauten Reed-Kontakte und deren Anordnung i
 
 ![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Fäkalientank-2.jpg)
 
-Die Einbau Positionen der Reed-Kontakte sind leider so, dass der Mittelpunkt der Drehbewegung des Schwimmers nicht zweifelsfrei ermittelt werden kann (ist wohl Absicht :-). Daher habe ich die Drehbewegung und damit den Mittelpunkt über den Tank ermittelt und mithiolfe einer Klarsichtfolie auf das Gehäuse bzw. die Aufnahme des Tanks übertragen. Bei meinem Dometic Tank ergibt sich die Bemaßung so:
+Die Einbau Positionen der Reed-Kontakte sind leider so, dass der Mittelpunkt der Drehbewegung des Schwimmers nicht zweifelsfrei ermittelt werden kann (ist wohl Absicht :-). Daher habe ich die Drehbewegung und damit den Mittelpunkt über den Tank ermittelt und mithilfe einer Klarsichtfolie auf das Gehäuse bzw. die Aufnahme des Tanks übertragen. Bei meinem Dometic Tank ergibt sich die Bemaßung so:
 
 ![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-FäkTank.png)  
 ![CaravanPi - Platine](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-FäkTank-inkl-Maße.png)  
@@ -94,10 +94,15 @@ Die Einbau Positionen der Reed-Kontakte sind leider so, dass der Mittelpunkt der
 
 Die original verbauten Reed Kontakte melden erst bei einem sehr hohen Füllgrad und dann, wenn der Tank voll ist. Ich möchte mindestens einen weiteren Wert haben. Ich sehe vier Kontakte vor.
 
-Den Einbau der Kontakte habe ich folgendermaßen erledigt:
+Der Testaufbau sieht so aus:
+![CaravanPi - Fäkalientank Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Faekalientank-TestAufbau.jpg)
+![CaravanPi - Fäkalientank Testaufbau Rückseite](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Faekalientank-TestAufbauR.jpg)
 
-x  
-x  
-x  
-x  
+Mit einem Magneten, der an den Reed Kontakten vorbeigeführt wird, kann das entsprechende Skript nun getestet werden. 
+
+
+Den Einbau der Kontakte habe ich folgendermaßen erledigt:
+<noch zu erledigen>
+<ggf. 3D-Druck Teile notwendig>
+<wird erst erledigt, wenn Caravan aus Winterquartier zurück> 
 
