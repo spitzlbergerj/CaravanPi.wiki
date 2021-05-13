@@ -44,10 +44,15 @@ Am Frischwassertank setzen wir eine kleine Platine ein, die die Ansteuerung des 
 
 Das Sondenkabel ist dabei so anzuschließen, dass es an den 5-poligen Klemmen wie folgt anliegt:
  Klemme 1: niedrigstes Fülllevel (längster Prüfstab)
+
  Klemme 2: nächstes Fülllevel
+
  Klemme 3: nächstes Fülllevel
+
  Klemme 4: höchstes Fülllevel (kürzester Prüfstab)
+
  Klemme 5: 5 V Spannung (zweiter langer Stab)
+
 
 Die Platine sieht bei mir so aus:
 
