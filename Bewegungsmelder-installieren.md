@@ -11,12 +11,14 @@ Zur Abfrage des Bewegungsmelders bieten sich zwei Methoden an. Zum einen über e
 ***
 _**ACHTUNG:**_<br/>
 _**Es wurden nachträglich einige Pins verändert, um sicherzustellen, dass alle Kabel zum Bedien-Panel von der "ungeraden GPIO Pin Seite" aus versorgt werden. Dies vereinfacht das Platinenlayout später erheblich. Daher sind einige Fotos nicht mehr korrekt**_
+_**ACHTUNG 2: **_<br>
+_**Der Bewegungsmelder (PIR oder Radar) muss mit 5V versorgt werden. Ist auf den Fotos noch falsch dargestellt **_<br>
 ***
 
 Doch zunächst wird der Bewegungsmelder angeschlossen:
 
 # Installation eines Bewegungsmelders
-Der Bewegungsmelder wird über Ground und 3.3V versorgt. Der Datenausgang ist mit dem GPIO Pin BCM4 (siehe Hinweis zu Pin Änderung gegenüber Foto oben) zu verbinden.
+Der Bewegungsmelder wird über Ground und 5V versorgt. Der Datenausgang ist mit dem GPIO Pin BCM4 (siehe Hinweis zu Pin Änderung gegenüber Foto oben) zu verbinden.
 
 ![CaravanPi - Anschluss des Bewegungsmelders](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPiBoard-PIR-Sensor.jpg)
 
