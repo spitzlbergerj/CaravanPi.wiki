@@ -6,6 +6,9 @@ XX = in Bearbeitung
 [**Vorwort**](Vorwort)  
 [**Schaltpläne**](Schaltpläne)  
 [**Bauteile / Hardware**](Bauteile)  
+
+Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
+
 * Funktionsprinzip
     * [**Berechnung der aktuellen Lage**](Berechnung-der-aktuellen-Lage)
     * [**Darstellung der Lage**](Darstellung-der-Lage)
