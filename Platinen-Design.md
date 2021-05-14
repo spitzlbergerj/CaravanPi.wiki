@@ -18,7 +18,8 @@ Neben der Hauptplatine am Raspberry Pi gibt es drei weitere Platinen:
 # Hauptplatine Layout
 Das Platinenlayout ist fertiggestellt, Testplatine ist aktuell (03/2021) bestellt.
 
-## Schaltplan der Platine:
+## Schaltplan der Platine (V2):
+Bitte jeweils den aktuellen Schaltplan im Verzeichnis circuit-board verwenden!!!
 ![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Platinen-Schaltplan.png)
 
 ## Platinenlayout:
