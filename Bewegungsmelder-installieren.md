@@ -10,7 +10,8 @@ Zur Abfrage des Bewegungsmelders bieten sich zwei Methoden an. Zum einen über e
 
 ***
 _**ACHTUNG:**_<br/>
-_**Es wurden nachträglich einige Pins verändert, um sicherzustellen, dass alle Kabel zum Bedien-Panel von der "ungeraden GPIO Pin Seite" aus versorgt werden. Dies vereinfacht das Platinenlayout später erheblich. Daher sind einige Fotos nicht mehr korrekt**_
+_**Es wurden nachträglich einige Pins verändert, um sicherzustellen, dass alle Kabel zum Bedien-Panel von der "ungeraden GPIO Pin Seite" aus versorgt werden. Dies vereinfacht das Platinenlayout später erheblich. Daher sind einige Fotos nicht mehr korrekt**_<br>
+
 _**ACHTUNG 2: **_<br>
 _**Der Bewegungsmelder (PIR oder Radar) muss mit 5V versorgt werden. Ist auf den Fotos noch falsch dargestellt **_<br>
 ***
