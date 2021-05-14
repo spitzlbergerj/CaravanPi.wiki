@@ -27,6 +27,8 @@ Achtung: Links öffnen im selben Tab - bitte nutzen Sie CTRL+Klick bzw. CMD+Klic
   
 [Federkraftklemmen für Platine](https://www.conrad.de/de/p/degson-dg240-2-54-08p-15-00ah-federkraftklemmblock-0-51-mm-polzahl-8-orange-1-st-1327377.html)   
 [Schraubklemmen einfach](https://smile.amazon.de/gp/product/B07MFPSDXK/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)  
+
+[WAGO Leiterplattenklemmen](https://www.reichelt.de/klemmleiste-rm-2-54-ffnungshebel-5-polig-wago-233-505-p235418.html?CCOUNTRY=445&LANGUAGE=de&PROVID=2788&&r=1)
   
 [Winkel USB](https://smile.amazon.de/gp/product/B01FCS1M9M/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)  
 
