@@ -49,7 +49,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 * Platine entwerfen
     * [**Vorüberlegungen**](Vorüberlegungen-zur-Platine)
     * [**Design**](Platinen-Design)
-    * [**XX Platine anfertigen (lassen)**](Platine-anfertigen-lassen)
+    * [**Platine anfertigen (lassen)**](Platine-anfertigen-lassen)
     * [**Bestückung der Platine**](Platinen-Bestückung)
 * Einbau im Caravan
     * [**Stromversorgung Grundsätzliches**](Grundsätzliches-zur-Stromversorgung)
