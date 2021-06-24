@@ -4,4 +4,6 @@ https://github.com/spitzlbergerj/CaravanPi/tree/master/circuit-board/jlcpcb.com
 
 Die von JLCPCB gefertigte Platine kam 11 Tage nach der Bestellung ordentlich verpackt an. Sie macht einen hochwertigen Eindruck, was noch durch entsprechende Tests bestätigt werden muss:
 
- 
+![CaravanPi Platine JLCPCB SMT bestückt](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPiPlatineJLCPCB1.png)  
+
+Zum Zeitpunkt des Auftrags waren leider zu wenige MCP23017 im Lager. Diese werden nun per Hand aufgelötet ebenso wie die Klemmen und bedrahteten Bauteile
