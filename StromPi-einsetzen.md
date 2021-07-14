@@ -87,8 +87,8 @@ StromPi-Status:
 ---------------------------------
 StromPi-Output: mUSB
 StromPi-Mode: Wide -> mUSB -> Battery
-Raspberry Pi Shutdown: Disabled
-  Shutdown-Timer: 10 seconds
+Raspberry Pi Shutdown: Enabled
+  Shutdown-Timer: 300 seconds
 Powerfail Warning: Disabled
 Serial-Less Mode: Disabled
 Power Save Mode: Disabled
