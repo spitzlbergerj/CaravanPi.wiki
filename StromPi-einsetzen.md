@@ -82,7 +82,7 @@ Interval-Alarm: Disabled
 ## Statusabfrage
 Die aktuelle Konfiguration des StromPi kann über folgendes Kommando abgefragt werden:
 ```
-python3 ~/StromPi3_Status.py
+python3 ~/StromPi3/StromPi3_Status.py
 ```
 
 ## Aktivieren der RTC (Real Time Clock)
