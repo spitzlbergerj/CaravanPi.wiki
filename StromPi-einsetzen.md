@@ -50,8 +50,9 @@ Der StromPi V3 Powerpath Mode legt die Priorisierung der einzelnen Spannungsquel
 
 Ich habe hier Modus 6 Wide -> mUSB -> Battery gewählt. Damit ist die Primäre Stromversorgung die Versorgung über einen 12 V Anschluss, sekundär ist der USB Anschluss, tertiär dann die Batterie aus dem Batterie-Hat des StromPi V3
 
-#### Raspberry Pi Shutdown: **DISABLED**
-
+#### Raspberry Pi Shutdown: **ENABLED**
+Setting shutdown timer (Seconds): 300
+Mit dieser Einstellung wird der Raspberry über das Skript ~/StromPi3/serialShutdown.py ordentlich heruntergefahren, falls die primäre Stromquelle ausfällt. Dies ist wichtig um die SD Karte zu schonen. 10 Sekunden (fest im Skript verankert, kann dort verändert werden) nach Spannungsverlust, wird der ShutDown eingeleitet. nach 300 Sekunden (Parameter oben) wird die Stromversorgung zum Raspberry getrennt.
 
 #### Battery-Level Shutdown: **10%**
 Der Battery Shutdown Mode legt fest, bei welchem Ladestand der Batterie das Raspberry Pi herunter gefahren werden soll.
