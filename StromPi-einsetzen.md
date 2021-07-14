@@ -42,6 +42,42 @@ Falls Sie die Konfiguration ohne Oberfläche vornehmen wollen, starten Sie in SS
 python3 ~/StromPi3/strompi_config.py
 ```
 
+### Konfigurationsschritte 
+Nach dem Starten des Konfigurationsskriptes werden der Reihe nach folgende Angaben abgefragt:
+
+#### StromPi-Mode: **MODE 6**
+Der StromPi V3 Powerpath Mode legt die Priorisierung der einzelnen Spannungsquellen fest.
+
+Ich habe hier Modus 6 Wide -> mUSB -> Battery gewählt. Damit ist die Primäre Stromversorgung die Versorgung über einen 12 V Anschluss, sekundär ist der USB Anschluss, tertiär dann die Batterie aus dem Batterie-Hat des StromPi V3
+
+#### Raspberry Pi Shutdown: **DISABLED**
+
+
+#### Battery-Level Shutdown: **10%**
+Der Battery Shutdown Mode legt fest, bei welchem Ladestand der Batterie das Raspberry Pi herunter gefahren werden soll.
+
+#### Serial-Less Mode: **DISABLED**
+Der Serialless Mode erlaubt die anderweitige Nutzung der seriellen Ports, indem über einen GPIO - Pin kommuniziert wird. 
+
+#### Power Save Mode: **DISABLED**
+Der Power Save Modus ermöglicht es den Stromverbrauch des StromPi 3 drastisch zu reduzieren, wenn Wide als sekundäre Spannungsquelle eingestellt ist. Allerdings ist dies nur im Betrieb mit niedriger Stromstärke empfohlen (< 2,5 A / z.B. : Raspberry Pi ohne Peripherie).
+
+#### Powerfail Warning: **DISABLED**
+Der Powerfail Warning Mode warnt bei einem Stromausfall der priorisierten Spannungsquelle.
+
+#### PowerOn-Button: **DISABLED**
+Mit dem PowerOn-Button Mode kann man den ausgeschalteten Raspberry Pi wieder hochfahren, indem man den Kontakt zwischen den Reset Pins
+schließt. 
+
+Diese Funktion ist nicht notwendig beim CaravanPi, weil dies anders gelöst wurde.
+
+#### Time&Date-Configuration
+
+Hier sind die Uhrzeit und das Datum zu setzen
+
+#### Alarm-Configuration
+
+
 ### meine Konfiguration
 Ich habe den StromPi wie folgt konfiguriert:
 ```
