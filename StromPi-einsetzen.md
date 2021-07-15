@@ -136,9 +136,19 @@ Fügen Sie am Ende der Crontab folgende Zeilen ein:
 #
 # StromPi Skripte starten
 @reboot sleep 360 && python /home/pi/StromPi3/RTCSerial.py >/home/pi/CaravanPi/.log/StromPi-$
-@reboot sleep 360 && python /home/pi/StromPi3/serialShutdown.py >/home/pi/CaravanPi/.log/Str$
-
 ```
+
+In die Datei /etc/rc.local fügen Sie vor dem ```exit 0``` Befehl folgendes ein:
+```
+# ----------------------------
+# StromPi
+# ShutDown Skript starten
+# ----------------------------
+python /home/pi/StromPi3/serialShutdown.py >/home/pi/CaravanPi/.log/StromPi-shu
+Down.log 2>&1
+```
+
+Bitte beachten Sie, dass ich das shutDown Skript leicht angepasst habe. Bitte verwenden Sie dieses aus dem Verzeichnis /CaravanPi/StromPi3 und kopieren Sie die Datei in /home/pi/StromPi3
 
 
 # meine Installationsschritte
@@ -173,6 +183,8 @@ The serial login shell is disabled                       │
 The serial interface is enabled
 ```
 Anschließend rebooten Sie den Raspberry Pi.
+
+Kopieren Sie sich die neuesten Skripte von der StromPi Website
 
 
 # Weitere Infos, die sich nicht in der Dokumentation finden
