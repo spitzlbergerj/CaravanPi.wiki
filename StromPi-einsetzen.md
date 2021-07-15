@@ -122,7 +122,7 @@ Die aktuelle Konfiguration des StromPi kann über folgendes Kommando abgefragt w
 python3 ~/StromPi3/StromPi3_Status.py
 ```
 
-## Aktivieren der RTC (Real Time Clock)
+## Aktivieren der RTC (Real Time Clock) und des ShutDownSkripts
 Der StromPi3 verfügt über eine Real Time Clock, die wir nutzen können, um die Zeit und das Datum auf den Raspberry Pi stets aktuell zu stellen. Dazu muss eines der StromPi Skripte über die crontab gestartet werden. Das Skript wird dann bei unterschiedlichen Zeiten auf Raspberry Pi und StromPi die ältere der beiden Zeiten verwerfen und beide Komponenten auf die neuere Zeit synchronisieren. Die Zeit auf dem StromPi können Sie über die oben angegebene Statusabfrage einsehen.
 
 Editieren Sie die Crontab
@@ -132,9 +132,13 @@ crontab -e
 
 Fügen Sie am Ende der Crontab folgende Zeilen ein:
 ```
-# Zeit zwischen StromPi und Raspberry Pi synchronisieren
-@reboot python /home/pi/StromPi3/RTCSerial.py >/home/pi/CaravanPi/.log/StromPi-RTC-sync.log 2>&1
+#
+# StromPi Skripte starten
+@reboot python /home/pi/StromPi3/RTCSerial.py >/home/pi/CaravanPi/.log/StromPi-$
+@reboot python /home/pi/StromPi3/serialShutdown.py >/home/pi/CaravanPi/.log/Str$
+
 ```
+
 
 # meine Installationsschritte
 
