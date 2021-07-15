@@ -135,8 +135,8 @@ Fügen Sie am Ende der Crontab folgende Zeilen ein:
 ```
 #
 # StromPi Skripte starten
-@reboot python /home/pi/StromPi3/RTCSerial.py >/home/pi/CaravanPi/.log/StromPi-$
-@reboot python /home/pi/StromPi3/serialShutdown.py >/home/pi/CaravanPi/.log/Str$
+@reboot sleep 360 && python /home/pi/StromPi3/RTCSerial.py >/home/pi/CaravanPi/.log/StromPi-$
+@reboot sleep 360 && python /home/pi/StromPi3/serialShutdown.py >/home/pi/CaravanPi/.log/Str$
 
 ```
 
