@@ -19,7 +19,7 @@ Auf der [Download Website](https://strompi.joy-it.net/downloads/) des Hersteller
 - strompi_config_gui.py
 - strompi_config.py
 - StromPi3_Status.py
-- serialShutdown.py
+- serialShutdown.py (Achtung, ich verwende eine leicht modifizierte Version, siehe unten)
 - RTCSerial.py  
 Diese Skripte finden sich in den unterschiedlichen Verzeichnissen des Download-Pakets
 
