@@ -65,7 +65,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
     * [**WLAN im Caravan**](WLAN-im-Caravan)
     * [**CaravanPi in Betrieb nehmen**](CaravanPi-in-Betrieb-nehmen)
     * [**Gasflaschenwaage in Betrieb nehmen**](Gasflaschen-Waage-in-Betrieb-nehmen)
-    * [**Defaultwerte für Lage, etc eintragen**](Defaultwerte-über-Weboberfläche-eintragen)
+    * [**Defaultwerte für Lage, etc eintragen**](Defaultwerte-für-Dimensionen-und-Lage-eintragen)
 * CaravanPi Updates
     * [**XX CaravanPi aus github updaten**](CaravanPi-aus-github-updaten)
 
