@@ -4,9 +4,11 @@ Damit die Lage und vor allem die Maßangaben für das Heben und Senken des Carav
 
 ## Dimensionen des Caravans
 
+![CaravanPi - Dimensionen Caravan](https://raw.githubusercontent.com/spitzlbergerj/CaravanPi/master/html/img/CaravanPiDimensionen.png)
 
 ## Einbauort des Lagesensors
 
+![CaravanPi - Dimensionen Caravan](https://raw.githubusercontent.com/spitzlbergerj/CaravanPi/master/html/img/CaravanPiLagesensor.png)
 
 ## Toleranzen
 
