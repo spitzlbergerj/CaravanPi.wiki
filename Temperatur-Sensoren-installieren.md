@@ -75,6 +75,15 @@ Siehe auch http://webnist.de/temperatur-sensor-ds1820-am-raspberry-pi-mit-python
    ```
    Sie sollten für jeden angeschlossenen Temperatursensor zwei Zeilen erhalten. Die Zahl t in der zweiten Zeile /1000 sollte die aktuelle Temperatur darstellen.
 
+Falls Sie die Temperatur zum Beispiel mit einem Eiswürfel auf dem Sensor erniedrigen und das Verhalten des Sensors zyklisch beobachten wollen, dann verwenden Sie z. B dieses Kommando [natürlich mit angepasster Adresse des 1-wire-Sensors]
+   ```
+   watch -n 5 cat /sys/bus/w1/devices/28-01144f936caa/w1_slave
+   ```
+oder auch
+   ```
+   while foo=0; do cat /sys/bus/w1/devices/28-01144f936caa/w1_slave ; sleep 5; done
+   ```
+
 # Quellen
 siehe auch https://pinout.xyz/pinout/1_wire
 
