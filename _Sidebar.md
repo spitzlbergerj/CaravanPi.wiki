@@ -29,6 +29,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
     * [**Temperatur Sensoren anzeigen**](Temperatur-Sensoren-anzeigen)
     * [**Gasflaschenwaage HX711 installieren**](Gasflaschen-Waage-HX711-installieren)
     * [**Gasflaschenfüllstand anzeigen**](Gasflaschenfüllstand-anzeigen)
+    * [**NEU mehrere Gasflaschen Waagen anschließen**](mehrere-Gasflaschen-Waagen)
     * [**I2C-Bus einrichten**](I2C-Bus-einrichten)
     * [**Klimasensor installieren**](Klimasensor-installieren)
     * [**Klimasensor BME280 anzeigen**](Klimasensoren-BME280-anzeigen)
