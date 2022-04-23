@@ -25,4 +25,6 @@ Eine zweite Wägezelle ist daher zum einen an die Klemmen VCC und GND des Gaswaa
 
 Achtung: Diese Verkabelung konnte ich noch nicht testen!! 
 
+Sollen mehr als zwei Waagen angeschlossen werden, so ist auch das möglich. Hierfür sind weitere HX711 Breakout Boards notwendig. Diese verfügen jeweils über zwei weitere Kanäle. Die Board sind dann an andere noch frei GPIO Pins anzuschließen. In den Konfigurationsdateien für diese Waagen sind diese Pins dann anzugeben. Die Konfigurationswebsite sieht aktuell jedoch nur zwei Waagen vor. Die Konfigurationsdateien können jedoch auch über einen Editor bearbeitet werden. Sie liegen im Directory defaults.
+
 
