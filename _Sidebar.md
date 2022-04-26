@@ -1,5 +1,6 @@
-Deutsche Aufbauanleitung
+## Deutsche Aufbauanleitung
 XX = in Bearbeitung
+NEU = neue Funktion in letzter Version
 
 [**Home**](Home) - [**Home (english)**](Wiki-Home-english)  
 
@@ -7,12 +8,15 @@ XX = in Bearbeitung
 [**Schaltpläne**](Schaltpläne)  
 [**Bauteile / Hardware**](Bauteile)  
 
+### Updates
+* [**Update auf V1.1**](V-1.1-Update)
+
 Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 
-* Funktionsprinzip
-    * [**Berechnung der aktuellen Lage**](Berechnung-der-aktuellen-Lage)
-    * [**Darstellung der Lage**](Darstellung-der-Lage)
-* Grundaufbau
+### Funktionsprinzip
+* [**Berechnung der aktuellen Lage**](Berechnung-der-aktuellen-Lage)
+* [**Darstellung der Lage**](Darstellung-der-Lage)
+### Grundaufbau
     * [**Testaufbau**](Installation-(deutsch))
     * [**Raspberry Pi OS installieren und initial konfigurieren**](Raspberry-Pi-OS-installieren)
     * [**MagicMirror installieren**](MagicMirror-installieren)
