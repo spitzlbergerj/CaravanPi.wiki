@@ -3,6 +3,7 @@ Achtung - Entwicklung weitgehend abgeschlossen. Die Pläne können sich aber den
 
 ## Schaltplan der Platine (V5):
 Bitte jeweils den aktuellen Schaltplan im Verzeichnis circuit-board verwenden!!!
+
 Zum besseren Betrachten: auf dem Bild - rechte Mousetaste - in neuem Tab öffnen
 ![CaravanPi - Schaltplan V5](https://github.com/spitzlbergerj/CaravanPi/raw/master/circuit-board/V5/CaravanPi_Platine_V5_Schaltplan_Page_1.png)
 
