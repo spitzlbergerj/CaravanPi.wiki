@@ -6,6 +6,7 @@ Bitte jeweils den aktuellen Schaltplan im Verzeichnis circuit-board verwenden!!!
 ![CaravanPi - Schaltplan V5](https://github.com/spitzlbergerj/CaravanPi/master/circuit-board/V5/CaravanPi_Platine_V5_Schaltplan_Page_1.png)
 
 ## Gesamt-Schaltplan
+Achtung: Dieser Schaltplan wurde nicht nachgezogen und enthält einige Verbesserungen/Korrekturen/Fehlerbehebungen nicht)
 ![CaravanPi - Testaufbau](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Gesamt-Schaltplan.png)
 
 ## Schaltplan Frischwassertank Füllstandsabfrage
