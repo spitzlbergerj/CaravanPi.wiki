@@ -10,7 +10,9 @@ Die Parameter sind:
 * Channel des HX711 an dem die entsprechende Wägezelle angeschlossen ist
   auf der CaravanPi Platine ist dies Channel A
 
-Die CaravanPi Platine Version 3 und Version 4 führen nur den Channel A an die mit Gaswaage beschrifteten Klemmen (nachfolgendes Foto 4er-Klemme rechts unten) heran. Soll eine weitere Waage angeschlossen werden, ist etwas Lötarbeit notwendig.
+Die CaravanPi Platine Version 3 und Version 4 führen nur den Channel A an die mit Gaswaage beschrifteten Klemmen (nachfolgendes Foto 4er-Klemme rechts unten) heran. Die Version V5 der Platine führt beide Kanäle auf den Gaswaagen Klemmblock. 
+
+Soll an die Platine V3 oder V4 mehr als eine Waage angeschlossen werden, ist etwas Lötarbeit notwendig oder es wird ein zweiter HX711 verwendet.
 
 ![HX711 mehrere Wägezellen](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-HX711-mehrere-Waegezellen.jpg)  
 
