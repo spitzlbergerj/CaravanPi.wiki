@@ -23,7 +23,14 @@ Eine zweite Wägezelle ist daher zum einen an die Klemmen VCC und GND des Gaswaa
 * Wägezellen Kabel grün an den Pin B- des HX711
 * Wägezellen Kabel weiß an den Pin B+ des HX711
 
-Achtung: Diese Verkabelung konnte ich noch nicht testen!! 
+Es kann aber auch ein zweiter HX711 eingesetzt werden, um die zweite Wägezelle zu betreiben. Dies ist vermutlich der bessere Weg, da nach meinen Recherchen der Kanal B des HX711 nicht so zuverlässig arbeitet. Dann könnte so verkabelt werden:
+
+* Wägezellen Kabel gemäß Schaltbils Wägezelle an den zweiten HX711 anschließen 
+* HX711 Port VCC an die 3,3V Klemme des Klemmblocks Erweiterungen (Klemme 2)
+* HX711 Port GND an eine der GND Klemmen des Klemmblocks Erweiterungen (Klemme 15 oder 16)
+* HX711 Port SCK an z. B. die Klemme 6 des Klemmblocks Erweiterungen (GPIO Pin 12)
+* HX711 Port DT an z. B. die Klemme 7 des Klemmblocks Erweiterungen (GPIO Pin 16)
+* in der Gaswaagen Konfigurations-Website die entsprechenden GPIO Ports eintragen und den Kanal auf A setzen
 
 Sollen mehr als zwei Waagen angeschlossen werden, so ist auch das möglich. Hierfür sind weitere HX711 Breakout Boards notwendig. Diese verfügen jeweils über zwei weitere Kanäle. Die Board sind dann an andere noch frei GPIO Pins anzuschließen. In den Konfigurationsdateien für diese Waagen sind diese Pins dann anzugeben. Die Konfigurationswebsite sieht aktuell jedoch nur zwei Waagen vor. Die Konfigurationsdateien können jedoch auch über einen Editor bearbeitet werden. Sie liegen im Directory defaults.
 
