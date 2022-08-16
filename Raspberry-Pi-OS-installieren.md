@@ -68,7 +68,7 @@ Nehmen Sie im Rahmen der initialen Konfiguration nachfolgende Einstellungen vor.
 Update der Paketliste
 `sudo apt-get update`
 
-Updatet der Pakete
+Update der Pakete
 `sudo apt-get upgrade`
 
 # Funktionsprüfung
