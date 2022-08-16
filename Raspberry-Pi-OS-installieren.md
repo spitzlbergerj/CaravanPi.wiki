@@ -15,6 +15,7 @@ Inzwischen empfiehlt es sich jedoch, den [**Raspberry Pi Imager**](https://www.r
 
 # SSH und Wifi noch außerhalb des Raspberry Pi konfigurieren
 _Nur falls der Raspberry Pi Imager mit entsprechenden Einstellungen nicht verwendet wurde:_
+
 SSH und WiFi können gleich nach dem Flashen der Karte eingestellt werden, so dass nach dem Erststart z.B. sofort ein Zugriff via SSH möglich ist. Legen Sie dazu die eben geflashde Karte in den PC ein. Die Karte wird daraufhin gemounted/eingebunden. Wechseln Sie in dieses Laufwerk
 
 ## SSH aktivieren
@@ -44,6 +45,7 @@ network={
 
 # initiale Konfiguration des Raspberry Pi
 _Nur soweit der Raspberry Pi Imager mit entsprechenden Einstellungen dies nicht bereits erledigt hat:_
+
 Nehmen Sie im Rahmen der initialen Konfiguration nachfolgende Einstellungen vor. Starten Sie dazu z.B. ```sudo raspi-config```oder nutzen Sie die Einstellungen via Bildschirm:
 
 - Stellen Sie das Land, die Sprache und den Standort z.B. auf
