@@ -57,12 +57,19 @@ Nehmen Sie im Rahmen der initialen Konfiguration nachfolgende Einstellungen vor.
   - Booten zum Desktop
   - schwarze Ränder entfernen, falls erforderlich
 - Eingabe der Wifi-Zugangsdaten, falls nicht bereits oben erledigt
-- Durchführen eines Software-Updates
+- Durchführen eines Software-Updates für raspi-config
 - Setzen Sie den Hostnamen auf "CaravanPi".
 - Aktivieren Sie die folgenden Schnittstellen
   - SSH (falls nicht bereits oben erledigt)
   - I2C
   - 1-Wire
+
+# Update aller Pakete
+Update der Paketliste
+`sudo apt-get update`
+
+Updatet der Pakete
+`sudo apt-get upgrade`
 
 # Funktionsprüfung
 - Der Raspberry startet und am Bildschirm wird der Desktop angezeigt
