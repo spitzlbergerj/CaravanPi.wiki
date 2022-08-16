@@ -11,7 +11,10 @@ Das Installationsverfahren umfasst in der Regel diese Schritte:
 - initiale Konfiguration (Sprache, Land, Passwort, Wifi-Netze, Software-Update, ...) (siehe unten)
 - Neustart des Raspberry Pi
 
+Inzwischen empfiehlt es sich jedoch, den [**Raspberry Pi Imager**](https://www.raspberrypi.com/software/) für die Erzeugung einer SD-Karte zu nutzen. Der Imager ist in der Lage, eine ganze Reihe von Einstellungen schon während des Erzeugens der SD-Karte zu konfigurieren. Klicken Sie dazu nach Auswahl des Raspberry Pi OS (64-BIT) und der SD-Karte auf das Zahnrad-Symbol BEVOR Sie auf Schreiben klicken.
+
 # SSH und Wifi noch außerhalb des Raspberry Pi konfigurieren
+_Nur falls der Raspberry Pi Imager mit entsprechenden Einstellungen nicht verwendet wurde:_
 SSH und WiFi können gleich nach dem Flashen der Karte eingestellt werden, so dass nach dem Erststart z.B. sofort ein Zugriff via SSH möglich ist. Legen Sie dazu die eben geflashde Karte in den PC ein. Die Karte wird daraufhin gemounted/eingebunden. Wechseln Sie in dieses Laufwerk
 
 ## SSH aktivieren
@@ -37,9 +40,10 @@ network={
 }
 ```
 
-**Hinweis:** Nach der initialen Konfiguration des Raspberry beim ersten Start findet sich die WLAN Konfiguraion unter ```/etc/wpa_supplicant/wpa_supplicant.conf```
+**Hinweis:** Nach der initialen Konfiguration des Raspberry beim ersten Start findet sich die WLAN Konfiguration unter ```/etc/wpa_supplicant/wpa_supplicant.conf```
 
 # initiale Konfiguration des Raspberry Pi
+_Nur soweit der Raspberry Pi Imager mit entsprechenden Einstellungen dies nicht bereits erledigt hat:_
 Nehmen Sie im Rahmen der initialen Konfiguration nachfolgende Einstellungen vor. Starten Sie dazu z.B. ```sudo raspi-config```oder nutzen Sie die Einstellungen via Bildschirm:
 
 - Stellen Sie das Land, die Sprache und den Standort z.B. auf
