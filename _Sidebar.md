@@ -10,7 +10,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 [**Schaltpläne**](Schaltpläne)  
 [**Bauteile / Hardware**](Bauteile) 
 
-[**Home**](Home) - [**Home (english)**](Wiki-Home-english)   
+[**Home (deutsch)**](Home) - [**Home (english)**](Wiki-Home-english)   
 
 ### Updates
 * [**Update auf V1.1**](V-1.1-Update)
