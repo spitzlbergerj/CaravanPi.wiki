@@ -16,7 +16,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 * [**Update auf V1.1**](V-1.1-Update)
 
 ### Quick start
-* [**Befehlsreihenfolge zur Installation**](Befehlsreihenfolge)
+* [**Befehlsreihenfolge zur Installation**](Quickstart---Befehlsreihenfolge-zu-Installation)
 
 ### Funktionsprinzip
 * [**Berechnung der aktuellen Lage**](Berechnung-der-aktuellen-Lage)
