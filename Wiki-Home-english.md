@@ -1,3 +1,6 @@
+_**The English instructions are not up to date and are no longer maintained! Please use the German instructions and a translation service if necessary!!**_
+
+
 # CaravanPi
 System zur Messung und Anzeige verschiedener Sensorenwerte in Wohnwagen und Wohnmobilen, wie z.B. Klimawerte, Füllstände und Nivellierungsdaten. Zur Darstellung wird die Software Magic Mirror verwendet.
 
