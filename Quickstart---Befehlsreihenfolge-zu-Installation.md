@@ -1,12 +1,13 @@
 ## Hinweis 
 
 _Diese Übersicht befindet sich gerade im Aufbau und ist noch nicht vollständig!_
+
 Bitte nutzen Sie diese Befehlsreihenfolge lediglich als Referenz. Arbeiten Sie beim Neuaufbau eines CaravanPis die einzelnen Kapitel nacheinander durch. Sie enthalten wichtige Hinweise zur Verkabelung, zum Testen der Aufbauten usw., die in dieser Übersicht NCIHT enthalten sind.
 
-### Raspberry Pi
+## Raspberry Pi
 * Verwenden Sie mindestens einen Raspberry Pi 3 B+
 
-### Grundsätzliche Installation Raspberry Pi
+## Grundsätzliche Installation Raspberry Pi
 
 * Erstellen einer SD Karte mit **Raspberry Pi Imager**
    * Betriebssystem --> Raspberry Pi OS (other) --> Raspberry Pi OS (64-bit)
@@ -25,10 +26,43 @@ Bitte nutzen Sie diese Befehlsreihenfolge lediglich als Referenz. Arbeiten Sie b
    * ...
 * Starten Sie den Raspberry Pi neu, z.B. mit `sudo reboot`
 
-### MagicMirror installieren
+## MagicMirror installieren
 * `bash -c  "$(curl -sL https://raw.githubusercontent.com/sdetweil/MagicMirror_scripts/master/raspberry.sh)"`
    * pm2 für automatischen Start verwenden
    * Screen saver abschalten
+
+## CaravanPi Skripte installieren
+* `cd ~`
+* `git clone https://github.com/spitzlbergerj/CaravanPi`
+
+## MagicMirror vorbereiten
+* `cd ~/MagicMirror`
+* `npm install async`
+
+
+* ` cd modules`
+* `git clone https://github.com/Jopyth/MMM-Remote-Control.git`
+* ```cd MMM-Remote-Control```
+* ```npm install```
+
+
+* ```nano ~/MagicMirror/config/config.js``` 
+   * vor dem Modul clock einfügen
+     ```
+     {  
+         module: 'MMM-Remote-Control',
+         // uncomment the following line to show the URL of the remote control on the mirror
+         // position: 'top_bar'
+     },
+     ```
+   * vorhandene Zeilen wie folgt ändern, dabei Ihr IP-Adress-Range nutzen anstatt von 192.168.178 und xx, xy, xz durch spezifische Adressen ersetzen
+     ```
+     address: "0.0.0.0",
+     ipWhitelist: ["127.0.0.1", "::ffff:127.0.0.1", "::1","192.168.178.xx","192.168.178.xy","192.168.178.xz"], 
+     ```
+
+		
+
 
 
 
