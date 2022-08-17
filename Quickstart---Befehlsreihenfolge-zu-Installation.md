@@ -60,7 +60,7 @@ Bitte nutzen Sie diese Befehlsreihenfolge lediglich als Referenz. Arbeiten Sie b
      address: "0.0.0.0",
      ipWhitelist: ["127.0.0.1", "::ffff:127.0.0.1", "::1","192.168.178.xx","192.168.178.xy","192.168.178.xz"], 
      ```
-
+* Neustart des MagicMirror mit `pm2 restart all`
 		
 
 
