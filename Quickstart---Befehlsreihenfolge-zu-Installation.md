@@ -61,6 +61,9 @@ Bitte nutzen Sie diese Befehlsreihenfolge lediglich als Referenz. Arbeiten Sie b
      ipWhitelist: ["127.0.0.1", "::ffff:127.0.0.1", "::1","192.168.178.xx","192.168.178.xy","192.168.178.xz"], 
      ```
 * Neustart des MagicMirror mit `pm2 restart MagicMirror`
+* Prüfen der Logfiles etc. auf Fehler
+
+
 		
 
 
