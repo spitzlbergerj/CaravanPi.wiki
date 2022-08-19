@@ -200,7 +200,12 @@ sudo pip3 install adafruit-circuitpython-mcp230xx
    sudo logrotate --force /etc/logrotate.conf
    ```
 
+### Datensicherung einrichten
+```
+curl https://rclone.org/install.sh | sudo bash
+```
 
+... hier fehlt noch einiges
 
 
 
