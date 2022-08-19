@@ -159,6 +159,21 @@ pm2 restart all
       # Temperature sensor on 1-Wire
       dtoverlay=w1-gpio,gpiopin=18
       ```
+## I2C Bus installieren
+* Pakete installieren
+   ```
+   sudo apt-get install python-smbus i2c-tools
+   ```
+* I2C aktivieren
+   ```sudo nano /boot/config.txt```
+   * suchen dieser Zeilen, aktivieren bzw. zusätzlich eintragen
+      ```
+      dtparam=i2c1=on
+      dtparam=i2c_arm=on
+      ```
+* Raspberry Pi neu starten 
+   ```sudo reboot```
+
 
 
 
