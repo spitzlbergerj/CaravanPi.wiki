@@ -55,7 +55,7 @@ Bitte nutzen Sie diese Befehlsreihenfolge lediglich als Referenz. Arbeiten Sie b
          // position: 'top_bar'
      },
      ```
-   * vorhandene Zeilen wie folgt ändern, dabei Ihr IP-Adress-Range nutzen anstatt von 192.168.178 und xx, xy, xz durch spezifische Adressen ersetzen
+   * vorhandene Zeilen wie folgt ändern, dabei ihre IP-Adress-Range angeben anstatt von 192.168.178 und xx, xy, xz durch spezifische Adressen ersetzen
      ```
      address: "0.0.0.0",
      ipWhitelist: ["127.0.0.1", "::ffff:127.0.0.1", "::1","192.168.178.xx","192.168.178.xy","192.168.178.xz"], 
@@ -63,7 +63,13 @@ Bitte nutzen Sie diese Befehlsreihenfolge lediglich als Referenz. Arbeiten Sie b
 * Neustart des MagicMirror mit `pm2 restart MagicMirror`
 * Prüfen der Logfiles etc. auf Fehler
 
+## Bottle Framework einrichten
+* ```pip3 install bottle```
+* ggf. Anpassungen des Frameworks über ```nano /home/pi/CaravanPi/bottleFramework/bottleCommands.py```
+* ```crontab ~/CaravanPi/.crontabs/crontab-pi-initial```
+* ```sudo reboot```
 
+ 
 		
 
 
