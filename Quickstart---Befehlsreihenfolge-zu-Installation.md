@@ -69,7 +69,11 @@ Bitte nutzen Sie diese Befehlsreihenfolge lediglich als Referenz. Arbeiten Sie b
 * ```crontab ~/CaravanPi/.crontabs/crontab-pi-initial```
 * ```sudo reboot```
 
- 
+## Ein- / Aus- Schalter installieren & aktivieren
+```sudo cp /home/pi/CaravanPi/pishutdown/pishutdown.py /usr/local/bin
+sudo cp /home/pi/CaravanPi/pishutdown/pishutdown.service /etc/systemd/system
+sudo systemctl enable pishutdown
+sudo systemctl start pishutdown
 		
 
 
