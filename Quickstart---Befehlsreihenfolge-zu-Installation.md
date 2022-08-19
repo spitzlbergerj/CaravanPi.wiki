@@ -174,6 +174,31 @@ pm2 restart all
 * Raspberry Pi neu starten 
    ```sudo reboot```
 
+## Lagesensor installieren
+```
+pip3 install adafruit-circuitpython-lis3dh
+pip3 install adafruit-circuitpython-busdevice
+pip3 install adafruit-circuitpython-adxl34x
+```
+
+## GPIO Expander installieren
+```
+sudo pip3 install adafruit-circuitpython-mcp230xx
+```
+
+## Logrotate einrichten
+* Logrotate konfigurieren
+   ```sudo nano /boot/config.txt```
+   * am Ende einfügen
+      ```
+      # CaravanPi
+      include /home/pi/CaravanPi/logrotate/logrotate-CaravanPi.conf
+      ```
+* Logratate vorbereiten und starten
+   ```
+   sudo chown root.root /home/pi/CaravanPi/logrotate/logrotate-CaravanPi.conf /home/pi/CaravanPi/*/.logrotate.conf /home/pi/CaravanPi/.*/.logrotate.conf
+   sudo logrotate --force /etc/logrotate.conf
+   ```
 
 
 
