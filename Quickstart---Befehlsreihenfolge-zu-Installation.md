@@ -117,28 +117,19 @@ chmod 666 ~/CaravanPi/defaults/dimensionsCaravan ~/CaravanPi/defaults/gasScaleDe
 ```
 cd ~/MagicMirror/modules
 git clone https://github.com/spitzlbergerj/MMM-CaravanPiTemperature
-cd MMM-CaravanPiTemperature
-npm install
+cd MMM-CaravanPiTemperature && npm install && cd ..
 
-cd ~/MagicMirror/modules
 git clone https://github.com/spitzlbergerj/MMM-CaravanPiGasWeight
-cd MMM-CaravanPiGasWeight
-npm install
+cd MMM-CaravanPiGasWeight && npm install && cd ..
 
-cd ~/MagicMirror/modules
 git clone https://github.com/spitzlbergerj/MMM-CaravanPiClimate
-cd MMM-CaravanPiClimate
-npm install
+cd MMM-CaravanPiClimate && npm install && cd ..
 
-cd ~/MagicMirror/modules
 git clone https://github.com/spitzlbergerj/MMM-CaravanPiPosition
-cd MMM-CaravanPiPosition
-npm install
+cd MMM-CaravanPiPosition && npm install && cd ..
 
-cd ~/MagicMirror/modules
 git clone https://github.com/spitzlbergerj/MMM-CaravanPiFillLevels
-cd MMM-CaravanPiFillLevels
-npm install
+cd MMM-CaravanPiFillLevels && npm install && cd ..
 
 mv /home/pi/MagicMirror/config/config.js /home/pi/MagicMirror/config/config-ur.js
 cp /home/pi/CaravanPi/MagicMirror/config/config.js /home/pi/MagicMirror/config/config.js
