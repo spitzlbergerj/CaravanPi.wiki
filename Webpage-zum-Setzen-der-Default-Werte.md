@@ -47,7 +47,7 @@ Sieh hierzu auch https://howtoraspberrypi.com/how-to-install-web-server-raspberr
 # Schreibrechte setzen
 Damit der Apache Webserver die Defaultwerte in die entsprechenden Dateien schreiben kann, müssen diese noch die entsprechenden Rechte bekommen. Diese setzen Sie mit folgenden Kommandos:
 ```
-chmod 666 ~/CaravanPi/defaults/dimensionsCaravan ~/CaravanPi/defaults/gasScaleDefaults1 ~/CaravanPi/defaults/adjustmentPosition ~/CaravanPi/temp/testColor
+chmod 666 ~/CaravanPi/defaults/dimensionsCaravan ~/CaravanPi/defaults/gasScaleDefaults1 ~/CaravanPi/defaults/gasScaleDefaults2 ~/CaravanPi/defaults/tankDefaults1 ~/CaravanPi/defaults/tankDefaults2 ~/CaravanPi/defaults/voltageDefaults ~/CaravanPi/defaults/adjustmentPosition ~/CaravanPi/temp/testColor
 ``` 
 Achtung: Diese Schreibrechte müssen bei Updates von CaravanPi ggf. neu gesetzt werden.
 
