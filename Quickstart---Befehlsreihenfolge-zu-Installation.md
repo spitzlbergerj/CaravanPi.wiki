@@ -133,6 +133,8 @@ cd MMM-CaravanPiFillLevels && npm install && cd ..
 
 mv /home/pi/MagicMirror/config/config.js /home/pi/MagicMirror/config/config-ur.js
 cp /home/pi/CaravanPi/MagicMirror/config/config.js /home/pi/MagicMirror/config/config.js
+
+pm2 restart all
 ```
 
 ## Temperatursensoren installieren
