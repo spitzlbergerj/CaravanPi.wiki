@@ -113,6 +113,37 @@ sudo apt install php php-mbstring
 chmod 666 ~/CaravanPi/defaults/dimensionsCaravan ~/CaravanPi/defaults/gasScaleDefaults1 ~/CaravanPi/defaults/gasScaleDefaults2 ~/CaravanPi/defaults/tankDefaults1 ~/CaravanPi/defaults/tankDefaults2 ~/CaravanPi/defaults/voltageDefaults ~/CaravanPi/defaults/adjustmentPosition ~/CaravanPi/temp/testColor
 ```
 
+## alle MagicMirror Module für die Sensoren installieren
+```
+cd ~/MagicMirror/modules
+git clone https://github.com/spitzlbergerj/MMM-CaravanPiTemperature
+cd MMM-CaravanPiTemperature
+npm install
+
+cd ~/MagicMirror/modules
+git clone https://github.com/spitzlbergerj/MMM-CaravanPiGasWeight
+cd MMM-CaravanPiGasWeight
+npm install
+
+cd ~/MagicMirror/modules
+git clone https://github.com/spitzlbergerj/MMM-CaravanPiClimate
+cd MMM-CaravanPiClimate
+npm install
+
+cd ~/MagicMirror/modules
+git clone https://github.com/spitzlbergerj/MMM-CaravanPiPosition
+cd MMM-CaravanPiPosition
+npm install
+
+cd ~/MagicMirror/modules
+git clone https://github.com/spitzlbergerj/MMM-CaravanPiFillLevels
+cd MMM-CaravanPiFillLevels
+npm install
+
+mv /home/pi/MagicMirror/config/config.js /home/pi/MagicMirror/config/config-ur.js
+cp /home/pi/CaravanPi/MagicMirror/config/config.js /home/pi/MagicMirror/config/config.js
+```
+
 ## Temperatursensoren installieren
 * 1-wire vorbereiten
    ```
