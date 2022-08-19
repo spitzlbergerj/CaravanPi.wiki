@@ -27,7 +27,7 @@ Für mein Google Drive mache ich nachfolgende Eingaben. Bitte beachten Sie, dass
 ```
 n/s/q> n
 name> MeinGoogleDrive
-storage> 13
+storage> 18 <Google Drive> (bitte kontrollieren, ändert sich von Version zu Version)
 client_id> IhreGeheimeClientID
 client_secret> IhrGemeinesPasswort
 scope> 1 
@@ -53,7 +53,7 @@ Um lokale Daten auf einen externen Speicher zu synchronisieren, richten wir nun 
 rclone config
 n/s/q> n
 name> CaravanPi
-storage> 19 <Local Disk>
+storage> 28 <Local Disk> (bitte kontrollieren, ändert sich von Version zu Version)
 nounc> <leer lassen>
 Edit advanced config? <leer lassen>
 Remote config, Use auto config? yes this is OK
