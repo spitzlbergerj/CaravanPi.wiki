@@ -56,6 +56,11 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 ### Raspberry stabilisieren
 * [**Log-Daten beschränken**](Logdaten-Dateigrößen-beschränken)
 * [**Datensicherung**](Datensicherung)
+### Grafische Auswertungen
+* [**Vorüberlegungen**](Vorüberlegungen-zu-grafischen-Auswertungen)
+* [**MariaDB installieren**](MariaDB-installieren)
+* [**Grafana installieren**](Grafana-installieren)
+* [**Grafana auf MagicMirror anzeigen**](Grafana-auf-MagicMirror-anzeigen)
 ### Platine entwerfen
 * [**Vorüberlegungen**](Vorüberlegungen-zur-Platine)
 * [**Design**](Platinen-Design)
