@@ -17,7 +17,25 @@ Bei der Länge über alles ist die Entfernung vom Auflagepunkt der hinteren Stü
 
 ![CaravanPi - Dimensionen Caravan](https://raw.githubusercontent.com/spitzlbergerj/CaravanPi/master/html/img/CaravanPiLagesensor.png)
 
-## Toleranzen
+Benötigt werden die Maße für:
+- Abstand des Sensors von der rechten Seite
+- Abstand des Sensors von der Vorderseite
+- Abstand des Sensors von der Fahrgestell-Achse (positiv falls Sensor hinter der Achse verbaut ist, ansonsten negativ)
 
+## Toleranzen
+Der Lagesensor ist sehr empfinglich. Bereits das Vibrieren, das der Kompessor einer Klimaanlage im Caravan auslöst, wird vom Sensor registriert werden. Daher müssen Toleranzwerte definiert werden, die in der weiteren Verarbeitung ignoriert werden sollen.
+
+Benötigt werden folgende Angaben:
+- Toleranz in Quer-Richtung (x)
+- Toleranz in Längs-Richtung (y)
+
+Desweiteren sollen die LEDS beim Ausrichten des Caravan ab einer bestimmten Annäherung an die horizontale Lage zu blinken beginnen.
+- Annäherungswert Quer (x)
+- Annäherungswert Längs (y)
 
 ## Kalibrierung
+Schließlich müssen die Werte bestimmt werden, die die optimale horizontale Ausrichtung des Caravan identifizieren. Diese werden durch eine Kalibrierung ermittelt.
+
+- Horizontalwert Quer (x)
+- Horizontalwert Längs (y)
+- Horizontalwert Senkrechte (z)
