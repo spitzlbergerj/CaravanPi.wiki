@@ -15,4 +15,13 @@ sudo /bin/systemctl enable grafana-server
 sudo /bin/systemctl start grafana-server
 ```
 
+Aufrufen mit
+
+http://192.168.178.139:3000
+default username admin
+default password admin
+
+Passwort neu vergeben
+
+
 
