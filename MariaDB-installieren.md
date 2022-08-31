@@ -91,9 +91,21 @@ SHOW COUNT(*) WARNINGS
 
 Importieren vorhandener Werte aus bisherigen Daten-Dateien
 Achtung, vorher prüfen, ob keine Leerzeilen drin sind.
+
+Kühlschrank Temperaturen
 ```
 LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/28-012032d4dd5a' INTO TABLE temperaturen FIELDS TERMINATED BY ' ';
 LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/28-012033251e15' INTO TABLE temperaturen FIELDS TERMINATED BY ' ';
 LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/28-01203392085f' INTO TABLE temperaturen FIELDS TERMINATED BY ' ';
 
+```
+
+Klimasensoren
+```
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/BME280-96-118' INTO TABLE klimawerte FIELDS TERMINATED BY ' ';
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/BME280-96-118.1' INTO TABLE klimawerte FIELDS TERMINATED BY ' ';
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/BME280-96-118.2' INTO TABLE klimawerte FIELDS TERMINATED BY ' ';
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/BME280-96-119' INTO TABLE klimawerte FIELDS TERMINATED BY ' ';
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/BME280-96-119.1' INTO TABLE klimawerte FIELDS TERMINATED BY ' ';
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/BME280-96-119.2' INTO TABLE klimawerte FIELDS TERMINATED BY ' ';
 ```
