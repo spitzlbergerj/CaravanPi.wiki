@@ -52,6 +52,8 @@ CREATE DATABASE CaravanPiValues;
 ```
 
 
+alles weitere kann auch in phpmyadmin komfortabel durchgeführt werden
+
 Erzeugen der Tabellen für den CaravanPi
 ```
 create table temperaturen (sensor_id VARCHAR(20) NOT NULL, zeitstempel TIMESTAMP NOT NULL, temperatur FLOAT(10,2) NOT NULL);
