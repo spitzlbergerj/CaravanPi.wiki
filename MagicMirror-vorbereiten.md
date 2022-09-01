@@ -31,27 +31,32 @@ Nach der Definition des Moduls "updatenotification" und vor der Definition des M
 Um die Website des Moduls MMM-RemoteControl erreichen zu können, müssen wir die config.js des MagicMirror noch anpassen. Ändern Sie in den ersten Zeilen der Datei die Einträge für address und ipWhitelist wie folgt. Ersetzen Sie dabei die IP Adressbereiche gemäß Ihrer Netzwerke:
 ```
 address: "0.0.0.0",		// 0.0.0.0 = webserver is available within the network
-						// ipWhitelist:
-						//		first three entrys = from localhost
-						//		specific IP addresses
-						//		"::ffff:192.168.178.1/120" for all addresses 192.168.178.1 to 192.168.178.255
-						//		192.168.178.x Lustheim
-						//		192.168.177.x Garage Lustheim
-						//		192.168.168.x Caravan WLAN
+				// ipWhitelist:
+				//		first three entrys = from localhost
+				//		specific IP addresses
+				//		"::ffff:192.168.178.1/120" for all addresses 192.168.178.1 to 192.168.178.255
+				//		192.168.178.x Wohnung
+				//		192.168.168.x Caravan WLAN
 ipWhitelist: [
 		"127.0.0.1", 
 		"::ffff:127.0.0.1", 
 		"::1",
 		"::ffff:192.168.178.1/120","192.168.178.1/24",
-		"::ffff:192.168.177.1/120","192.168.177.1/24",
 		"::ffff:192.168.168.1/120","192.168.168.1/24"
 ], 
 ```
-Die Platzhalter xx, xy, xz, usw. ersetzen Sie durch IP Adressen aus Ihrem LAN/WLAN, mit denen Sie auf den MagicMirror zugreifen wollen (Ihr PC, Ihr SmartPhone, ...)
+
+Falls Sie den MagicMirror über eine https Adresse erreichen wollen, ergänzen Sie noch folgendes
+```
+useHttps: false, 	// Support HTTPS or not, default "false" will use HTTP
+httpsPrivateKey: "", 	// HTTPS private key path, only require when useHttps is true
+httpsCertificate: "", 	// HTTPS Certificate path, only require when useHttps is true
+```
+---> hier ist noch eine Ergänzung bzgl. der Dateien notwendig
 
 Nun muss MagicMirror neu gestartet werden. Dies erfolgt am einfachsten mit diesem Kommado
 ```
-pm2 restart mm
+pm2 restart all
 ```
 
 ## Fehler über die Weboberfläche finden
