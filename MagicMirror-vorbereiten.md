@@ -28,10 +28,24 @@ Nach der Definition des Moduls "updatenotification" und vor der Definition des M
 
 ```
 
-Um die Website des Moduls MMM-RemoteControl erreichen zu können, müssen wir die config.js des MagicMirror noch anpassen. Ändern Sie in den ersten Zeilen der Datei die Einträge für address und ipWhitelist wie folgt:
+Um die Website des Moduls MMM-RemoteControl erreichen zu können, müssen wir die config.js des MagicMirror noch anpassen. Ändern Sie in den ersten Zeilen der Datei die Einträge für address und ipWhitelist wie folgt. Ersetzen Sie dabei die IP Adressbereiche gemäß Ihrer Netzwerke:
 ```
-address: "0.0.0.0",
-ipWhitelist: ["127.0.0.1", "::ffff:127.0.0.1", "::1","192.168.178.xx","192.168.178.xy","192.168.178.xz"], 
+address: "0.0.0.0",		// 0.0.0.0 = webserver is available within the network
+						// ipWhitelist:
+						//		first three entrys = from localhost
+						//		specific IP addresses
+						//		"::ffff:192.168.178.1/120" for all addresses 192.168.178.1 to 192.168.178.255
+						//		192.168.178.x Lustheim
+						//		192.168.177.x Garage Lustheim
+						//		192.168.168.x Caravan WLAN
+ipWhitelist: [
+		"127.0.0.1", 
+		"::ffff:127.0.0.1", 
+		"::1",
+		"::ffff:192.168.178.1/120","192.168.178.1/24",
+		"::ffff:192.168.177.1/120","192.168.177.1/24",
+		"::ffff:192.168.168.1/120","192.168.168.1/24"
+], 
 ```
 Die Platzhalter xx, xy, xz, usw. ersetzen Sie durch IP Adressen aus Ihrem LAN/WLAN, mit denen Sie auf den MagicMirror zugreifen wollen (Ihr PC, Ihr SmartPhone, ...)
 
