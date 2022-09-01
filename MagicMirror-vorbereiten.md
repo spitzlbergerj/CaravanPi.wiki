@@ -48,7 +48,7 @@ ipWhitelist: [
 
 Falls Sie den MagicMirror über eine https Adresse erreichen wollen, ergänzen Sie noch folgendes
 ```
-useHttps: false, 	// Support HTTPS or not, default "false" will use HTTP
+useHttps: true, 	// Support HTTPS or not, default "false" will use HTTP
 httpsPrivateKey: "", 	// HTTPS private key path, only require when useHttps is true
 httpsCertificate: "", 	// HTTPS Certificate path, only require when useHttps is true
 ```
