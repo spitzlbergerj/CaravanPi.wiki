@@ -7,26 +7,58 @@ Um die Sensorwerte im MagicMirror anzuzeigen, wird ein spezielles npm-Modul ben�
 npm install async
 ```
 
+# CaravanPi Logo auf MagicMirror anzeigen
+Installieren Sie das zusätzliche Modul
+```
+cd ~/MagicMirror/modules
+git clone https://github.com/frdteknikelektro/MMM-SimpleLogo.git
+```
+
+Editieren Sie das Konfigurationsfile
+```
+nano ~/MagicMirror/config/config.js 
+```
+Nach der Definition des Moduls "clock" fügen wir ein:
+```
+{
+	module: "MMM-SimpleLogo",
+	position: "top_center",
+	config: {
+		fileUrl: "modules/MMM-SimpleLogo/public/CaravanPi-Logo.png",
+		width: "220px", 
+		position: "center",
+		text: "",
+	}
+},		
+
+```
+
+Nun kopieren wir noch das Logo an die richtige Stelle: 
+```
+cp ~/CaravanPi/images/CaravanPi-Logo.png ~/MagicMirror/modules/MMM-SimpleLogo/public/CaravanPi-Logo.png
+```
+
 # MagicMirror stabilisieren, Fehler beseitigen und um ein nützliches Modul erweitern
 Eventuelle Fehler, die beim Betrieb des MagicMirror auftauchen sind manchmal nicht sofort erkennbar. Daher zeige ich nun auf, wie Fehler beim MagicMirror aufgespürt werden können. Ich nutze dazu zum einen den Chrome Browser und eine SSH Verbindung. In anderer Konstellation sollten die Prüfungen aber ähnlich durchführbar sein
 
 ## nützliches Modul RemoteControl installieren
-Für den magicMirror gibt es ein sehr nützliches Modul, das wir auch für die Fehlersuche einsetzen können: [MMM-RemoteControl](https://github.com/Jopyth/MMM-Remote-Control)
+Für den MagicMirror gibt es ein sehr nützliches Modul, das wir auch für die Fehlersuche einsetzen können: [MMM-RemoteControl](https://github.com/Jopyth/MMM-Remote-Control)
 
 Bitte folgen Sie einfach der Installtionsanleitung auf github. In die config.js des MagicMirror nehmen wir zudem eine Passage auf. Zunächst rufen wir den Editor für die config.js auf:
 
 ```
 nano ~/MagicMirror/config/config.js 
 ```
-Nach der Definition des Moduls "updatenotification" und vor der Definition des Moduls "clock" fügen wir ein:
+Am Ende der Moduldefinitionen, also vor dem abschließenden "] /* modules */" fügen wir ein:
 ```
 {
    module: 'MMM-Remote-Control',
    // uncomment the following line to show the URL of the remote control on the mirror
-   // position: 'top_bar'
+   position: 'bottom_right'
 },		
 
 ```
+Diese Definition wird rechts unten die IP Adresse des MagicMirror anzeigen. Falls Sie diese Anzeige nicht wollen, setzen Sie "//" vor "postiton".
 
 Um die Website des Moduls MMM-RemoteControl erreichen zu können, müssen wir die config.js des MagicMirror noch anpassen. Ändern Sie in den ersten Zeilen der Datei die Einträge für address und ipWhitelist wie folgt. Ersetzen Sie dabei die IP Adressbereiche gemäß Ihrer Netzwerke:
 ```
