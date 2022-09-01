@@ -24,4 +24,20 @@ default password admin
 Passwort neu vergeben
 
 
+Grafana anpassen damit Anzeige auf MagicMirror möglich ist
+```
+sudo nano /etc/grafana/grafana.ini
+```
+Suche nach folgenden Einträgen und ändern wie angegeben (Achtung, vorhandene ";" vor den Zeilen müssen entfernt werden!)
+```
+[auth.anonymous]
+enabled = true 
+org_role = Viewer
+[security]
+allow_embedding = true
+```
+danach grafana neu starten
+```
+sudo /bin/systemctl restart grafana-server
+```
 
