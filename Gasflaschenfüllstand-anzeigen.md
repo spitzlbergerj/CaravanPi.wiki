@@ -5,7 +5,7 @@ Um den Füllstand der Gasflasche am MagicMirror anzeigen zu können, gehen Sie w
 - der Wandlerchip HX711 ist installiert
 
 # Waagenwerte regelmäßig auslesen und aufbereiten
-Damit die Waagenwerte im Magic Mirror angezeigt werden können, müssen diese aus der Wägezelle ausgelesen und aufbereitet werden. Dazu dienst das Python Skript ```/home/pi/CaravanPi/gas-weight/gasScale2file.py```. Diese muss nun regelmäßig gestartet werden. Diese Aufgabe erledigt die crontab des Users pi für uns.
+Damit die Waagenwerte im Magic Mirror angezeigt werden können, müssen diese aus der Wägezelle ausgelesen und aufbereitet werden. Dazu dienst das Python Skript ```/home/pi/CaravanPi/gas-weight/gasScale2file.py -g <nr>```. <nr> steht dabei für die Nummer der Gasflaschenwaage. Sollten Sie mehrere Gasflaschenwaagen betreiben wollen, benötigen Sie für jede Waage einen eigenen Skriptaufruf. Diese muss nun regelmäßig gestartet werden. Diese Aufgabe erledigt die crontab des Users pi für uns.
 
 Fügen Sie an die crontab des Users pi also die entsprechenden Zeilen an. Dazu starten Sie folgendes Kommando
 ```
@@ -15,12 +15,14 @@ Falls Sie gefragt werden, welchen Editor Sie nutzen wollen, wählen Sie am beste
 Fügen Sie dann vor dem Webservice bottleFramework folgende Zeilen ein:
 ```
 # Gasflaschenwaage alle 60 Sekunden auslesen
-* * * * * python3 -u /home/pi/CaravanPi/gas-weight/gasScale2file.py  >/home/pi/CaravanPi/.log/gasScale2file.log 2>&1
+* * * * * python3 -u /home/pi/CaravanPi/gas-weight/gasScale2file.py -g 1 >/home/pi/CaravanPi/.log/gasScale2file.log 2>&1
 
 ```
+Falls Sie mehrere Gassflaschenwaagen haben, fügen Sie weitere Zeilen ein und zählen die Nummern des Parameters -g entsprechend hoch.
+
 Um die Waage erstmalig manuell abzufragen, starten Sie folgendes Kommando
 ```
-python3 /home/pi/CaravanPi/gas-weight/gasScale2file.py
+python3 /home/pi/CaravanPi/gas-weight/gasScale2file.py -g 1
 ```
 
 # Funktionstest Teil 1
@@ -31,7 +33,7 @@ python3 /home/pi/CaravanPi/gas-weight/gasScale2file.py
   Es sollte Ihnen eine Datei angezeigt werden
 - Führen Sie nachfolgendes Kommando aus
   ``` 
-  cat /home/pi/CaravanPi/values/gasScale
+  cat /home/pi/CaravanPi/values/gasScale1
   ```
   Es sollten Ihnen eine Reihe von Zeilen der Form ```gasScale <Datum Zeit> <Gasgewicht> <Gasanteil in %>``` angezeigt werden
 
