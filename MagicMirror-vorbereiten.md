@@ -24,7 +24,7 @@ Nach der Definition des Moduls "clock" fügen wir ein:
 	module: "MMM-SimpleLogo",
 	position: "top_center",
 	config: {
-		fileUrl: "modules/MMM-SimpleLogo/public/CaravanPi-Logo.png",
+		fileUrl: "modules/MMM-SimpleLogo/public/CaravanPi-Logo-weiss.png",
 		width: "220px", 
 		position: "center",
 		text: "",
@@ -35,7 +35,7 @@ Nach der Definition des Moduls "clock" fügen wir ein:
 
 Nun kopieren wir noch das Logo an die richtige Stelle: 
 ```
-cp ~/CaravanPi/images/CaravanPi-Logo.png ~/MagicMirror/modules/MMM-SimpleLogo/public/CaravanPi-Logo.png
+cp ~/CaravanPi/images/CaravanPi-Logo-weiss.png ~/MagicMirror/modules/MMM-SimpleLogo/public/CaravanPi-Logo-weiss.png
 ```
 
 # MagicMirror stabilisieren, Fehler beseitigen und um ein nützliches Modul erweitern
