@@ -60,6 +60,7 @@ Am Ende der Moduldefinitionen, also vor dem abschließenden "] /* modules */" f�
 ```
 Diese Definition wird rechts unten die IP Adresse des MagicMirror anzeigen. Falls Sie diese Anzeige nicht wollen, setzen Sie "//" vor "postiton".
 
+## Zugriffsrechte setzen
 Um die Website des Moduls MMM-RemoteControl erreichen zu können, müssen wir die config.js des MagicMirror noch anpassen. Ändern Sie in den ersten Zeilen der Datei die Einträge für address und ipWhitelist wie folgt. Ersetzen Sie dabei die IP Adressbereiche gemäß Ihrer Netzwerke:
 ```
 address: "0.0.0.0",		// 0.0.0.0 = webserver is available within the network
@@ -78,6 +79,7 @@ ipWhitelist: [
 ], 
 ```
 
+## https konfigurieren
 Falls Sie den MagicMirror über eine https Adresse erreichen wollen, ergänzen Sie noch folgendes
 ```
 useHttps: true, 	// Support HTTPS or not, default "false" will use HTTP
@@ -86,6 +88,7 @@ httpsCertificate: "", 	// HTTPS Certificate path, only require when useHttps is 
 ```
 ---> hier ist noch eine Ergänzung bzgl. der Dateien notwendig
 
+## Neustart
 Nun muss MagicMirror neu gestartet werden. Dies erfolgt am einfachsten mit diesem Kommado
 ```
 pm2 restart all
