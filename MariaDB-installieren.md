@@ -109,3 +109,17 @@ LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/BME280-96-119' INTO TABLE klim
 LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/BME280-96-119.1' INTO TABLE klimawerte FIELDS TERMINATED BY ' ';
 LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/BME280-96-119.2' INTO TABLE klimawerte FIELDS TERMINATED BY ' ';
 ```
+
+Gaswaage
+```
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/gasScale1' INTO TABLE gasfuellgrad FIELDS TERMINATED BY ' ';
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/gasScale1.1' INTO TABLE gasfuellgrad FIELDS TERMINATED BY ' ';
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/gasScale1.2' INTO TABLE gasfuellgrad  FIELDS TERMINATED BY ' ';
+```
+
+Tanks
+```
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/tank1' INTO TABLE tankfuellgrad FIELDS TERMINATED BY ' ';
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/tank1.1' INTO TABLE tankfuellgrad FIELDS TERMINATED BY ' ';
+LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/tank1.2' INTO TABLE tankfuellgrad   FIELDS TERMINATED BY ' ';
+```
