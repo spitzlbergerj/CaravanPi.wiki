@@ -125,3 +125,16 @@ LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/tank1' INTO TABLE tankfuellgra
 LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/tank1.1' INTO TABLE tankfuellgrad FIELDS TERMINATED BY ' ';
 LOAD DATA LOCAL INFILE '/home/pi/CaravanPi/values/tank1.2' INTO TABLE tankfuellgrad   FIELDS TERMINATED BY ' ';
 ```
+
+
+
+
+Testdaten aus vorhandenen erzeugen in myphpadmin
+Erzeugen temperaturen_temp mit testdaten, die vollständige Tage abdecken
+
+```
+UPDATE `temperaturen_temp` SET `zeitstempel`= DATE_ADD(`zeitstempel`, INTERVAL 24 Day) WHERE 1
+INSERT INTO `temperaturen` SELECT * FROM`temperaturen_temp`
+```
+
+mehrmals ausführen
