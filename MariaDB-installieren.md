@@ -138,3 +138,6 @@ INSERT INTO `temperaturen` SELECT * FROM`temperaturen_temp`
 ```
 
 mehrmals ausführen
+
+
+UPDATE `gasfuellgrad_temp` SET `zeitstempel`= DATE_ADD(`zeitstempel`, INTERVAL 2 Day),`gewicht`=`gewicht`-150,`fuellgrad`=`fuellgrad`-5 WHERE 1
