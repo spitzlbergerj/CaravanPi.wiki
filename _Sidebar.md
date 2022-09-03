@@ -59,6 +59,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 ### Grafische Auswertungen
 * NEU XX [**Vorüberlegungen**](Vorüberlegungen-zu-grafischen-Auswertungen)
 * NEU XX [**MariaDB installieren**](MariaDB-installieren)
+* NEU XX [**CaravanPi Datenbank anlegen und füllen**](Datenbank-anlegen-und-füllen)
 * NEU XX [**phpmyadmin installieren**](phpmyadmin-installieren)
 * NEU XX [**Grafana installieren**](Grafana-installieren)
 * NEU XX [**Grafana auf MagicMirror anzeigen**](Grafana-auf-MagicMirror-anzeigen)
