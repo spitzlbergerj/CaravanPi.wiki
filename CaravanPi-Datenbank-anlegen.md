@@ -100,3 +100,5 @@ mehrmals ausführen
 
 
 UPDATE `gasfuellgrad_temp` SET `zeitstempel`= DATE_ADD(`zeitstempel`, INTERVAL 2 Day),`gewicht`=`gewicht`-150,`fuellgrad`=`fuellgrad`-5 WHERE 1
+UPDATE `gasfuellgrad` SET `zeitstempel`=`zeitstempel`,`gewicht`=2860-150-120-75-180-130-150-75-120 WHERE `zeitstempel` > "2022-09-14 17:00:00"
+
