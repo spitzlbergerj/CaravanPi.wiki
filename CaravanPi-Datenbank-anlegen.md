@@ -38,6 +38,11 @@ create table defaults_tanks (tank_id VARCHAR(20) NOT NULL PRIMARY KEY, level_1_l
 create table defaults_spannung (quellen_id VARCHAR(20) NOT NULL PRIMARY KEY, level_1_volt FLOAT(10,2) NOT NULL, level_2_volt FLOAT(10,2) NOT NULL, level_3_volt FLOAT(10,2) NOT NULL);
 ```
 
+Datenbank Struktur
+
+
+
+
 Ausgeben von Warnings und Errors einschalten
 ```
 SHOW WARNINGS [LIMIT [offset,] row_count]
