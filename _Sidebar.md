@@ -63,6 +63,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 * NEU XX [**phpmyadmin installieren**](phpmyadmin-installieren)
 * NEU XX [**Grafana installieren**](Grafana-installieren)
 * NEU XX [**Grafana auf MagicMirror anzeigen**](Grafana-auf-MagicMirror-anzeigen)
+* NEU XX [**Pythonzugriff auf MariaDB**](Pythonzugriff-auf-MariaDB)
 ### Platine entwerfen
 * [**Vorüberlegungen**](Vorüberlegungen-zur-Platine)
 * [**Design**](Platinen-Design)
