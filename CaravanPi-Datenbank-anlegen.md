@@ -5,6 +5,11 @@ sudo mysql -uroot -p
 CREATE DATABASE CaravanPiValues;
 ```
 
+Unserem User alle Rechte geben
+```
+GRANT ALL PRIVILEGES ON CaravanPiValues.* TO 'caravanpi'@'localhost';
+FLUSH PRIVILEGES;
+```
 
 alles weitere kann auch in phpmyadmin komfortabel durchgeführt werden
 
