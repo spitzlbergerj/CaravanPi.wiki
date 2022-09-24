@@ -1,21 +1,25 @@
+gemäß https://raspberrytips.com/install-mariadb-raspberry-pi/
+
+Raspberry OS auf aktuellen Stand bringen
 ```
 sudo apt update
 sudo apt upgrade
-sudo apt install mariadb-server
-
-mysql
-
-sudo mysql_secure_installation
-
-
 ```
 
+MariaDB installieren
+```
+sudo apt install mariadb-server
+```
 
-neuer User
+MariaDB und root User sicher machen
+```
+sudo mysql_secure_installation
+```
+
+neuen User anlegen
 ```
 CREATE USER 'caravanpi'@'localhost' IDENTIFIED BY 'caravanpi';
-GRANT ALL PRIVILEGES ON CaravanPiValues.* TO 'caravanpi'@'localhost';
-FLUSH PRIVILEGES;
+
 
 ```
 
