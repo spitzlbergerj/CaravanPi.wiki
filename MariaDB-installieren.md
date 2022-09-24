@@ -34,6 +34,8 @@ SET PASSWORD FOR 'caravanpi'@'localhost' = PASSWORD('diesisteinsehrgeheimespassw
 
 Nützliche Kommandos zur Administration von Datenbanken und Tabellen
 ```
+SELECT User FROM mysql.user;
+
 SHOW DATABASES;
 use <datenbank_name>;
 
