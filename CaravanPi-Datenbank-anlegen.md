@@ -11,6 +11,12 @@ GRANT ALL PRIVILEGES ON CaravanPiValues.* TO 'caravanpi'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
+Einloggen als User caravanpi direkt in die Datenbank CaravanPiValues
+```
+sudo mysql -ucaravanpi -p CaravanPiValues
+```
+
+
 alles weitere kann auch in phpmyadmin komfortabel durchgeführt werden
 
 Erzeugen der Tabellen für den CaravanPi
