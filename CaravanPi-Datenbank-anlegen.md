@@ -11,6 +11,8 @@ GRANT ALL PRIVILEGES ON CaravanPiValues.* TO 'caravanpi'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
+Achtung, falls der Zugriff (auch) von einem anderen System aus möglich sein soll, bitte nachfolgenden Artikel beachten: https://webdock.io/en/docs/how-guides/database-guides/how-enable-remote-access-your-mariadbmysql-database
+
 Einloggen als User caravanpi direkt in die Datenbank CaravanPiValues
 ```
 sudo mysql -ucaravanpi -p CaravanPiValues
