@@ -56,14 +56,6 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 ### Raspberry stabilisieren
 * [**Log-Daten beschränken**](Logdaten-Dateigrößen-beschränken)
 * [**Datensicherung**](Datensicherung)
-### Grafische Auswertungen
-* NEU XX [**Vorüberlegungen**](Vorüberlegungen-zu-grafischen-Auswertungen)
-* NEU XX [**MariaDB installieren**](MariaDB-installieren)
-* NEU XX [**CaravanPi Datenbank anlegen**](CaravanPi-Datenbank-anlegen)
-* NEU XX [**phpmyadmin installieren**](phpmyadmin-installieren)
-* NEU XX [**Grafana installieren**](Grafana-installieren)
-* NEU XX [**Grafana auf MagicMirror anzeigen**](Grafana-auf-MagicMirror-anzeigen)
-* NEU XX [**Pythonzugriff auf MariaDB**](Pythonzugriff-auf-MariaDB)
 ### Platine entwerfen
 * [**Vorüberlegungen**](Vorüberlegungen-zur-Platine)
 * [**Design**](Platinen-Design)
@@ -87,7 +79,21 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 ### CaravanPi Updates
 * [**XX CaravanPi aus github updaten**](CaravanPi-aus-github-updaten)
 
+## Erweiterungen
 
+### Grafische Auswertungen
+* NEU XX [**Vorüberlegungen**](Vorüberlegungen-zu-grafischen-Auswertungen)
+* NEU XX [**MariaDB installieren**](MariaDB-installieren)
+* NEU XX [**CaravanPi Datenbank anlegen**](CaravanPi-Datenbank-anlegen)
+* NEU XX [**phpmyadmin installieren**](phpmyadmin-installieren)
+* NEU XX [**Grafana installieren**](Grafana-installieren)
+* NEU XX [**Grafana auf MagicMirror anzeigen**](Grafana-auf-MagicMirror-anzeigen)
+* NEU XX [**Pythonzugriff auf MariaDB**](Pythonzugriff-auf-MariaDB)
+
+### weitere Sensoren
+* NEU XX [**230V Eingang prüfen**](230V-Eingang-prüfen)
+* NEU XX [**12V Batterie prüfen**](12V-Batterie-prüfen)
+* NEU XX [**Gassensor**](Gassensor)
 
 ## English Instructions
 not up to date, no longer edited!
