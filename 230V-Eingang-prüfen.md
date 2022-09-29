@@ -5,7 +5,9 @@
 
 Quellen:
 https://www.rc-modellbau-portal.de/index.php?threads/230v-220v-wechselspannung-ac-pegel-mit-einem-arduino-erkennen.6105/
+
 https://funduinoshop.com/bauelemente/taster-und-schalter/optokoppler/220v-optokoppler-ttl-ac-220v-isolation-modul-scm-test-board
+
 https://www.amazon.de/DollaTek-Mikrocontroller-Optokoppler-Isolationsmodul-Testkarte/dp/B08HQ7K14H/ref=sr_1_5?keywords=Optokoppler-230V&qid=1664455317&qu=eyJxc2MiOiI0LjA2IiwicXNhIjoiMi4yMiIsInFzcCI6IjEuMzUifQ%3D%3D&sr=8-5
 
 
