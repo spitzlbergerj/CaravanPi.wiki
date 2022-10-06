@@ -89,6 +89,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 * NEU XX [**Grafana installieren**](Grafana-installieren)
 * NEU XX [**Grafana auf MagicMirror anzeigen**](Grafana-auf-MagicMirror-anzeigen)
 * NEU XX [**Pythonzugriff auf MariaDB**](Pythonzugriff-auf-MariaDB)
+* NEU XX [**Problembehandlung MariaDB, Grafana**](Problembehandlung-mariadb-grafana)
 
 ### weitere Sensoren
 * NEU XX [**230V Eingang prüfen**](230V-Eingang-prüfen)
