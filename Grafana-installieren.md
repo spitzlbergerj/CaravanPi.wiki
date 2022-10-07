@@ -15,6 +15,8 @@ sudo /bin/systemctl enable grafana-server
 sudo /bin/systemctl start grafana-server
 ```
 
+Das Startskript wird dadurch in  /etc/init.d/grafana-server angelegt
+
 Aufrufen mit
 
 http://192.168.178.139:3000
