@@ -6,7 +6,7 @@
 change the [date_formats] section of the Grafana config file. For Linux this is usually /etc/grafana/grafana.ini
 
 For example some of the values you can set:
-
+```
 [date formats]
 full_date = DD/MM/YYYY HH:mm:ss
 interval_day = MM/DD
@@ -15,6 +15,8 @@ interval_minute = HH:mm
 interval_month = YYYY-MM
 interval_second = HH:mm:ss
 interval_year = YYYY
+```
+ACHTUNG: ";" am Anfang der Zeilen entfernen!
 
 More info:
 [Configuration 534](https://grafana.com/docs/grafana/latest/administration/configuration/#date_formats)
