@@ -51,6 +51,14 @@ chmod 666 ~/CaravanPi/defaults/dimensionsCaravan ~/CaravanPi/defaults/gasScaleDe
 ``` 
 Achtung: Diese Schreibrechte müssen bei Updates von CaravanPi ggf. neu gesetzt werden.
 
+# Ausführungsrechte setzen
+Damit der Apache Webserver die Skripte starten kann, müssen alle php Skripte das Ausführungsrecht haben:
+```
+chmod +x ~/CaravanPi/*.php
+``` 
+Achtung: Diese Rechte müssen bei Updates von CaravanPi ggf. neu gesetzt werden.
+
+
 # Funktionstest
 - Rufen Sie die folgende Website auf
    ```
