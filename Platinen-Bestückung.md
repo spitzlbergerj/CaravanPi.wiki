@@ -4,6 +4,8 @@
 # aktuelle Platinen ab V5
 Die Platine V5 wird bereits beim Platinenhersteller mit SMD Bauteilen vollständig bestückt. 
 
+![CaravanPi - Platine V5](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/doku/CaravanPi-Platine-V5-Fraont-Back.jpg)
+
 Danach sind noch folgende Bauteile aufzulöten (Einkauf-Links sind Beispiele mit Stand Juli 2023)
 
 - Wannenstecker 40 Pins ([Amazon](https://www.amazon.de/POPESQ%C2%AE-2-54mm-Buchse-polig-Gerade/dp/B07831BHYK/ref=sr_1_5?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3E3H36RUP5PIA&keywords=wannenstecker+40&qid=1690359096&sprefix=wannenstecker+%2Caps%2C254&sr=8-5), [Reichelt](https://www.reichelt.de/wannenstecker-40-polig-gerade-wsl-40g-p22834.html?&trstct=pos_2&nbc=1))
