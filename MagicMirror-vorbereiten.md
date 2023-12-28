@@ -4,6 +4,7 @@ Nun sollte also der Raspberry Pi stabil laufen, der MagicMirror sollte zuverläs
 
 Um die Sensorwerte im MagicMirror anzuzeigen, wird ein spezielles npm-Modul benötigt. Dieses muss zwingend installiert werden. Dazu führen Sie folgendes Kommando aus:
 ```
+cd ~/MagicMirror
 npm install async
 ```
 
