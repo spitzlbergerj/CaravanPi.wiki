@@ -1,5 +1,7 @@
 Nun sollte also der Raspberry Pi stabil laufen, der MagicMirror sollte zuverlässig starten und die CaranvanPi Software ist auf dem Raspberry grundsätzlich verfügbar. Es ist Zeit, dieses Grundsystem nun zu festigen und stabil aufzustellen. 
 
+Falls der MagicMirror anzeigt, dass er ein Update benötigt, dann finden Sie die Anweisungen hierzu auf dieser Seite unten
+
 # zusätzliches npm Modul installieren
 
 Um die Sensorwerte im MagicMirror anzuzeigen, wird ein spezielles npm-Modul benötigt. Dieses muss zwingend installiert werden. Dazu führen Sie folgendes Kommando aus:
@@ -147,3 +149,9 @@ anzeigen. Um fortlaufende Updates dieser Datei zu sehen, führen Sie folgendes K
 tail -f mm-error.log
 ```
 Im besten Fall ist diese Datei leer. Dann funktioniert der MagicMirror aus Sicht der node-helper fehlerfrei.
+
+
+# Update des MagicMirror
+Hierzu hat @sdetweil eine Reihe von Skripts erstellt, die das Update zuverlässig erledigen
+siehe https://github.com/sdetweil/MagicMirror_scripts
+
