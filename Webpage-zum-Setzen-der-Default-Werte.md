@@ -7,7 +7,6 @@ Um den CaravanPi schließlich nutzen zu können, ohne dass manuell in die Python
 
 # Webserver installieren
 Um eine Website anzeigen zu können, muss zunächst ein Webserver installiert werden. 
-_(Es ist mir leider nicht gelungen, den Webserver zu nutzen, den der MagicMirror nutzt. Vielleicht hat dazu ja jemand noch eine Idee, dann könnte man sich ggf. die Installation des Apache Webserver sparen.)_
 
 Der Apache Webserver wird mit nachfolgenden Kommandos installiert:
 
