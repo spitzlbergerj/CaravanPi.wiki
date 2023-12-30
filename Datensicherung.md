@@ -11,7 +11,34 @@ Die nachfolgend dargestellte Datensicherung speichert nachfolgende Dateien auf e
 - das shutdown Skript des Ein/Aus-Tasters
 - das Backup Skript selbst
 
-# Installieren und Konfigurieren
+# Backup Skript installieren
+Ich habe inzwischen ein eigenes github Repository erstellt, das sich mit der Sicherung meiner Raspberrys beschäftigt. Dieses nutze ich nun auch für die Sicherung meiner CaravanPis
+
+Das Repository ist zu finden unter [https://github.com/spitzlbergerj/Raspberry-Pi-Backup-Cloud](https://github.com/spitzlbergerj/Raspberry-Pi-Backup-Cloudhttps://github.com/spitzlbergerj/Raspberry-Pi-Backup-Cloud)
+Bitte den Instruktionen dort folgen.
+
+Die Konfigurationsdatei backup_name.txt sieht dann bei mir so aus
+```
+CaravanPiSSD
+15
+Sharepoint
+Backup/Geraete/Raspberry
+```
+
+Die Konfigurationsdatei backup_dirs.txt sieht dann bei mir so aus
+```
+/home/pi/CaravanPi/defaults
+/home/pi/MagicMirror/css/custom.css
+/home/pi/MagicMirror/config/config.js
+/usr/local/bin/pishutdown.py
+```
+
+Das zusätzliche Backupskript backup2ndScript.sh muss um die Sicherung der MariaDB Datenbank ergänzt werden. Wie das geht erläutere ich im Kapitel MariaDB
+
+
+Die nachfolgende Dokumentation bezieht sich auf das alte Backup Verfahren, das inzwischen obsolet geworden ist.
+
+# ALT -- Installieren und Konfigurieren
 ## rclone installieren und konfigurieren
 Das Skript rclone wird über nachfolgendes Kommando installiert:
 ```
