@@ -23,9 +23,9 @@ alles weitere kann auch in phpmyadmin komfortabel durchgeführt werden
 
 Erzeugen der Tabellen für den CaravanPi
 ```
-create table temperaturen (sensor_id VARCHAR(20) NOT NULL, zeitstempel TIMESTAMP NOT NULL, temperatur FLOAT(10,2) NOT NULL);
+create table temperatursensor (sensor_id VARCHAR(20) NOT NULL, zeitstempel TIMESTAMP NOT NULL, temperatur FLOAT(10,2) NOT NULL);
 
-create table klimawerte (sensor_id VARCHAR(20) NOT NULL, zeitstempel TIMESTAMP NOT NULL, temperatur FLOAT(10,2) NOT NULL, luftdruck FLOAT(10,2) NOT NULL, luftfeuchtigkeit FLOAT(10,2) NOT NULL);
+create table klimasensor (sensor_id VARCHAR(20) NOT NULL, zeitstempel TIMESTAMP NOT NULL, temperatur FLOAT(10,2) NOT NULL, luftdruck FLOAT(10,2) NOT NULL, luftfeuchtigkeit FLOAT(10,2) NOT NULL);
 
 create table gasfuellgrad (sensor_id VARCHAR(20) NOT NULL, zeitstempel TIMESTAMP NOT NULL, gewicht FLOAT(10,0) NOT NULL, fuellgrad FLOAT(10,0) NOT NULL);
 
@@ -35,20 +35,8 @@ create table tankfuellgrad (tank_id VARCHAR(20) NOT NULL, zeitstempel TIMESTAMP 
 
 create table spannung (quellen_id VARCHAR(20) NOT NULL, zeitstempel TIMESTAMP NOT NULL, spannung FLOAT(15,3) NOT NULL);
 
+create table raspberrypi (zeitstempel TIMESTAMP NOT NULL, cpu_temp FLOAT(15,2) NOT NULL, gpu_temp FLOAT(15,2) NOT NULL, cpu_usage FLOAT(15,2) NOT NULL, ram_usage FLOAT(15,2) NOT NULL, disk_usage FLOAT(15,2) NOT NULL, net_traffic_MB FLOAT(15,2) NOT NULL, process_count FLOAT(15,2) NOT NULL);
 
-
-
-create table defaults_CaravanPi (schreibe_datenbank BOOLEAN NOT NULL, schreibe_dateien BOOLEAN NOT NULL, anzahl_waagen INT UNSIGNED NOT NULL, anzahl_tanks INT UNSIGNED NOT NULL);
-
-create table defaults_ausrichtung (horizontal_x FLOAT(10,2) NOT NULL, horizontal_y FLOAT(10,2) NOT NULL, horizontal_z FLOAT(10,2) NOT NULL, toleranz_x FLOAT(10,2) NOT NULL, toleranz_y FLOAT(10,2) NOT NULL, annaeherung_x FLOAT(10,2) NOT NULL, annaeherung_y FLOAT(10,2) NOT NULL, sensorabstand_nach_rechts FLOAT(10,2) NOT NULL, sensorabstand_nach_vorne FLOAT(10,2) NOT NULL, sensorabstand_zur_achse FLOAT(10,2) NOT NULL);
-
-create table defaults_abmessungen (laenge_ueber_alles FLOAT(10,2) NOT NULL, laenge_aufbau FLOAT(10,2) NOT NULL, breite FLOAT(10,2) NOT NULL);
-
-create table defaults_gaswaagen (sensor_id VARCHAR(20) NOT NULL PRIMARY KEY, leergewicht_gasflasche FLOAT(10,2) NOT NULL, max_gas_fuellgewicht FLOAT(10,2) NOT NULL, gpio_pin_out INT UNSIGNED NOT NULL, gpio_pin_sck INT UNSIGNED NOT NULL, hx711_channel INT UNSIGNED NOT NULL, referenz_wert INT UNSIGNED NOT NULL);
-
-create table defaults_tanks (tank_id VARCHAR(20) NOT NULL PRIMARY KEY, level_1_liter INT UNSIGNED NOT NULL, level_2_liter INT UNSIGNED NOT NULL, level_3_liter INT UNSIGNED NOT NULL, level_4_liter INT UNSIGNED NOT NULL);
-
-create table defaults_spannung (quellen_id VARCHAR(20) NOT NULL PRIMARY KEY, level_1_volt FLOAT(10,2) NOT NULL, level_2_volt FLOAT(10,2) NOT NULL, level_3_volt FLOAT(10,2) NOT NULL);
 ```
 
 Datenbank Struktur
