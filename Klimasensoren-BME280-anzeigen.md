@@ -13,12 +13,27 @@ crontab -e
 ```
 Falls Sie gefragt werden, welchen Editor Sie nutzen wollen, wählen Sie am besten ```nano```.
 Fügen Sie dann vor dem Webservice bottleFramework nachfolgende Zeilen ein. Bitte achten Sie auf die richtigen I2C-Adresse, falls Sie nur eine Zeile für einen Sensor einfügen:
+
+ab Version 2.0
+```
+# Klimasensoren alle 60 Sekunden auslesen
+* * * * * python3 -u /home/pi/CaravanPi/climate/climate2file.py -i 76 >/home/pi/CaravanPi/.log/climate2file76.log 2>&1
+* * * * * python3 -u /home/pi/CaravanPi/climate/climate2file.py -i 77 >/home/pi/CaravanPi/.log/climate2file77.log 2>&1
+```
+
+bis Version 1.9
 ```
 # Klimasensoren alle 60 Sekunden auslesen
 * * * * * python3 -u /home/pi/CaravanPi/climate/climate2file.py 76 1  >/home/pi/CaravanPi/.log/climate2file76.log 2>&1
 * * * * * python3 -u /home/pi/CaravanPi/climate/climate2file.py 77 1  >/home/pi/CaravanPi/.log/climate2file77.log 2>&1
 ```
+
 Um die Klimasensoren erstmalig manuell abzufragen, starten Sie folgende Kommandos
+```
+python3 /home/pi/CaravanPi/climate/climate2file.py -i 76 -f -s
+python3 /home/pi/CaravanPi/climate/climate2file.py -i 77 -f -s
+```
+bzw. bis Version 1.9
 ```
 python3 /home/pi/CaravanPi/climate/climate2file.py 76 1
 python3 /home/pi/CaravanPi/climate/climate2file.py 77 1
