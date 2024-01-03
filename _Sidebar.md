@@ -92,6 +92,12 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 * NEU XX [**Pythonzugriff auf MariaDB**](Pythonzugriff-auf-MariaDB)
 * NEU XX [**Problembehandlung MariaDB, Grafana**](Problembehandlung-mariadb-grafana)
 
+### Statuswebsite
+* NEU XX [**Vorüberlegungen**](Vorüberlegungen-zur-Statuswebsite)
+* NEU XX [**Flask installieren**](Flask-installieren)
+* NEU XX [**Status-Website einrichten**](statuswebsite-einrichten)
+* NEU XX [**vorhandene Websites migrieren**](vorhandene-websites-migrieren)
+
 ### weitere Sensoren
 * NEU XX [**230V Eingang prüfen**](230V-Eingang-prüfen)
 * NEU XX [**12V Batterie prüfen**](12V-Batterie-prüfen)
