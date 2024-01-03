@@ -13,6 +13,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 [**Home (deutsch)**](Home) - [**Home (english)**](Wiki-Home-english)   
 
 ### Updates
+* [**Update auf V2.9**](V-2.0-Update)
 * [**Update auf V1.1**](V-1.1-Update)
 
 ### Quick start
