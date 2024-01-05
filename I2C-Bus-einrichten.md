@@ -4,7 +4,8 @@ Die Klimasensoren werden über den I2C Bus angeschlossen. Auch die GPIO Extender
 Um den I2C-Bus über Python ansprechen zu können, müssen zunächst die entsprechenden Bibliotheken geladen bzw. aktualisiert werden:
 
 ```
-sudo apt-get install python-smbus i2c-tools
+pip install smbus2
+sudo apt-get install i2c-tools
 ```
 
 Das Laden der Module erfolgt über die ```/boot/config.txt```. Diese muss ggf. erweitert werden. Dazu editieren Sie die Datei mit
