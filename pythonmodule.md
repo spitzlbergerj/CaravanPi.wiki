@@ -7,7 +7,7 @@ sudo apt-get install i2c-tools
 ```
 
 # Library für den BME680 installieren
-ACHTUNG: Nur falls Sie den BME680 statt dem BME280 verwenden!
+ACHTUNG: Nur falls Sie den BME680 statt dem BME280 verwenden!  
 Für den Klimasensor BME680 - ich nutze [diesen Sensor von pimoroni.com](https://shop.pimoroni.com/products/bme680-breakout) ([github](https://github.com/pimoroni/bme680-python), [Pimoroni-learn](https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-bme680-breakout) - muss eine Library installiert werden. Dies machen Sie mit folgendem Kommando:
 
 ```
