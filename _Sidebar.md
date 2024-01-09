@@ -9,6 +9,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 [**Vorwort**](Vorwort)  
 [**Schaltpläne**](Schaltpläne)  
 [**Bauteile / Hardware**](Bauteile) 
+[**Python Module**](pythonmodule)
 
 [**Home (deutsch)**](Home) - [**Home (english)**](Wiki-Home-english)   
 
