@@ -29,7 +29,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 * [**MagicMirror installieren**](MagicMirror-installieren)
 * [**CaravanPi Skripte installieren**](Caravan-Pi-Skripte-installieren)
 * [**MagicMirror vorbereiten & updaten**](MagicMirror-vorbereiten-und-updaten)
-* [**Bottle Framework installieren**](Bottle-Framework-installieren)
+* [**Bottle Framework installieren - obsolet V2**](Bottle-Framework-installieren-‐-obsolet-ab-V2)
 * [**Ein-/Aus-Schalter installieren**](Hardware-Taster-als-Ein-Aus-Schalter)
 * [**Bewegungsmelder installieren**](Bewegungsmelder-installieren)
 * [**Hupe/Buzzer installieren**](Hupe-Buzzer-installieren)
