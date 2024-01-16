@@ -28,7 +28,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 * [**Raspberry Pi OS installieren und initial konfigurieren**](Raspberry-Pi-OS-installieren)
 * [**MagicMirror installieren**](MagicMirror-installieren)
 * [**CaravanPi Skripte installieren**](Caravan-Pi-Skripte-installieren)
-* [**MagicMirror vorbereiten**](MagicMirror-vorbereiten-und-updaten)
+* [**MagicMirror vorbereiten & updaten**](MagicMirror-vorbereiten-und-updaten)
 * [**Bottle Framework installieren**](Bottle-Framework-installieren)
 * [**Ein-/Aus-Schalter installieren**](Hardware-Taster-als-Ein-Aus-Schalter)
 * [**Bewegungsmelder installieren**](Bewegungsmelder-installieren)
