@@ -64,7 +64,7 @@ Am Ende der Moduldefinitionen, also vor dem abschließenden "] /* modules */" f�
 Diese Definition wird rechts unten die IP Adresse des MagicMirror anzeigen. Falls Sie diese Anzeige nicht wollen, setzen Sie "//" vor "postiton".
 
 ## Zugriffsrechte setzen
-Um die Website des Moduls MMM-RemoteControl erreichen zu können, müssen wir die config.js des MagicMirror noch anpassen. Ändern Sie in den ersten Zeilen der Datei die Einträge für address und ipWhitelist wie folgt. Ersetzen Sie dabei die IP Adressbereiche gemäß Ihrer Netzwerke:
+Um die Website des Moduls MMM-RemoteControl erreichen zu können, müssen wir die config.js des MagicMirror noch anpassen. Ändern Sie in den ersten Zeilen der Datei die Einträge für address und ipWhitelist wie folgt. Nützliche Informationen bietet hierzu die [MagicMirror Dokumentation](https://docs.magicmirror.builders/configuration/introduction.html). Ersetzen Sie dabei die IP Adressbereiche gemäß Ihrer Netzwerke:
 ```
 address: "0.0.0.0",		// 0.0.0.0 = webserver is available within the network
 				// ipWhitelist:
