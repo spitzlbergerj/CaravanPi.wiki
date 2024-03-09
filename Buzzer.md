@@ -1,1 +1,0 @@
-This simple buzzer is used to have an acoustic possibility to signal states in addition to the optical signaling via the LEDs.
