@@ -11,7 +11,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 [**Bauteile / Hardware**](Bauteile)  
 [**Python Module**](pythonmodule)
 
-[**Home (deutsch)**](Home) - [**Home (english)**](Wiki-Home-english)   
+[**Home (deutsch)**](Home) 
 
 ### Updates
 * [**Update auf V2.0**](V-2.0-Update)
