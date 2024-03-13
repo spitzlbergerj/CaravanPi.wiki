@@ -34,7 +34,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 * [**Bewegungsmelder installieren**](Bewegungsmelder-installieren)
 * [**Hupe/Buzzer installieren**](Hupe-Buzzer-installieren)
 * [**weitere Taster installieren**](weitere-Taster-&-LED-installieren)
-* [**OBSOLET V2 - Konfigurations-Website einrichten**](Webpage-zum-Setzen-der-Default-Werte)
+* [**OBSOLET V2 - Konfigurations-Website einrichten**](Webpage-zum-Setzen-der-Default-Werte-‐-teilweise-obsolet-in-V2)
 ### Sensoren, etc. installieren
 * [**Temperatur Sensoren installieren**](Temperatur-Sensoren-installieren)
 * [**Temperatur Sensoren anzeigen**](Temperatur-Sensoren-anzeigen)
