@@ -1,22 +1,22 @@
-![CaravanPiLogo](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Logo.png)  
+![CaravanPiLogo](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi-Logo.png)
+
+Achtung: Das Wiki wird gerade neu strukturiert - nicht alles ist schon am richtigen Platz
+  
 # CaravanPi
-Der CaravanPi ist ein System zur Messung und Anzeige verschiedener Sensorenwerte in Wohnwagen und Wohnmobilen, wie z.B. Klimawerte, Füllstände und Nivellierungsdaten. Zur Darstellung wird die Software [MagicMirror](https://magicmirror.builders/) verwendet.
+Der CaravanPi ist ein System zur Messung und Anzeige verschiedener Sensorenwerte in Wohnwagen und Wohnmobilen, wie z.B. Klimawerte, Füllstände und Nivellierungsdaten. Zur Darstellung wird die Software [MagicMirror](https://magicmirror.builders/) verwendet. CaravanPi ist über eine Website konfigurierbar und bedienbar. Die Einbindung von Aktoren ist exemplarisch beschrieben und durchgeführt.
 
-## Motivation
-In einem Wohnwagen oder Wohnmobil gibt es eine Reihe von Messpunkten. In vielen Fällen werden die Messwerte über die bordeigenen Anzeigen des Herstellers sogar angezeigt. Normalerweise sind die verschiedenen Systeme jedoch unabhängig voneinander und liefern getrennte Anzeigen. Mit diesem Projekt sollen die verschiedenen Messpunkte über ein System (Raspberry Pi) ausgewertet und elegant und konfigurierbar dargestellt werden.
+# Aufbau dieses Wikis
+Das Wiki ist in drei Teile unterteilt. 
 
-![CaravanPi - die Idee](https://github.com/spitzlbergerj/CaravanPi/raw/master/images/CaravanPi.jpg)
+Der **erste Teil** ist eine **Installationsanleitung für die benötigte Software**. Die Installation wird weitestgehend von einem Installationsskript erledigt. Teilweise muss per Hand nachbearbeitet werden. Die ist aber detailliert beschrieben
 
-## Messpunkte
+Der **zweite Teil** des Wikis beschreibt den **technischen Aufbau** und dabei insbesondere die **Verkabelung der Sensoren an die CaravanPi Platine**. Diese Schritte müssen nach der Installation der Software erledigt werden, damit die z.B. die Umweltwerte vom CaravanPi verarbeitet werden können.
 
-Folgende Datenpunkte können vom CaravanPi abgefragt und verarbeitet werden:
-- Klimadaten (Temperatur, Luftdruck, Luftfeuchtigkeit) innerhalb und außerhalb des Wohnwagens oder Wohnmobils
-- Temperaturdaten im Kühlschrank, vorzugsweise auf verschiedenen Ebenen im Kühlschrank
-- Füllstände des Frischwasser- und Fäkalientanks
-- Füllstand der Gasflasche
-- Lageanzeige des Caravans bzw. des Wohnmobils zur Horizontalen
+Der **dritte Teil** des Wikis enthält eine Vielzahl von **Informationen und grundlegende Überlegungen**, die erst zur Entwicklung des CaravanPi geführt haben.
 
-Die horizontale Lage/Position des Wohnwagens bzw. des Wohnmobils wird durch eine Reihe von RGB-LEDs an den Ecken des Wohnwagens in der Nähe der Eckstützen angezeigt. Unterschiedliche Farben geben an, in welche Richtung der Wohnwagen oder das Wohnmobil gekurbelt werden muss. Zudem wird die Lage als Diagramm auf dem Bildschirm angezeigt.
+Im **vierten Teil** schließlich finden sich jene **Dokumentationen**, die während der **Entwicklung des CaravanPi** erstellt wurden und die nun für diejenigen, die sich auf die CaravanPi Platine stützen nicht mehr unmittelbar relevant sind. Für die Fehlersuche sind diese Informationen jedoch noch immer Gold wert, weil sie zeigen, wie die einzelnen Komponenten entstanden sind und warum sie so sind wie sie sind.
 
-## Anzeige
-Alle Daten sollen auf einem an den Raspberry pi angeschlossenen Monitor mit Hilfe der Software MagicMirror angezeigt werden. Darüber hinaus sollen die Anzeigen auch am **SmartPhone** oder am **Tablet** abgelesen werden können.
+Viel Spaß mit dem CaravanPi!
+
+Feedback ist immer erwünscht an josef.spitzlberger@CaravanPi.de
+
