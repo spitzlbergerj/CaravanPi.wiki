@@ -1,10 +1,15 @@
 # CaravanPi Wiki
 
-## Installationsanleitung
+## 1 Installationsanleitung
 
 
-## Bauanleitung
+## 2 Bauanleitung
 
+
+## 3 ursprüngliche Entwicklung
+
+
+## 4 Dokumentation
 
 
 ## Deutsche Aufbauanleitung
