@@ -1,3 +1,12 @@
+# CaravanPi Wiki
+
+## Installationsanleitung
+
+
+## Bauanleitung
+
+
+
 ## Deutsche Aufbauanleitung
 XX = in Bearbeitung
 
