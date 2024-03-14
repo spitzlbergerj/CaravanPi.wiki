@@ -7,6 +7,7 @@
 
 ## 2 Bauanleitung
 
+[**Bauteile / Hardware**](Bauteile)  
 
 ## 3 ursprüngliche Entwicklung
 
@@ -28,7 +29,7 @@ NEU = neue Funktion in letzter Version
 Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 
 ### Allgemeines
-[**Bauteile / Hardware**](Bauteile)  
+
 [**Python Module**](pythonmodule)
 
 [**Home (deutsch)**](Home) 
