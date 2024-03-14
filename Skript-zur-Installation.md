@@ -2,6 +2,8 @@
 
 Mit der Version 2 der Software habe ich ein Installationsskript eingeführt, das den überwiegenden Teil der Softwareinstallation erledigt. Um das Skript auszuführen, ist zunächst KEIN Klonen des CaravanPi Repositories notwendig. Das Skript wird das Klonen im Verlauf der Installation automatisch anstoßen.
 
+Es ist vorgesehen, dass Sie das Skript via SSH ausführen, so dass Sie am Bildschirm des Raspberry Pi - soweit vorhanden - die Auswirkungen beobachten können.
+
 Das Installationsskript hat zwei Modi. Ohne einen Aufrufparameter führt es lediglich eine Simulation der Installation durch, verändert am System aber nichts. Erst wenn Sie den Parameter "apply" anfügen, wird die Installation tatsächlich vorgenommen.
 
 Start als Simulation:   
