@@ -11,7 +11,7 @@
 
 
 ## 4 Dokumentation
-
+[**Motivation**](Teil-4-‐-Dokumentation)
 
 ## Deutsche Aufbauanleitung
 XX = in Bearbeitung
