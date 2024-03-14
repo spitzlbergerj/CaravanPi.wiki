@@ -14,29 +14,24 @@
 
 ## 4 Dokumentation
 [**Motivation**](Teil-4-‐-Dokumentation)
-
-
-
-ab hier altes WIKI,
-muss noch umgezogen werden
-
-
-
-XX = in Bearbeitung
-
-NEU = neue Funktion in letzter Version
-
-Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
-
-### Allgemeines
-
-
-
-[**Home (deutsch)**](Home) 
-
-### Updates
+   
+## 5 Updates
 * [**Update auf V2.0**](V-2.0-Update)
 * [**Update auf V1.1**](V-1.1-Update)
+   
+   
+      
+ab hier altes WIKI,
+muss noch umgezogen werden
+   
+   
+   
+XX = in Bearbeitung
+NEU = neue Funktion in letzter Version
+
+
+### Updates
+
 
 ### Quick start
 * [**Befehlsreihenfolge zur Installation**](Quickstart---Befehlsreihenfolge-zu-Installation)
