@@ -2,8 +2,8 @@
 
 ## 1 Installationsanleitung
 [**Skript zur Installation**](Skript-zur-Installation)   
-[**Voraussetzungen**](Voraussetzungen)
-[**Schaltpläne**](Schaltpläne)  
+[**Voraussetzungen**](Voraussetzungen)   
+[**Schaltpläne**](Schaltpläne)    
 
 ## 2 Bauanleitung
 
