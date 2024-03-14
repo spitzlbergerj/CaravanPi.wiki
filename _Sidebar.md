@@ -1,19 +1,19 @@
 # CaravanPi [**Wiki**](Home)
 
 ## 1 Installationsanleitung
-[**Skript zur Installation**](Skript-zur-Installation)   
-[**Voraussetzungen**](Voraussetzungen)   
-[**Schaltpläne**](Schaltpläne)    
+* [**Skript zur Installation**](Skript-zur-Installation)   
+* [**Voraussetzungen**](Voraussetzungen)   
+* [**Schaltpläne**](Schaltpläne)    
 
 ## 2 Bauanleitung
 
-[**Bauteile / Hardware**](Bauteile)  
+* [**Bauteile / Hardware**](Bauteile)  
 
 ## 3 ursprüngliche Entwicklung
 
 
 ## 4 Dokumentation
-[**Motivation**](Teil-4-‐-Dokumentation)
+* [**Motivation**](Teil-4-‐-Dokumentation)
    
 ## 5 Updates
 * [**Update auf V2.0**](V-2.0-Update)
