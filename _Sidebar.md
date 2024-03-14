@@ -2,6 +2,7 @@
 
 ## 1 Installationsanleitung
 [**Skript zur Installation**](Skript-zur-Installation)
+[**Voraussetzungen**](Voraussetzungen)
 
 ## 2 Bauanleitung
 
