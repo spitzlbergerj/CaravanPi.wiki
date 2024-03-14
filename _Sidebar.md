@@ -14,7 +14,13 @@
 ## 4 Dokumentation
 [**Motivation**](Teil-4-‐-Dokumentation)
 
-## Deutsche Aufbauanleitung
+
+
+ab hier altes WIKI,
+muss noch umgezogen werden
+
+
+
 XX = in Bearbeitung
 
 NEU = neue Funktion in letzter Version
