@@ -30,7 +30,7 @@ Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 
 ### Allgemeines
 
-[**Python Module**](pythonmodule)
+
 
 [**Home (deutsch)**](Home) 
 
