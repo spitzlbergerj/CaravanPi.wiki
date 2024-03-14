@@ -30,11 +30,6 @@ XX = in Bearbeitung
 NEU = neue Funktion in letzter Version
 
 
-### Updates
-
-
-### Quick start
-* [**Befehlsreihenfolge zur Installation**](Quickstart---Befehlsreihenfolge-zu-Installation)
 
 ### Funktionsprinzip
 * [**Berechnung der aktuellen Lage**](Berechnung-der-aktuellen-Lage)
