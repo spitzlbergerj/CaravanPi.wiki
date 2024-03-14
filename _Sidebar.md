@@ -1,7 +1,7 @@
 # CaravanPi Wiki
 
 ## 1 Installationsanleitung
-
+[**Skript zur Installation**](Skript-zur-Installation)
 
 ## 2 Bauanleitung
 
