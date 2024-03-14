@@ -9,31 +9,7 @@
 
 * [**Bauteile / Hardware**](Bauteile)  
 
-## 3 ursprüngliche Entwicklung
 
-
-## 4 Dokumentation
-* [**Motivation**](Teil-4-‐-Dokumentation)
-   
-## 5 Updates
-* [**Update auf V2.0**](V-2.0-Update)
-* [**Update auf V1.1**](V-1.1-Update)
-   
-   
-      
-ab hier altes WIKI,
-muss noch umgezogen werden
-   
-   
-   
-XX = in Bearbeitung
-NEU = neue Funktion in letzter Version
-
-
-
-### Funktionsprinzip
-* [**Berechnung der aktuellen Lage**](Berechnung-der-aktuellen-Lage)
-* [**Darstellung der Lage**](Darstellung-der-Lage)
 ### Grundaufbau
 * [**Testaufbau**](Installation-(deutsch))
 * [**Raspberry Pi OS installieren und initial konfigurieren**](Raspberry-Pi-OS-installieren)
@@ -74,6 +50,33 @@ NEU = neue Funktion in letzter Version
 * [**Design**](Platinen-Design)
 * [**Platine anfertigen (lassen)**](Platine-anfertigen-lassen)
 * [**Bestückung der Platine**](Platinen-Bestückung)
+
+
+## 3 ursprüngliche Entwicklung
+
+
+## 4 Dokumentation
+* [**Motivation**](Teil-4-‐-Dokumentation)
+* [**Berechnung der aktuellen Lage**](Berechnung-der-aktuellen-Lage)
+* [**Darstellung der Lage**](Darstellung-der-Lage)   
+
+## 5 Updates
+* [**Update auf V2.0**](V-2.0-Update)
+* [**Update auf V1.1**](V-1.1-Update)
+   
+   
+      
+ab hier altes WIKI,
+muss noch umgezogen werden
+   
+   
+   
+XX = in Bearbeitung
+NEU = neue Funktion in letzter Version
+
+
+
+
 ### Einbau im Caravan
 * [**Stromversorgung Grundsätzliches**](Grundsätzliches-zur-Stromversorgung)
 * [**Testgerät bauen**](Test-Raspberry-Pi-bauen)
