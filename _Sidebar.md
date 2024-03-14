@@ -3,6 +3,7 @@
 ## 1 Installationsanleitung
 [**Skript zur Installation**](Skript-zur-Installation)   
 [**Voraussetzungen**](Voraussetzungen)
+[**Schaltpläne**](Schaltpläne)  
 
 ## 2 Bauanleitung
 
@@ -21,8 +22,6 @@ NEU = neue Funktion in letzter Version
 Platine und deren Bestellung, Bestückung siehe entspr. Kapitel
 
 ### Allgemeines
-[**Vorwort**](Vorwort)  
-[**Schaltpläne**](Schaltpläne)  
 [**Bauteile / Hardware**](Bauteile)  
 [**Python Module**](pythonmodule)
 
