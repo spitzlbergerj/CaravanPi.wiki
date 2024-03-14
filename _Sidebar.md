@@ -1,4 +1,4 @@
-# CaravanPi Wiki [**Wiki**](Home)
+# CaravanPi [**Wiki**](Home)
 
 ## 1 Installationsanleitung
 [**Skript zur Installation**](Skript-zur-Installation)
