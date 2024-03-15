@@ -4,7 +4,6 @@
 * [**Skript zur Installation**](Skript-zur-Installation)   
 * [**Voraussetzungen**](Voraussetzungen)   
 * [**Schaltpläne**](Schaltpläne) 
-
 * [**Raspberry Pi OS Bookworm**](Raspberry-Pi-OS-‐-bookworm)
 
 ## 2 Bauanleitung
